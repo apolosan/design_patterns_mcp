@@ -1,7 +1,7 @@
 {
   "name": "design-patterns",
   "version": "0.8.0",
-  "description": "Recomenda e detalha design patterns a partir de um catálogo de 700+ padrões (GoF, arquitetura, cloud-native, IA/agentes, dados, concorrência, segurança), com busca semântica local.",
+  "description": "Recommends and details design patterns from a catalog of 700+ patterns (GoF, architecture, cloud-native, AI/agents, data, concurrency, security), with local semantic search.",
   "keywords": [
     "design-patterns",
     "architecture",

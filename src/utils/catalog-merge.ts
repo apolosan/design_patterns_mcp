@@ -1,11 +1,11 @@
 /**
- * Regra de merge determinística para ids de pattern repetidos entre arquivos.
+ * Deterministic merge rule for pattern ids repeated across files.
  *
- * - Cópia canônica: arquivo `<id>.json`; sem ele, a cópia mais completa (desempate: nome do arquivo).
- * - Escalares (name/category/description/complexity): vence a canônica; ausente nela, a primeira não vazia.
- * - Listas: união sem repetição, sempre emitidas como array.
- * - examples: união por linguagem (canônica vence). relationships: união por alvo+tipo.
- * - Demais campos: o da canônica, ou o primeiro disponível.
+ * - Canonical copy: the `<id>.json` file; without it, the most complete copy (tie-break: file name).
+ * - Scalars (name/category/description/complexity): the canonical copy wins; if absent there, the first non-empty one.
+ * - Lists: union without duplicates, always emitted as an array.
+ * - examples: union by language (canonical wins). relationships: union by target+type.
+ * - Other fields: the canonical one, or the first available.
  */
 import { toList, type JsonValue, type RawPattern } from './catalog-audit.js';
 
@@ -62,7 +62,7 @@ function relationshipKey(rel: JsonValue): string {
   return `${String(target)}|${String(rel.type ?? '')}`;
 }
 
-/** Mescla todas as cópias de um id numa única entrada, registrando conflitos de escalares. */
+/** Merges all copies of an id into a single entry, recording scalar conflicts. */
 export function mergeCopies(id: string, copies: PatternCopy[]): MergeResult {
   const ordered = orderCopies(id, copies);
   const merged: RawPattern = { id };
@@ -82,7 +82,7 @@ export function mergeCopies(id: string, copies: PatternCopy[]): MergeResult {
     const items: string[] = [];
     for (const c of ordered) {
       for (const raw of toList(c.entry[field])) {
-        // tags vieram de array JSON quebrado por vírgula na origem: remove [ ] e aspas das pontas
+        // tags came from a JSON array split on commas at the source: strip [ ] and edge quotes
         const item = field === 'tags' ? raw.replace(/^[[\s"']+|[\]\s"']+$/g, '') : raw;
         if (item === '') continue;
         const key = item.toLowerCase();

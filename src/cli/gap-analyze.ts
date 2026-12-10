@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/** CLI: classifica candidatos de .agent/gaps/books/candidates-*.jsonl contra data/patterns. */
+/** CLI: classifies candidates from .agent/gaps/books/candidates-*.jsonl against data/patterns. */
 import fs from 'fs';
 import path from 'path';
 import { classifyCandidate, type CatalogRef, type GapResult } from '../utils/gap-analyze.js';

@@ -5,7 +5,7 @@ import { validatePattern } from '../../src/utils/pattern-schema-validation.js';
 import type { RawPattern } from '../../src/utils/catalog-audit.js';
 
 /**
- * Rastreia: plano A4/A5 — patterns NEW de docs/v0.8.0/GAP_REPORT.md ingeridos com fonte, trade-offs e relações válidas.
+ * Traces: plan A4/A5 — NEW patterns from docs/v0.8.0/GAP_REPORT.md ingested with source, trade-offs and valid relationships.
  */
 const NEW_FROM_BOOKS = [
   // Data Engineering Design Patterns
@@ -31,12 +31,12 @@ const all = new Map<string, RawPattern>(
 );
 const list = (v: unknown): string[] => (Array.isArray(v) ? v.map(String) : []);
 
-describe('patterns ingeridos dos livros (v0.8.0)', () => {
-  it('são 34, sem repetição', () => {
+describe('patterns ingested from books (v0.8.0)', () => {
+  it('there are 34, without duplicates', () => {
     expect(new Set(NEW_FROM_BOOKS).size).toBe(34);
   });
 
-  it.each(NEW_FROM_BOOKS)('%s existe, passa no schema e documenta problema, trade-offs e fonte', id => {
+  it.each(NEW_FROM_BOOKS)('%s exists, passes the schema and documents problem, trade-offs and source', id => {
     const p = all.get(id);
     expect(p, `${id} ausente em data/patterns`).toBeDefined();
     if (!p) return;
@@ -49,7 +49,7 @@ describe('patterns ingeridos dos livros (v0.8.0)', () => {
     expect(String(p.source ?? '')).toMatch(/\S{10,}/);
   });
 
-  it.each(NEW_FROM_BOOKS)('%s tem ao menos uma relação e todas apontam para patterns existentes', id => {
+  it.each(NEW_FROM_BOOKS)('%s has at least one relationship and all point to existing patterns', id => {
     const rels = (all.get(id)?.relationships ?? []) as { targetPatternId?: string }[];
     expect(rels.length).toBeGreaterThanOrEqual(1);
     for (const r of rels) expect(all.has(String(r.targetPatternId)), `${id} -> ${String(r.targetPatternId)}`).toBe(true);

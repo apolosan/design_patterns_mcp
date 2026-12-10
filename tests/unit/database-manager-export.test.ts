@@ -5,8 +5,8 @@ import path from 'path';
 import { DatabaseManager } from '../../src/services/database-manager.js';
 
 /**
- * Rastreia: defeito achado no plugin — o Claude Code encerra o servidor durante o export em close();
- * writeFile trunca antes de escrever e deixou o banco do catálogo com 0 bytes.
+ * Traces: defect found in the plugin — Claude Code kills the server during the export in close();
+ * writeFile truncates before writing and left the catalog database at 0 bytes.
  */
 describe('DatabaseManager.close export', () => {
   let dir: string;
@@ -28,7 +28,7 @@ describe('DatabaseManager.close export', () => {
     return db;
   }
 
-  it('grava o banco e não deixa arquivos temporários para trás', async () => {
+  it('writes the database and leaves no temporary files behind', async () => {
     const db = await openWithRow();
     await db.close();
 
@@ -36,7 +36,7 @@ describe('DatabaseManager.close export', () => {
     expect(fs.readdirSync(dir)).toEqual(['x.db']);
   });
 
-  it('se a gravação falhar no meio, o banco anterior continua íntegro', async () => {
+  it('if the write fails midway, the previous database stays intact', async () => {
     const first = await openWithRow();
     await first.close();
     const before = fs.readFileSync(file);
@@ -51,7 +51,7 @@ describe('DatabaseManager.close export', () => {
     expect(fs.readdirSync(dir)).toEqual(['x.db']);
   });
 
-  it('em modo readonly não grava nada ao fechar', async () => {
+  it('in readonly mode writes nothing on close', async () => {
     const first = await openWithRow();
     await first.close();
     const before = fs.readFileSync(file);

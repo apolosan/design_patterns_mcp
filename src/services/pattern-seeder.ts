@@ -610,7 +610,7 @@ export class PatternSeeder {
    */
   private getPatternFiles(): string[] {
     if (!fs.existsSync(this.config.patternsPath)) {
-      // Distribuições sem data/patterns (ex.: plugin do Claude Code) trazem só o banco pronto.
+      // Distributions without data/patterns (e.g. the Claude Code plugin) ship only the prebuilt database.
       logger.info('pattern-seeder', `No patterns directory at ${this.config.patternsPath}; using existing database`);
       return [];
     }

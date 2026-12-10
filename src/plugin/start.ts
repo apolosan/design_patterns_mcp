@@ -1,10 +1,10 @@
 /**
- * Launcher do plugin do Claude Code: inicia o servidor MCP empacotado como processo filho
- * (stdio herdado) com o banco do próprio plugin em modo somente leitura.
- * Empacotado em plugin/bin/start.js por scripts/build-plugin.mjs.
+ * Claude Code plugin launcher: starts the bundled MCP server as a child process
+ * (inherited stdio) with the plugin's own database in read-only mode.
+ * Bundled into plugin/bin/start.js by scripts/build-plugin.mjs.
  *
- * O banco é read-only porque o catálogo não muda em runtime, e porque o Claude Code pode encerrar
- * o servidor a qualquer momento (uma gravação no encerramento já corrompeu um banco de teste).
+ * The database is read-only because the catalog does not change at runtime, and because Claude Code can shut down
+ * the server at any moment (a write during shutdown has already corrupted a test database).
  */
 import { spawn } from 'child_process';
 import path from 'path';

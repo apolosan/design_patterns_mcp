@@ -109,8 +109,8 @@ export class DatabaseManager {
           }
           const data = this.db.export();
           const buffer = Buffer.from(data);
-          // Gravação atômica: se o processo for encerrado no meio (o Claude Code faz isso),
-          // o arquivo anterior permanece íntegro em vez de ficar truncado.
+          // Atomic write: if the process is killed midway (Claude Code does this),
+          // the previous file stays intact instead of being truncated.
           const tmpFile = `${this.config.filename}.${process.pid}.tmp`;
           try {
             await fs.promises.writeFile(tmpFile, buffer);

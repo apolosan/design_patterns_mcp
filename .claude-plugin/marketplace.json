@@ -7,7 +7,7 @@
     {
       "name": "design-patterns",
       "source": "./plugin",
-      "description": "Recomenda e detalha design patterns (700+) com busca sem\u00e2ntica local, via MCP + skills."
+      "description": "Recommends and details design patterns (700+) with local semantic search, via MCP + skills."
     }
   ],
   "description": "Design patterns catalog (757 patterns) for Claude Code: MCP server with local semantic search plus recommendation skills."

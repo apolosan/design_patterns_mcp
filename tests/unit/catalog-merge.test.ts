@@ -1,22 +1,22 @@
 import { describe, it, expect } from 'vitest';
 import { mergeCopies, type PatternCopy } from '../../src/utils/catalog-merge.js';
 
-/** Rastreia: plano A0 — regra de merge determinística (canônico <id>.json vence; listas viram união). */
+/** Traces: plan A0 — deterministic merge rule (canonical <id>.json wins; lists become a union). */
 const copy = (file: string, entry: Record<string, string | string[] | object>): PatternCopy => ({
   file,
   entry: { id: 'x', name: 'X', category: 'Structural', description: 'd', ...entry },
 });
 
 describe('mergeCopies', () => {
-  it('escolhe a cópia do arquivo <id>.json como canônica, independente da ordem de entrada', () => {
+  it('picks the <id>.json file copy as canonical, regardless of input order', () => {
     const a = copy('grupo.json', { description: 'do grupo' });
-    const b = copy('x.json', { description: 'canônica' });
+    const b = copy('x.json', { description: 'canonical' });
 
-    expect(mergeCopies('x', [a, b]).merged.description).toBe('canônica');
-    expect(mergeCopies('x', [b, a]).merged.description).toBe('canônica');
+    expect(mergeCopies('x', [a, b]).merged.description).toBe('canonical');
+    expect(mergeCopies('x', [b, a]).merged.description).toBe('canonical');
   });
 
-  it('une listas sem repetir itens e emite sempre arrays', () => {
+  it('unions lists without repeating items and always emits arrays', () => {
     const r = mergeCopies('x', [
       copy('x.json', { benefits: 'a\nb', tags: ['T1'] }),
       copy('g.json', { benefits: JSON.stringify(['b', 'c']), tags: ['t1', 't2'] }),
@@ -26,7 +26,7 @@ describe('mergeCopies', () => {
     expect(r.merged.tags).toEqual(['T1', 't2']);
   });
 
-  it('limpa tags corrompidas por array JSON quebrado em tokens e remove repetidas', () => {
+  it('cleans tags corrupted by a broken JSON array into tokens and removes duplicates', () => {
     const r = mergeCopies('x', [
       copy('x.json', { tags: ['["idempotency"', '"keyed"', '"data-engineering"]', 'idempotency', 'keyed'] }),
     ]);
@@ -34,7 +34,7 @@ describe('mergeCopies', () => {
     expect(r.merged.tags).toEqual(['idempotency', 'keyed', 'data-engineering']);
   });
 
-  it('registra conflito de categoria mantendo a da cópia canônica', () => {
+  it('records a category conflict keeping the canonical one', () => {
     const r = mergeCopies('x', [
       copy('x.json', { category: 'Structural' }),
       copy('g.json', { category: 'Behavioral' }),
@@ -44,16 +44,16 @@ describe('mergeCopies', () => {
     expect(r.conflicts).toEqual([{ field: 'category', kept: 'Structural', dropped: ['Behavioral'] }]);
   });
 
-  it('sem arquivo canônico, usa a cópia mais completa', () => {
+  it('without a canonical file, uses the most complete copy', () => {
     const r = mergeCopies('x', [
       copy('a.json', { description: 'curta' }),
-      copy('b.json', { description: 'descrição bem mais longa', benefits: ['1', '2'] }),
+      copy('b.json', { description: 'a much longer description', benefits: ['1', '2'] }),
     ]);
 
-    expect(r.merged.description).toBe('descrição bem mais longa');
+    expect(r.merged.description).toBe('a much longer description');
   });
 
-  it('preenche escalar ausente na canônica com o valor de outra cópia', () => {
+  it('fills a scalar missing in the canonical copy with the value from another copy', () => {
     const r = mergeCopies('x', [
       copy('x.json', {}),
       copy('g.json', { complexity: 'Low' }),
@@ -63,7 +63,7 @@ describe('mergeCopies', () => {
     expect(r.conflicts).toEqual([]);
   });
 
-  it('une examples por linguagem (canônica vence) e relationships por alvo+tipo', () => {
+  it('unions examples by language (canonical wins) and relationships by target+type', () => {
     const r = mergeCopies('x', [
       copy('x.json', {
         examples: { typescript: { language: 'typescript', code: 'A' } },

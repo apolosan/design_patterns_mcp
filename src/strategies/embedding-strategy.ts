@@ -75,7 +75,7 @@ export class SimpleHashEmbeddingStrategy implements EmbeddingStrategy {
   }
 }
 
-/** Subconjunto de `env` do @xenova/transformers que o servidor configura. */
+/** Subset of the @xenova/transformers `env` that the server configures. */
 export interface TransformersEnv {
   allowRemoteModels: boolean;
   allowLocalModels: boolean;
@@ -83,8 +83,8 @@ export interface TransformersEnv {
 }
 
 /**
- * Aponta o transformers para um diretório local de modelos e desliga o download.
- * Usado pelo plugin do Claude Code, que embute o modelo (PATTERNS_MODEL_DIR).
+ * Points transformers at a local models directory and disables downloads.
+ * Used by the Claude Code plugin, which bundles the model (PATTERNS_MODEL_DIR).
  */
 export function applyModelEnv(env: TransformersEnv, modelDir: string | undefined): void {
   if (modelDir === undefined || modelDir === '') return;

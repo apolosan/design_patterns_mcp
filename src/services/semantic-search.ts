@@ -93,7 +93,7 @@ export class SemanticSearchService {
     });
   }
 
-  /** Adapter de embeddings em uso, exposto para o health check. */
+  /** Embeddings adapter in use, exposed for the health check. */
   getEmbeddingAdapter(): EmbeddingServiceAdapter {
     return this.embeddingAdapter;
   }

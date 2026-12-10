@@ -149,18 +149,18 @@ node dist/cli/setup-relationships.js
 
 ### Claude Code plugin
 
-Além de MCP genérico, o projeto é distribuído como plugin do Claude Code (servidor MCP + skills `/design-patterns:recomendar`, `/design-patterns:detalhar` e `/design-patterns:comparar`). O plugin traz o catálogo e o modelo de embeddings embutidos: não precisa de rede, de build nem de Bun.
+Besides generic MCP, the project is distributed as a Claude Code plugin (MCP server + skills `/design-patterns:recommend`, `/design-patterns:detail` and `/design-patterns:compare`). The plugin bundles the catalog and the embeddings model: it needs no network, no build and no Bun.
 
 ```text
 /plugin marketplace add apolosan/design_patterns_mcp
 /plugin install design-patterns@design-patterns-mcp
 ```
 
-Teste local sem instalar: `claude --plugin-dir ./plugin` (rode `bun install --ignore-scripts` dentro de `plugin/` uma vez).
+Try it locally without installing: `claude --plugin-dir ./plugin` (run `bun install --ignore-scripts` inside `plugin/` once).
 
-Se as tools pedirem aprovação a cada uso, permita-as com `mcp__plugin_design-patterns_design-patterns__*` em `permissions.allow`. Se você já tem o servidor `design-patterns` configurado à mão (`.mcp.json` ou `claude mcp add`), remova essa entrada para não rodar dois servidores.
+If the tools ask for approval on every use, allow them with `mcp__plugin_design-patterns_design-patterns__*` in `permissions.allow`. If you already have the `design-patterns` server configured by hand (`.mcp.json` or `claude mcp add`), remove that entry so two servers do not run.
 
-**Mantenedores:** `plugin/` é gerado. Depois de mudar código, catálogo ou versão, rode `bun run build:plugin` (empacota o servidor, copia o banco e o modelo, sincroniza `plugin/.claude-plugin/plugin.json` com o `package.json` e regenera `plugin/bun.lock`) e valide com `claude plugin validate . && claude plugin validate ./plugin`. O `bun.lock` é necessário porque o Claude Code só instala dependências de plugin com lockfile, usando `--ignore-scripts`; por isso o servidor é empacotado com `sharp` (usado só para imagens) trocado por um stub.
+**Maintainers:** `plugin/` is generated. After changing code, catalog or version, run `bun run build:plugin` (bundles the server, copies the database and the model, syncs `plugin/.claude-plugin/plugin.json` with `package.json` and regenerates `plugin/bun.lock`) and validate with `claude plugin validate . && claude plugin validate ./plugin`. `bun.lock` is required because Claude Code only installs plugin dependencies with a lockfile, using `--ignore-scripts`; that is why the server is bundled with `sharp` (used only for images) replaced by a stub.
 
 ### MCP Configuration
 
@@ -332,7 +332,7 @@ Contributions are welcome! See the contributing guide.
 
 ### v0.8.0 (2026-12-09)
 
-- Claude Code plugin: `plugin/` plus `.claude-plugin/marketplace.json`. It ships the server, the catalog and the embedding model, with the skills `/design-patterns:recomendar`, `detalhar` and `comparar`. Build it with `bun run build:plugin`.
+- Claude Code plugin: `plugin/` plus `.claude-plugin/marketplace.json`. It ships the server, the catalog and the embedding model, with the skills `/design-patterns:recommend`, `detail` and `compare`. Build it with `bun run build:plugin`.
 - Catalog: 710 → 757 patterns. 12 patterns fill relations that pointed to missing ids, 1 pattern splits `rate-limiting` into generic and smart-contract versions, and 34 patterns come from the books in `docs/` (listed in `docs/v0.8.0/GAP_REPORT.md`, with the source of each in the pattern file).
 - Catalog hygiene: `data/patterns/` now has one `<id>.json` per pattern (it had 1,278 entries for 710 ids, so the seed result depended on file order). `bun run seed:force` re-applies the files over existing rows; the plain seed skips ids that already exist.
 - Fix: `DatabaseManager.close()` wrote the database in place, so a server killed during shutdown left a 0-byte file. The write is now atomic (temporary file and rename).

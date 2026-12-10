@@ -17,7 +17,7 @@ No build, Bun or network needed (the catalog and the embedding model are bundled
 /plugin install design-patterns@design-patterns-mcp
 ```
 
-Then use `/design-patterns:recomendar <problem>`, `/design-patterns:detalhar <pattern>` or `/design-patterns:comparar <a> <b>`. Details are in the README section "Claude Code plugin".
+Then use `/design-patterns:recommend <problem>`, `/design-patterns:detail <pattern>` or `/design-patterns:compare <a> <b>`. Details are in the README section "Claude Code plugin".
 
 ---
 

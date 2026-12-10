@@ -51,7 +51,7 @@ export class EmbeddingServiceHealthCheck implements HealthCheck {
       // Get strategy info for additional details
       const strategyInfo = this.embeddingAdapter.getStrategyInfo();
 
-      // 'simple-hash' é o fallback sem modelo: a busca continua, mas só com ranking lexical/fuzzy.
+      // 'simple-hash' is the model-less fallback: search keeps working, but only with lexical/fuzzy ranking.
       const usingFallback = strategyInfo?.name === 'simple-hash';
 
       return {

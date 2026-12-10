@@ -3,21 +3,21 @@ import fs from 'fs';
 import path from 'path';
 import { auditCatalog, type RawPattern } from '../../src/utils/catalog-audit.js';
 
-/** Rastreia: plano A0 — seed não pode depender da ordem do filesystem; relações não podem apontar para ids inexistentes. */
+/** Traces: plan A0 — seeding must not depend on filesystem order; relationships must not point to nonexistent ids. */
 const dir = path.resolve(__dirname, '../../data/patterns');
 
-describe('catálogo data/patterns', () => {
+describe('data/patterns catalog', () => {
   const report = auditCatalog(dir);
 
-  it('cada id aparece em uma única entrada', () => {
+  it('each id appears in a single entry', () => {
     expect(report.duplicates.map(d => d.id)).toEqual([]);
   });
 
-  it('cada id vive em <id>.json', () => {
+  it('each id lives in <id>.json', () => {
     expect(report.idsWithoutOwnFile).toEqual([]);
   });
 
-  it('toda relação aponta para um pattern existente', () => {
+  it('every relationship points to an existing pattern', () => {
     const entries = fs
       .readdirSync(dir)
       .filter(f => f.endsWith('.json'))
@@ -33,7 +33,7 @@ describe('catálogo data/patterns', () => {
     expect(orphans).toEqual([]);
   });
 
-  it('tags não contêm restos de array JSON quebrado', () => {
+  it('tags contain no leftovers of a broken JSON array', () => {
     const bad = fs
       .readdirSync(dir)
       .flatMap(f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')) as RawPattern[])
@@ -42,7 +42,7 @@ describe('catálogo data/patterns', () => {
     expect(bad).toEqual([]);
   });
 
-  it('categorias não têm variantes de grafia do mesmo rótulo', () => {
+  it('categories have no spelling variants of the same label', () => {
     const cats = [
       ...new Set(
         fs
@@ -58,10 +58,10 @@ describe('catálogo data/patterns', () => {
     }
     const collisions = [...byKey.values()].filter(v => v.length > 1);
     expect(collisions).toEqual([]);
-    expect(cats).not.toContain('Architecture'); // forma canônica: 'Architectural'
+    expect(cats).not.toContain('Architecture'); // canonical form: 'Architectural'
   });
 
-  it('rate limiting genérico e de smart contract são patterns distintos', () => {
+  it('generic and smart-contract rate limiting are distinct patterns', () => {
     const read = (id: string): RawPattern =>
       (JSON.parse(fs.readFileSync(path.join(dir, `${id}.json`), 'utf8')) as RawPattern[])[0];
     expect(read('rate-limiting').category).toBe('Security');

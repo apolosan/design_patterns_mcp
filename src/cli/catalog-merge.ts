@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
- * CLI: consolida cada id de data/patterns em um único arquivo `<id>.json`.
- * Uso: catalog-merge [dir] [--write] [--report <arquivo.json>]. Sem --write é dry-run.
+ * CLI: merges each id in data/patterns into a single file `<id>.json`.
+ * Usage: catalog-merge [dir] [--write] [--report <file.json>]. Without --write it is a dry run.
  */
 import fs from 'fs';
 import path from 'path';
@@ -31,11 +31,11 @@ for (const [id, copies] of byId) {
 }
 
 const stale = fs.readdirSync(dir).filter(f => f.endsWith('.json') && !outputs.has(f));
-console.log(`ids=${outputs.size} arquivos a remover=${stale.length} ids com conflito de escalar=${conflicts.length}`);
+console.log(`ids=${outputs.size} files to remove=${stale.length} ids with scalar conflict=${conflicts.length}`);
 
 if (write) {
   for (const [file, entry] of outputs) fs.writeFileSync(path.join(dir, file), `${JSON.stringify([entry], null, 2)}\n`);
   for (const file of stale) fs.rmSync(path.join(dir, file));
-  console.log('catálogo consolidado');
+  console.log('catalog merged');
 }
 if (reportPath) fs.writeFileSync(reportPath, `${JSON.stringify({ conflicts }, null, 2)}\n`);

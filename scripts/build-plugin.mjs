@@ -1,12 +1,12 @@
 #!/usr/bin/env bun
 /**
- * Gera plugin/ (a pasta que o marketplace distribui): servidor empacotado, launcher, banco
- * do catálogo (somente leitura em runtime), modelo de embeddings e package.json/bun.lock só com dependências sem scripts.
- * Os arquivos escritos à mão (.claude-plugin/, .mcp.json, skills/) não são tocados.
+ * Generates plugin/ (the folder the marketplace distributes): bundled server, launcher, database
+ * of the catalog (read-only at runtime), embeddings model and package.json/bun.lock with script-free dependencies only.
+ * Hand-written files (.claude-plugin/, .mcp.json, skills/) are not touched.
  *
- * Por que empacotar: @xenova/transformers importa `sharp`, que precisa de script de instalação,
- * e o Claude Code instala dependências com --ignore-scripts. `sharp` só serve a imagens, então
- * vira um stub vazio no bundle.
+ * Why bundle: @xenova/transformers imports `sharp`, which needs an install script,
+ * and Claude Code installs dependencies with --ignore-scripts. `sharp` is only used for images, so
+ * becomes an empty stub in the bundle.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -42,7 +42,7 @@ fs.mkdirSync(out, { recursive: true });
 await bundle('src/mcp-server.ts', 'dist/mcp-server.js', [...EXTERNAL, ...EXTERNAL.map(e => `${e}/*`)]);
 await bundle('src/plugin/start.ts', 'bin/start.js', []);
 
-// plugin.json (escrito à mão) segue a versão do package.json: o Claude Code só atualiza quando ela muda.
+// plugin.json (hand-written) follows the package.json version: Claude Code only updates when it changes.
 const manifestPath = path.join(out, '.claude-plugin', 'plugin.json');
 const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
 fs.writeFileSync(manifestPath, `${JSON.stringify({ ...manifest, version: rootPkg.version }, null, 2)}\n`);
@@ -66,4 +66,4 @@ execFileSync('bun', ['install', '--lockfile-only', '--ignore-scripts'], { cwd: o
 
 const size = dir => fs.readdirSync(dir, { withFileTypes: true, recursive: true })
   .filter(e => e.isFile()).reduce((n, e) => n + fs.statSync(path.join(e.parentPath, e.name)).size, 0);
-console.log(`plugin/ pronto: ${(size(out) / 1e6).toFixed(1)} MB (versão ${rootPkg.version})`);
+console.log(`plugin/ ready: ${(size(out) / 1e6).toFixed(1)} MB (version ${rootPkg.version})`);

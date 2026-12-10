@@ -3,7 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import { CANONICAL_TOOL_NAMES } from '../../src/mcp/canonical-tools.js';
 
-/** Rastreia: plano B3/B4 — plugin, marketplace e package.json não podem divergir; skills só citam tools que existem. */
+/** Traces: plan B3/B4 — plugin, marketplace and package.json must not diverge; skills only cite tools that exist. */
 const root = path.resolve(__dirname, '../..');
 const json = <T>(rel: string): T => JSON.parse(fs.readFileSync(path.join(root, rel), 'utf8')) as T;
 
@@ -13,19 +13,19 @@ const runtimePkg = json<{ version: string; dependencies: Record<string, string> 
 const marketplace = json<{ plugins: { name: string; source: string }[] }>('.claude-plugin/marketplace.json');
 const mcp = json<{ mcpServers: Record<string, { command: string; args: string[] }> }>('plugin/.mcp.json');
 
-describe('plugin do Claude Code', () => {
-  it('plugin.json e plugin/package.json seguem a versão do package.json (rode bun scripts/build-plugin.mjs)', () => {
+describe('Claude Code plugin', () => {
+  it('plugin.json and plugin/package.json follow the package.json version (run bun scripts/build-plugin.mjs)', () => {
     expect(manifest.version).toBe(rootPkg.version);
     expect(runtimePkg.version).toBe(rootPkg.version);
   });
 
-  it('o marketplace aponta para uma pasta que contém o plugin de mesmo nome', () => {
+  it('the marketplace points to a folder containing the plugin of the same name', () => {
     const entry = marketplace.plugins[0];
     expect(entry?.name).toBe(manifest.name);
     expect(fs.existsSync(path.join(root, entry?.source ?? '', '.claude-plugin/plugin.json'))).toBe(true);
   });
 
-  it('o servidor MCP do plugin inicia o launcher empacotado, que existe', () => {
+  it('the plugin MCP server starts the bundled launcher, which exists', () => {
     const server = mcp.mcpServers['design-patterns'];
     expect(server?.command).toBe('node');
     const launcher = (server?.args[0] ?? '').replace('${CLAUDE_PLUGIN_ROOT}', path.join(root, 'plugin'));
@@ -34,13 +34,13 @@ describe('plugin do Claude Code', () => {
     expect(fs.existsSync(path.join(root, 'plugin/data/design-patterns.db'))).toBe(true);
   });
 
-  it('dependências de runtime têm versão exata (o Claude Code exige lockfile reproduzível)', () => {
+  it('runtime dependencies have exact versions (Claude Code requires a reproducible lockfile)', () => {
     for (const [name, version] of Object.entries(runtimePkg.dependencies)) {
       expect(version, name).toMatch(/^\d+\.\d+\.\d+$/);
     }
   });
 
-  it('cada skill tem nome e descrição e só cita tools que o servidor expõe', () => {
+  it('each skill has a name and description and only cites tools the server exposes', () => {
     const skillsDir = path.join(root, 'plugin/skills');
     const skills = fs.readdirSync(skillsDir);
     expect(skills.length).toBeGreaterThan(0);

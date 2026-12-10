@@ -4,7 +4,7 @@ import os from 'os';
 import path from 'path';
 import { auditCatalog } from '../../src/utils/catalog-audit.js';
 
-/** Rastreia: plano A0 — ids duplicados entre arquivos tornam o seed dependente da ordem do filesystem. */
+/** Traces: plan A0 — ids duplicated across files make seeding depend on filesystem order. */
 describe('auditCatalog', () => {
   let dir: string;
   const write = (file: string, body: object[]): void =>
@@ -22,7 +22,7 @@ describe('auditCatalog', () => {
   });
   afterEach(() => fs.rmSync(dir, { recursive: true, force: true }));
 
-  it('reporta ids definidos em mais de um arquivo com os arquivos de origem', () => {
+  it('reports ids defined in more than one file along with the source files', () => {
     write('adapter.json', [p('adapter')]);
     write('gof.json', [p('adapter'), p('facade')]);
 
@@ -34,7 +34,7 @@ describe('auditCatalog', () => {
     expect(r.duplicates[0]).toMatchObject({ id: 'adapter', files: ['adapter.json', 'gof.json'] });
   });
 
-  it('trata array serializado em string e texto separado por \\n como o mesmo conteúdo', () => {
+  it('treats an array serialized as a string and text separated by \\n as the same content', () => {
     write('a.json', [p('x', { benefits: 'um\ndois' })]);
     write('b.json', [p('x', { benefits: ['um', 'dois'] })]);
     write('c.json', [p('x', { benefits: JSON.stringify(['um', 'dois']) })]);
@@ -44,7 +44,7 @@ describe('auditCatalog', () => {
     expect(r.duplicates[0]?.divergentFields).toEqual([]);
   });
 
-  it('aponta campos com conteúdo realmente divergente entre as cópias', () => {
+  it('flags fields with really divergent content between copies', () => {
     write('a.json', [p('x', { category: 'Structural' })]);
     write('b.json', [p('x', { category: 'Behavioral' })]);
 
@@ -53,7 +53,7 @@ describe('auditCatalog', () => {
     expect(r.duplicates[0]?.divergentFields).toEqual(['category']);
   });
 
-  it('sinaliza ids sem arquivo próprio <id>.json', () => {
+  it('flags ids without their own <id>.json file', () => {
     write('gof.json', [p('facade')]);
 
     expect(auditCatalog(dir).idsWithoutOwnFile).toEqual(['facade']);

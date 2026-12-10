@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/** CLI: audita unicidade de ids em data/patterns. Uso: catalog-audit [dir] [--json] */
+/** CLI: audits id uniqueness in data/patterns. Usage: catalog-audit [dir] [--json] */
 import { auditCatalog } from '../utils/catalog-audit.js';
 
 const args = process.argv.slice(2);
@@ -11,7 +11,7 @@ if (json) {
   console.log(JSON.stringify(r, null, 2));
 } else {
   const divergent = r.duplicates.filter(d => d.divergentFields.length > 0);
-  console.log(`entradas=${r.totalEntries} ids=${r.uniqueIds} ids duplicados=${r.duplicates.length}`);
-  console.log(`duplicados com conteúdo divergente=${divergent.length}; sem arquivo próprio=${r.idsWithoutOwnFile.length}`);
+  console.log(`entries=${r.totalEntries} ids=${r.uniqueIds} duplicate ids=${r.duplicates.length}`);
+  console.log(`duplicates with divergent content=${divergent.length}; without own file=${r.idsWithoutOwnFile.length}`);
 }
 process.exitCode = r.duplicates.length > 0 ? 1 : 0;

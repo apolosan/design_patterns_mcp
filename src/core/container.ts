@@ -215,7 +215,7 @@ export function configureContainer(config: MCPServerConfig): SimpleContainer {
     return new DatabaseManager({
       filename: config.databasePath,
       options: {
-        // Plugin do Claude Code: catálogo imutável em runtime, nada é gravado ao encerrar.
+        // Claude Code plugin: catalog is immutable at runtime, nothing is written on shutdown.
         readonly: process.env.DATABASE_READONLY === 'true',
         verbose:
           config.logLevel === 'debug'

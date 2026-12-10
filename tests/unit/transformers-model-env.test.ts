@@ -1,17 +1,17 @@
 import { describe, it, expect } from 'vitest';
 import { applyModelEnv, type TransformersEnv } from '../../src/strategies/embedding-strategy.js';
 
-/** Rastreia: plano R2 — plugin embute o modelo e não pode depender de download em runtime. */
+/** Traces: plan R2 — the plugin bundles the model and must not depend on a runtime download. */
 const freshEnv = (): TransformersEnv => ({ allowRemoteModels: true, allowLocalModels: false, localModelPath: '/models/' });
 
 describe('applyModelEnv', () => {
-  it('com PATTERNS_MODEL_DIR usa o modelo local e bloqueia download', () => {
+  it('with PATTERNS_MODEL_DIR uses the local model and blocks downloads', () => {
     const env = freshEnv();
     applyModelEnv(env, '/plugin/models');
     expect(env).toMatchObject({ localModelPath: '/plugin/models', allowLocalModels: true, allowRemoteModels: false });
   });
 
-  it('sem PATTERNS_MODEL_DIR (ou vazio) mantém o comportamento padrão', () => {
+  it('without PATTERNS_MODEL_DIR (or empty) keeps the default behavior', () => {
     for (const dir of [undefined, '']) {
       const env = freshEnv();
       applyModelEnv(env, dir);

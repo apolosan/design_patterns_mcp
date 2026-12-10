@@ -1,13 +1,13 @@
 /**
- * Auditoria de unicidade do catálogo em data/patterns/*.json.
+ * Uniqueness audit of the catalog in data/patterns/*.json.
  *
- * O seeder usa INSERT OR REPLACE por id e lê os arquivos sem ordenar, então um id
- * repetido em vários arquivos faz o resultado depender da ordem do filesystem.
+ * The seeder uses INSERT OR REPLACE by id and reads files unsorted, so an id
+ * repeated across several files makes the result depend on filesystem order.
  */
 import fs from 'fs';
 import path from 'path';
 
-/** Campos comparados para decidir se duas cópias do mesmo id realmente divergem. */
+/** Fields compared to decide whether two copies of the same id really diverge. */
 const COMPARED_FIELDS = [
   'name',
   'category',
@@ -37,8 +37,8 @@ export interface CatalogAuditReport {
 }
 
 /**
- * Converte um campo de lista em string[]: texto separado por \n, array e array
- * serializado em string representam o mesmo conteúdo.
+ * Converts a list field to string[]: text separated by \n, an array and an array
+ * serialized as a string represent the same content.
  */
 export function toList(value: JsonValue | undefined): string[] {
   if (value === undefined || value === null) return [];
@@ -49,7 +49,7 @@ export function toList(value: JsonValue | undefined): string[] {
       try {
         v = JSON.parse(t) as JsonValue;
       } catch {
-        // texto que apenas começa com "[": permanece string
+        // text that merely starts with "[": stays a string
       }
     }
   }
@@ -67,7 +67,7 @@ function readEntries(file: string): RawPattern[] {
   return Array.isArray(parsed) ? parsed : [parsed];
 }
 
-/** Audita um diretório de patterns e devolve duplicatas, divergências e ids sem arquivo próprio. */
+/** Audits a patterns directory and returns duplicates, divergences and ids without their own file. */
 export function auditCatalog(patternsDir: string): CatalogAuditReport {
   const files = fs
     .readdirSync(patternsDir)

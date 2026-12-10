@@ -1,7 +1,7 @@
 /**
- * Análise de lacunas: compara nomes de patterns extraídos de livros com o catálogo.
- * shortcut: só similaridade lexical (nome/id/tags); embeddings ficam de fora e os PARTIAL
- * passam por revisão humana. Subir para embeddings se a revisão ficar cara.
+ * Gap analysis: compares pattern names extracted from books against the catalog.
+ * shortcut: lexical similarity only (name/id/tags); embeddings are left out and PARTIAL results
+ * go through human review. Upgrade to embeddings if review gets expensive.
  */
 export interface CatalogRef {
   id: string;
@@ -19,7 +19,7 @@ export interface GapResult {
 
 const STOP = new Set(['pattern', 'patterns', 'the', 'a', 'an', 'of', 'and', 'for', 'in', 'to']);
 
-/** Normaliza: minúsculas, sem parênteses, sem pontuação, sem sufixo "pattern". */
+/** Normalizes: lowercase, no parentheses, no punctuation, no "pattern" suffix. */
 export function normalizeName(name: string): string {
   return name
     .toLowerCase()
@@ -37,14 +37,14 @@ const tokens = (s: string): string[] =>
     .filter(w => w !== '' && !STOP.has(w))
     .map(stem);
 
-/** Chave de igualdade: tokens com stem, ordem preservada (stopwords entram, para "in the loop" casar). */
+/** Equality key: stemmed tokens, order preserved (stopwords are kept so "in the loop" matches). */
 const key = (s: string): string =>
   normalizeName(s)
     .split(' ')
     .map(stem)
     .join(' ');
 
-/** Fração das palavras do menor conjunto contidas no maior. */
+/** Fraction of the smaller set's words contained in the larger one. */
 function containment(a: string[], b: string[]): number {
   if (a.length === 0 || b.length === 0) return 0;
   const [small, big] = a.length <= b.length ? [a, b] : [b, a];
@@ -52,7 +52,7 @@ function containment(a: string[], b: string[]): number {
   return small.filter(t => set.has(t)).length / small.length;
 }
 
-/** Classifica um candidato contra o catálogo. PARTIAL exige ≥2 palavras em comum e ≥0,66 de contenção. */
+/** Classifies a candidate against the catalog. PARTIAL requires ≥2 shared words and ≥0.66 containment. */
 export function classifyCandidate(candidate: string, catalog: CatalogRef[]): GapResult {
   const ck = key(candidate);
   const exactId = catalog.find(p => p.id === ck.replace(/ /g, '-'));
