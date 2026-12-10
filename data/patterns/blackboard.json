@@ -4,11 +4,31 @@
     "name": "Blackboard",
     "category": "Behavioral",
     "description": "Artificial intelligence pattern for combining disparate sources of data",
-    "when_to_use": "Complex problem solving\nMultiple knowledge sources\nIncremental solution building\nAI/ML systems",
-    "benefits": "Modular knowledge\nIncremental reasoning\nFlexible architecture\nKnowledge reuse",
-    "drawbacks": "Control complexity\nDebugging difficulty\nPerformance overhead\nSynchronization issues",
-    "use_cases": "Expert systems\nSignal processing\nPattern recognition\nDecision support",
     "complexity": "High",
+    "when_to_use": [
+      "Complex problem solving",
+      "Multiple knowledge sources",
+      "Incremental solution building",
+      "AI/ML systems"
+    ],
+    "benefits": [
+      "Modular knowledge",
+      "Incremental reasoning",
+      "Flexible architecture",
+      "Knowledge reuse"
+    ],
+    "drawbacks": [
+      "Control complexity",
+      "Debugging difficulty",
+      "Performance overhead",
+      "Synchronization issues"
+    ],
+    "use_cases": [
+      "Expert systems",
+      "Signal processing",
+      "Pattern recognition",
+      "Decision support"
+    ],
     "tags": [
       "behavioral",
       "blackboard",

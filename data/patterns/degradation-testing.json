@@ -1,0 +1,52 @@
+[
+  {
+    "id": "degradation-testing",
+    "name": "Degradation Testing",
+    "category": "Testing",
+    "complexity": "Medium",
+    "description": "Monitors and load-tests LLM serving with core metrics (time to first token, end-to-end latency, tokens per second, requests per second) and a regular test routine so performance degradation is caught before users notice.",
+    "when_to_use": [
+      "You operate or depend on LLM serving at scale",
+      "Latency and throughput directly affect user experience",
+      "Model or traffic changes may degrade performance"
+    ],
+    "benefits": [
+      "Early detection of performance regressions",
+      "Shared vocabulary of serving metrics",
+      "Verifies scalability and resilience"
+    ],
+    "drawbacks": [
+      "Load tests with realistic prompts are costly",
+      "Metrics need baselines and alert tuning",
+      "Results vary with prompt and output length"
+    ],
+    "use_cases": [
+      "Capacity planning for chat services",
+      "Regression checks after a model upgrade",
+      "SLO monitoring for LLM APIs"
+    ],
+    "tags": [
+      "llm",
+      "testing",
+      "latency",
+      "throughput",
+      "slo",
+      "monitoring"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 8, Pattern 27: Degradation Testing",
+    "relationships": [
+      {
+        "targetPatternId": "evaluation-monitoring-pattern",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Monitoring signals feed the degradation tests"
+      },
+      {
+        "targetPatternId": "fallback-pattern",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Detected degradation can trigger a fallback"
+      }
+    ]
+  }
+]

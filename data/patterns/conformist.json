@@ -4,11 +4,27 @@
     "name": "Conformist",
     "category": "Domain-Driven Design",
     "description": "Downstream team conforms to upstream team's model without translation",
-    "when_to_use": "Power imbalance\nStandard compliance\nSimple integration",
-    "benefits": "Simple integration\nNo translation layer\nAlignment",
-    "drawbacks": "Model contamination\nLost autonomy\nDependency",
-    "use_cases": "Standard protocols\nVendor APIs\nLegacy systems",
     "complexity": "Low",
+    "when_to_use": [
+      "Power imbalance",
+      "Standard compliance",
+      "Simple integration"
+    ],
+    "benefits": [
+      "Simple integration",
+      "No translation layer",
+      "Alignment"
+    ],
+    "drawbacks": [
+      "Model contamination",
+      "Lost autonomy",
+      "Dependency"
+    ],
+    "use_cases": [
+      "Standard protocols",
+      "Vendor APIs",
+      "Legacy systems"
+    ],
     "tags": [
       "ddd",
       "strategic",

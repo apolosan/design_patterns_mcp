@@ -4,11 +4,27 @@
     "name": "Mobile Caching Pattern",
     "category": "Mobile",
     "description": "Caching strategies optimized for mobile constraints like storage and memory",
-    "when_to_use": "Performance optimization\nOffline capability\nData usage reduction",
-    "benefits": "Improved performance\nReduced data usage\nOffline access",
-    "drawbacks": "Storage limitations\nCache invalidation\nMemory management",
-    "use_cases": "Image caching\nAPI responses\nStatic content",
     "complexity": "Medium",
+    "when_to_use": [
+      "Performance optimization",
+      "Offline capability",
+      "Data usage reduction"
+    ],
+    "benefits": [
+      "Improved performance",
+      "Reduced data usage",
+      "Offline access"
+    ],
+    "drawbacks": [
+      "Storage limitations",
+      "Cache invalidation",
+      "Memory management"
+    ],
+    "use_cases": [
+      "Image caching",
+      "API responses",
+      "Static content"
+    ],
     "tags": [
       "mobile",
       "caching",

@@ -4,11 +4,27 @@
     "name": "Retry with Backoff",
     "category": "Microservices",
     "description": "Automatically retries failed operations with increasing delays",
-    "when_to_use": "Transient failures\nNetwork issues\nService unavailability",
-    "benefits": "Handles transient failures\nImproves reliability\nConfigurable strategy",
-    "drawbacks": "Increased latency\nResource consumption\nPotential cascade",
-    "use_cases": "HTTP requests\nDatabase operations\nMessage processing",
     "complexity": "Low",
+    "when_to_use": [
+      "Transient failures",
+      "Network issues",
+      "Service unavailability"
+    ],
+    "benefits": [
+      "Handles transient failures",
+      "Improves reliability",
+      "Configurable strategy"
+    ],
+    "drawbacks": [
+      "Increased latency",
+      "Resource consumption",
+      "Potential cascade"
+    ],
+    "use_cases": [
+      "HTTP requests",
+      "Database operations",
+      "Message processing"
+    ],
     "tags": [
       "microservices",
       "resilience",

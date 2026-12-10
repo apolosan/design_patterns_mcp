@@ -4,11 +4,31 @@
     "name": "Hierarchical Edge Pattern",
     "category": "Edge Computing",
     "description": "Organizes edge devices in multiple layers for optimized processing and data flow",
-    "when_to_use": "Large-scale IoT deployments\nSmart cities\nIndustrial IoT\nMulti-site deployments",
-    "benefits": "Scalability\nEfficient data flow\nResource optimization\nFault isolation",
-    "drawbacks": "Architecture complexity\nSynchronization challenges\nManagement overhead\nCost",
-    "use_cases": "Smart city infrastructure\nIndustrial automation\nRegional IoT networks\nMulti-tier processing",
     "complexity": "High",
+    "when_to_use": [
+      "Large-scale IoT deployments",
+      "Smart cities",
+      "Industrial IoT",
+      "Multi-site deployments"
+    ],
+    "benefits": [
+      "Scalability",
+      "Efficient data flow",
+      "Resource optimization",
+      "Fault isolation"
+    ],
+    "drawbacks": [
+      "Architecture complexity",
+      "Synchronization challenges",
+      "Management overhead",
+      "Cost"
+    ],
+    "use_cases": [
+      "Smart city infrastructure",
+      "Industrial automation",
+      "Regional IoT networks",
+      "Multi-tier processing"
+    ],
     "tags": [
       "edge",
       "hierarchical",

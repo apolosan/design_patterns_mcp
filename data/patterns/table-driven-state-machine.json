@@ -4,11 +4,33 @@
     "name": "Table-Driven State Machine",
     "category": "Embedded Systems",
     "description": "Implements state machines using data tables for transitions and actions, separating logic from data for easier maintenance and modification",
-    "when_to_use": "Complex state machines with many states and transitions\nSystems requiring runtime reconfiguration\nEmbedded systems with limited code space\nWhen state logic needs to be easily modifiable without code changes",
-    "benefits": "Separation of logic and data\nEasier to modify and extend\nReduced code duplication\nBetter testability\nCompact representation",
-    "drawbacks": "Table maintenance complexity\nDebugging can be harder\nMemory overhead for tables\nLimited expressiveness compared to code",
-    "use_cases": "Protocol parsers\nDevice state management\nUser interface workflows\nCommunication state machines\nProcess control systems",
     "complexity": "Medium",
+    "when_to_use": [
+      "Complex state machines with many states and transitions",
+      "Systems requiring runtime reconfiguration",
+      "Embedded systems with limited code space",
+      "When state logic needs to be easily modifiable without code changes"
+    ],
+    "benefits": [
+      "Separation of logic and data",
+      "Easier to modify and extend",
+      "Reduced code duplication",
+      "Better testability",
+      "Compact representation"
+    ],
+    "drawbacks": [
+      "Table maintenance complexity",
+      "Debugging can be harder",
+      "Memory overhead for tables",
+      "Limited expressiveness compared to code"
+    ],
+    "use_cases": [
+      "Protocol parsers",
+      "Device state management",
+      "User interface workflows",
+      "Communication state machines",
+      "Process control systems"
+    ],
     "tags": [
       "embedded",
       "state-machine",

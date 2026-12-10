@@ -4,11 +4,30 @@
     "name": "Clone Factory (EIP-1167)",
     "category": "Smart Contract Factory",
     "description": "Deploy many identical contracts cheaply using minimal proxy pattern. 10x cheaper than normal deployment.",
-    "when_to_use": "Token factories, vault deployment, many identical contracts",
-    "benefits": "~10x cheaper deployment, predictable addresses, gas-efficient",
-    "drawbacks": "Slight call overhead (~2,600 gas), requires implementation contract",
-    "use_cases": "ERC-20 token factories, vault systems, contract cloning",
     "complexity": "Medium",
+    "when_to_use": [
+      "Token factories, vault deployment, many identical contracts",
+      "Token factories",
+      "vault deployment",
+      "many identical contracts"
+    ],
+    "benefits": [
+      "~10x cheaper deployment, predictable addresses, gas-efficient",
+      "~10x cheaper deployment",
+      "predictable addresses",
+      "gas-efficient"
+    ],
+    "drawbacks": [
+      "Slight call overhead (~2,600 gas), requires implementation contract",
+      "Slight call overhead (~2,600 gas)",
+      "requires implementation contract"
+    ],
+    "use_cases": [
+      "ERC-20 token factories, vault systems, contract cloning",
+      "ERC-20 token factories",
+      "vault systems",
+      "contract cloning"
+    ],
     "tags": [
       "factory",
       "clone",

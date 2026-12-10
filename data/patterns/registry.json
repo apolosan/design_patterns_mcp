@@ -4,11 +4,28 @@
     "name": "Registry Pattern",
     "category": "Enterprise",
     "description": "Well-known object that other objects can use to find common objects and services",
-    "when_to_use": "Global access\nService location\nConfiguration",
-    "benefits": "Global access\nDecoupling\nService location\nConfiguration",
-    "drawbacks": "Global state\nTesting difficulties\nHidden dependencies",
-    "use_cases": "Service locators\nConfiguration\nGlobal objects",
     "complexity": "Medium",
+    "when_to_use": [
+      "Global access",
+      "Service location",
+      "Configuration"
+    ],
+    "benefits": [
+      "Global access",
+      "Decoupling",
+      "Service location",
+      "Configuration"
+    ],
+    "drawbacks": [
+      "Global state",
+      "Testing difficulties",
+      "Hidden dependencies"
+    ],
+    "use_cases": [
+      "Service locators",
+      "Configuration",
+      "Global objects"
+    ],
     "tags": [
       "enterprise",
       "registry",

@@ -4,11 +4,37 @@
     "name": "Interrupt Service Routine",
     "category": "Embedded Systems",
     "description": "Handles asynchronous hardware events with minimal, time-critical code that quickly services the interrupt and defers complex processing to main execution context",
-    "when_to_use": "Hardware event handling\nReal-time response requirements\nAsynchronous I/O operations\nTime-critical signal processing\nDevice driver implementation\nSensor data acquisition",
-    "benefits": "Fast response to hardware events\nMinimal interrupt latency\nSeparation of urgent vs. complex processing\nEfficient resource utilization\nPredictable timing behavior",
-    "drawbacks": "Complex concurrency management\nLimited operations in ISR context\nPotential for race conditions\nDebugging challenges\nStack usage considerations",
-    "use_cases": "UART/serial communication\nTimer events\nGPIO pin changes\nADC/DAC conversions\nDMA completion\nExternal device interrupts",
     "complexity": "High",
+    "when_to_use": [
+      "Hardware event handling",
+      "Real-time response requirements",
+      "Asynchronous I/O operations",
+      "Time-critical signal processing",
+      "Device driver implementation",
+      "Sensor data acquisition"
+    ],
+    "benefits": [
+      "Fast response to hardware events",
+      "Minimal interrupt latency",
+      "Separation of urgent vs. complex processing",
+      "Efficient resource utilization",
+      "Predictable timing behavior"
+    ],
+    "drawbacks": [
+      "Complex concurrency management",
+      "Limited operations in ISR context",
+      "Potential for race conditions",
+      "Debugging challenges",
+      "Stack usage considerations"
+    ],
+    "use_cases": [
+      "UART/serial communication",
+      "Timer events",
+      "GPIO pin changes",
+      "ADC/DAC conversions",
+      "DMA completion",
+      "External device interrupts"
+    ],
     "tags": [
       "embedded",
       "interrupt",

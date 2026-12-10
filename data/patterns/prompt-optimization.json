@@ -1,0 +1,57 @@
+[
+  {
+    "id": "prompt-optimization",
+    "name": "Prompt Optimization",
+    "category": "AI/ML",
+    "complexity": "Medium",
+    "description": "Adds a level of indirection between the application and the model: prompts are templates that an optimizer tunes automatically against evaluation data for a given model version, so a model upgrade means re-optimizing instead of rewriting prompts.",
+    "when_to_use": [
+      "You depend on a model version that will change",
+      "Prompt quality is measured with evaluation data",
+      "Hand-tuned prompts keep breaking when models are swapped"
+    ],
+    "benefits": [
+      "Portability across model versions",
+      "Systematic improvement driven by metrics",
+      "Removes manual prompt trial and error"
+    ],
+    "drawbacks": [
+      "Needs a good evaluation dataset",
+      "Optimization runs cost tokens",
+      "Can overfit to the evaluation set"
+    ],
+    "use_cases": [
+      "Migrating to a new LLM version",
+      "Tuning extraction or classification prompts",
+      "Maintaining many prompts across teams"
+    ],
+    "tags": [
+      "llm",
+      "prompts",
+      "optimization",
+      "evaluation",
+      "dspy"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 6, Pattern 20: Prompt Optimization",
+    "relationships": [
+      {
+        "targetPatternId": "prompt-engineering",
+        "type": "extends",
+        "strength": 0.7,
+        "description": "Automates what prompt engineering does by hand"
+      },
+      {
+        "targetPatternId": "dependency-injection",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Both add indirection so the concrete model or prompt can change independently"
+      },
+      {
+        "targetPatternId": "llm-as-judge",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "Judge scores drive the optimizer"
+      }
+    ]
+  }
+]

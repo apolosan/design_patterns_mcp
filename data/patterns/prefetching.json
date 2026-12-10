@@ -4,11 +4,27 @@
     "name": "Prefetching Pattern",
     "category": "Performance",
     "description": "Loads data in advance based on predicted access patterns",
-    "when_to_use": "Predictable access patterns\nLatency reduction\nUser experience",
-    "benefits": "Reduced latency\nBetter user experience\nProactive loading",
-    "drawbacks": "Wasted resources\nComplex prediction\nCache pollution",
-    "use_cases": "Web page resources\nDatabase records\nContent delivery",
     "complexity": "High",
+    "when_to_use": [
+      "Predictable access patterns",
+      "Latency reduction",
+      "User experience"
+    ],
+    "benefits": [
+      "Reduced latency",
+      "Better user experience",
+      "Proactive loading"
+    ],
+    "drawbacks": [
+      "Wasted resources",
+      "Complex prediction",
+      "Cache pollution"
+    ],
+    "use_cases": [
+      "Web page resources",
+      "Database records",
+      "Content delivery"
+    ],
     "tags": [
       "performance",
       "prefetch",

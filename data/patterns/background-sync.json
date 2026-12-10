@@ -4,11 +4,27 @@
     "name": "Background Sync Pattern",
     "category": "Mobile",
     "description": "Synchronizes data in background to keep app updated without user intervention",
-    "when_to_use": "Data synchronization\nReal-time updates\nBackground processing",
-    "benefits": "Up-to-date data\nAutomatic synchronization\nBetter user experience",
-    "drawbacks": "Battery consumption\nBackground processing limits\nComplex implementation",
-    "use_cases": "Social apps\nMessaging\nContent updates",
     "complexity": "High",
+    "when_to_use": [
+      "Data synchronization",
+      "Real-time updates",
+      "Background processing"
+    ],
+    "benefits": [
+      "Up-to-date data",
+      "Automatic synchronization",
+      "Better user experience"
+    ],
+    "drawbacks": [
+      "Battery consumption",
+      "Background processing limits",
+      "Complex implementation"
+    ],
+    "use_cases": [
+      "Social apps",
+      "Messaging",
+      "Content updates"
+    ],
     "tags": [
       "mobile",
       "sync",

@@ -4,11 +4,28 @@
     "name": "Token-Weighted Voting",
     "category": "DAO Governance",
     "description": "1 token = 1 vote governance Problem: Democratic decisions aligned with stake",
-    "when_to_use": "Voting power proportional to token holdings",
-    "benefits": "Simple, Sybil-resistant, stake-aligned",
-    "drawbacks": "Plutocratic, whale dominance, low participation",
-    "use_cases": "DAO governance, protocol parameters, treasury",
     "complexity": "Medium",
+    "when_to_use": [
+      "Voting power proportional to token holdings"
+    ],
+    "benefits": [
+      "Simple, Sybil-resistant, stake-aligned",
+      "Simple",
+      "Sybil-resistant",
+      "stake-aligned"
+    ],
+    "drawbacks": [
+      "Plutocratic, whale dominance, low participation",
+      "Plutocratic",
+      "whale dominance",
+      "low participation"
+    ],
+    "use_cases": [
+      "DAO governance, protocol parameters, treasury",
+      "DAO governance",
+      "protocol parameters",
+      "treasury"
+    ],
     "tags": [
       "governance",
       "dao",

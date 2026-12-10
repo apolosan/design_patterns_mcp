@@ -4,11 +4,26 @@
     "name": "Decorator",
     "category": "Structural",
     "description": "Adds new functionality to objects dynamically without altering their structure",
-    "when_to_use": "Add responsibilities dynamically\nAvoid subclass explosion\nFlexible alternative to inheritance",
-    "benefits": "Single Responsibility\nOpen/Closed principle\nRuntime decoration",
-    "drawbacks": "Many small objects\nDebugging difficulty",
-    "use_cases": "Stream processing\nUI component enhancement\nMiddleware pipelines",
     "complexity": "Medium",
+    "when_to_use": [
+      "Add responsibilities dynamically",
+      "Avoid subclass explosion",
+      "Flexible alternative to inheritance"
+    ],
+    "benefits": [
+      "Single Responsibility",
+      "Open/Closed principle",
+      "Runtime decoration"
+    ],
+    "drawbacks": [
+      "Many small objects",
+      "Debugging difficulty"
+    ],
+    "use_cases": [
+      "Stream processing",
+      "UI component enhancement",
+      "Middleware pipelines"
+    ],
     "tags": [
       "structural",
       "wrapper",

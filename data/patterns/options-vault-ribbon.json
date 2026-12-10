@@ -4,11 +4,30 @@
     "name": "Options Vault (Ribbon Finance)",
     "category": "DeFi Derivatives",
     "description": "Automated options strategies (covered calls, cash-secured puts). Weekly options selling for yield.",
-    "when_to_use": "Automated options strategies, yield generation from volatility",
-    "benefits": "Automated professional strategies, consistent yield, risk-defined",
-    "drawbacks": "Capped upside (covered calls), strategy risk, options complexity",
-    "use_cases": "Ribbon Finance vaults, covered call strategies, options yield",
     "complexity": "Very High",
+    "when_to_use": [
+      "Automated options strategies, yield generation from volatility",
+      "Automated options strategies",
+      "yield generation from volatility"
+    ],
+    "benefits": [
+      "Automated professional strategies, consistent yield, risk-defined",
+      "Automated professional strategies",
+      "consistent yield",
+      "risk-defined"
+    ],
+    "drawbacks": [
+      "Capped upside (covered calls), strategy risk, options complexity",
+      "Capped upside (covered calls)",
+      "strategy risk",
+      "options complexity"
+    ],
+    "use_cases": [
+      "Ribbon Finance vaults, covered call strategies, options yield",
+      "Ribbon Finance vaults",
+      "covered call strategies",
+      "options yield"
+    ],
     "tags": [
       "defi",
       "options",

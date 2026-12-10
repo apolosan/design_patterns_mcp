@@ -4,11 +4,30 @@
     "name": "Data Preprocessing",
     "category": "Machine Learning",
     "description": "Techniques for cleaning, transforming, and preparing raw data for machine learning models",
-    "when_to_use": "Raw data with noise or missing values\nInconsistent data formats\nNeed for feature scaling or normalization\nData integration from multiple sources",
-    "benefits": "Improved model accuracy\nReduced training time\nBetter generalization\nCleaner data insights",
-    "drawbacks": "Can be time-consuming\nMay lose information\nRequires domain knowledge",
-    "use_cases": "Feature engineering\nData cleaning pipelines\nETL processes\nMachine learning workflows",
     "complexity": "Medium",
+    "when_to_use": [
+      "Raw data with noise or missing values",
+      "Inconsistent data formats",
+      "Need for feature scaling or normalization",
+      "Data integration from multiple sources"
+    ],
+    "benefits": [
+      "Improved model accuracy",
+      "Reduced training time",
+      "Better generalization",
+      "Cleaner data insights"
+    ],
+    "drawbacks": [
+      "Can be time-consuming",
+      "May lose information",
+      "Requires domain knowledge"
+    ],
+    "use_cases": [
+      "Feature engineering",
+      "Data cleaning pipelines",
+      "ETL processes",
+      "Machine learning workflows"
+    ],
     "tags": [
       "machine-learning",
       "data-cleaning",

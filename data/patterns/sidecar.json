@@ -4,11 +4,28 @@
     "name": "Sidecar",
     "category": "Microservices",
     "description": "Deploys helper processes alongside main service for cross-cutting concerns",
-    "when_to_use": "Cross-cutting concerns\nLanguage diversity\nInfrastructure services",
-    "benefits": "Language independence\nSeparation of concerns\nReusability",
-    "drawbacks": "Resource overhead\nComplexity\nNetwork hops",
-    "use_cases": "Logging\nMonitoring\nSecurity\nService mesh",
     "complexity": "Medium",
+    "when_to_use": [
+      "Cross-cutting concerns",
+      "Language diversity",
+      "Infrastructure services"
+    ],
+    "benefits": [
+      "Language independence",
+      "Separation of concerns",
+      "Reusability"
+    ],
+    "drawbacks": [
+      "Resource overhead",
+      "Complexity",
+      "Network hops"
+    ],
+    "use_cases": [
+      "Logging",
+      "Monitoring",
+      "Security",
+      "Service mesh"
+    ],
     "tags": [
       "microservices",
       "deployment",

@@ -4,11 +4,28 @@
     "name": "Monitor Object",
     "category": "Concurrency",
     "description": "Synchronizes concurrent method execution to ensure only one method runs at a time",
-    "when_to_use": "Thread-safe objects\nMethod synchronization\nCritical sections",
-    "benefits": "Thread safety\nSimplicity\nEncapsulation\nData integrity",
-    "drawbacks": "Performance bottleneck\nDeadlock risk\nLimited concurrency",
-    "use_cases": "Shared resources\nCritical sections\nState management",
     "complexity": "Medium",
+    "when_to_use": [
+      "Thread-safe objects",
+      "Method synchronization",
+      "Critical sections"
+    ],
+    "benefits": [
+      "Thread safety",
+      "Simplicity",
+      "Encapsulation",
+      "Data integrity"
+    ],
+    "drawbacks": [
+      "Performance bottleneck",
+      "Deadlock risk",
+      "Limited concurrency"
+    ],
+    "use_cases": [
+      "Shared resources",
+      "Critical sections",
+      "State management"
+    ],
     "tags": [
       "concurrency",
       "synchronization",

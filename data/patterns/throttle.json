@@ -4,11 +4,27 @@
     "name": "Throttle Pattern",
     "category": "Reactive",
     "description": "Limits emissions to at most one value per specified time interval",
-    "when_to_use": "Rate limiting\nPerformance optimization\nEvent control",
-    "benefits": "Rate control\nPerformance protection\nConsistent timing",
-    "drawbacks": "Missed events\nTiming complexity\nResponse delays",
-    "use_cases": "Scroll events\nMouse movements\nAPI calls",
     "complexity": "Medium",
+    "when_to_use": [
+      "Rate limiting",
+      "Performance optimization",
+      "Event control"
+    ],
+    "benefits": [
+      "Rate control",
+      "Performance protection",
+      "Consistent timing"
+    ],
+    "drawbacks": [
+      "Missed events",
+      "Timing complexity",
+      "Response delays"
+    ],
+    "use_cases": [
+      "Scroll events",
+      "Mouse movements",
+      "API calls"
+    ],
     "tags": [
       "reactive",
       "throttle",

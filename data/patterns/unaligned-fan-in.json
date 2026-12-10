@@ -4,6 +4,7 @@
     "name": "Unaligned Fan-In",
     "category": "Data Engineering",
     "description": "Joins streams whose records arrive without shared event-time alignment. Combines records based on key equality and arrival proximity, using a sliding buffer rather than strict window boundaries. Tolerates skew and out-of-order arrival.",
+    "complexity": "Medium",
     "when_to_use": [
       "Upstream sources lack synchronized clocks or watermarks",
       "High skew between streams makes time-alignment impractical",
@@ -24,7 +25,6 @@
       "Probabilistic record linkage in ETL",
       "Multi-vendor customer data fusion"
     ],
-    "complexity": "Medium",
     "tags": [
       "data-engineering",
       "streaming",

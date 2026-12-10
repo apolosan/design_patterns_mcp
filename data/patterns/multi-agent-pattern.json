@@ -4,11 +4,28 @@
     "name": "Multi-Agent Pattern",
     "category": "AI/ML",
     "description": "Multiple specialized agents collaborate to solve complex problems",
-    "when_to_use": "Complex workflows\nSpecialized expertise needed\nParallel processing",
-    "benefits": "Specialization\nScalability\nParallel processing\nExpertise distribution",
-    "drawbacks": "Coordination complexity\nCommunication overhead\nConsistency challenges",
-    "use_cases": "Software development\nResearch analysis\nContent creation",
     "complexity": "Very High",
+    "when_to_use": [
+      "Complex workflows",
+      "Specialized expertise needed",
+      "Parallel processing"
+    ],
+    "benefits": [
+      "Specialization",
+      "Scalability",
+      "Parallel processing",
+      "Expertise distribution"
+    ],
+    "drawbacks": [
+      "Coordination complexity",
+      "Communication overhead",
+      "Consistency challenges"
+    ],
+    "use_cases": [
+      "Software development",
+      "Research analysis",
+      "Content creation"
+    ],
     "tags": [
       "multi-agent",
       "collaboration",

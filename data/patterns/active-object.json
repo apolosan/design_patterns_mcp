@@ -4,11 +4,28 @@
     "name": "Active Object",
     "category": "Concurrency",
     "description": "Decouples method execution from method invocation using asynchronous messaging",
-    "when_to_use": "Asynchronous execution\nRequest queuing\nConcurrent services",
-    "benefits": "Asynchronous execution\nDecoupling\nRequest queuing\nConcurrency",
-    "drawbacks": "Complex implementation\nMemory overhead\nDebugging difficulty",
-    "use_cases": "Concurrent services\nAsynchronous APIs\nMessage processing",
     "complexity": "High",
+    "when_to_use": [
+      "Asynchronous execution",
+      "Request queuing",
+      "Concurrent services"
+    ],
+    "benefits": [
+      "Asynchronous execution",
+      "Decoupling",
+      "Request queuing",
+      "Concurrency"
+    ],
+    "drawbacks": [
+      "Complex implementation",
+      "Memory overhead",
+      "Debugging difficulty"
+    ],
+    "use_cases": [
+      "Concurrent services",
+      "Asynchronous APIs",
+      "Message processing"
+    ],
     "tags": [
       "concurrency",
       "asynchronous",

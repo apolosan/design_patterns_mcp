@@ -4,11 +4,27 @@
     "name": "Message Aggregator",
     "category": "Integration",
     "description": "Combines multiple related messages into single composite message",
-    "when_to_use": "Related messages\nBatch processing\nPerformance optimization",
-    "benefits": "Batch processing\nPerformance optimization\nReduced overhead",
-    "drawbacks": "Aggregation complexity\nTiming issues\nMemory usage",
-    "use_cases": "Order processing\nBatch operations\nPerformance optimization",
     "complexity": "High",
+    "when_to_use": [
+      "Related messages",
+      "Batch processing",
+      "Performance optimization"
+    ],
+    "benefits": [
+      "Batch processing",
+      "Performance optimization",
+      "Reduced overhead"
+    ],
+    "drawbacks": [
+      "Aggregation complexity",
+      "Timing issues",
+      "Memory usage"
+    ],
+    "use_cases": [
+      "Order processing",
+      "Batch operations",
+      "Performance optimization"
+    ],
     "tags": [
       "integration",
       "aggregation",

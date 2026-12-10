@@ -4,11 +4,28 @@
     "name": "Lock-Free Programming",
     "category": "Concurrency",
     "description": "Concurrent programming without using locks, using atomic operations",
-    "when_to_use": "High performance\nReal-time systems\nLock contention issues",
-    "benefits": "No deadlocks\nHigh performance\nScalability\nReal-time suitability",
-    "drawbacks": "Complex implementation\nPlatform dependent\nABA problem",
-    "use_cases": "High-frequency trading\nReal-time systems\nPerformance-critical code",
     "complexity": "High",
+    "when_to_use": [
+      "High performance",
+      "Real-time systems",
+      "Lock contention issues"
+    ],
+    "benefits": [
+      "No deadlocks",
+      "High performance",
+      "Scalability",
+      "Real-time suitability"
+    ],
+    "drawbacks": [
+      "Complex implementation",
+      "Platform dependent",
+      "ABA problem"
+    ],
+    "use_cases": [
+      "High-frequency trading",
+      "Real-time systems",
+      "Performance-critical code"
+    ],
     "tags": [
       "concurrency",
       "lock-free",

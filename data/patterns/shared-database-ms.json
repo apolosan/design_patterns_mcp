@@ -4,11 +4,27 @@
     "name": "Shared Database (Anti-pattern)",
     "category": "Microservices",
     "description": "Multiple services share same database - generally an anti-pattern",
-    "when_to_use": "Legacy constraints\nTight coupling acceptable\nSimple scenarios",
-    "benefits": "Simple queries\nData consistency\nReduced complexity",
-    "drawbacks": "Tight coupling\nDeployment dependencies\nScaling limitations",
-    "use_cases": "Legacy systems\nMonolith decomposition\nSimple applications",
     "complexity": "Low",
+    "when_to_use": [
+      "Legacy constraints",
+      "Tight coupling acceptable",
+      "Simple scenarios"
+    ],
+    "benefits": [
+      "Simple queries",
+      "Data consistency",
+      "Reduced complexity"
+    ],
+    "drawbacks": [
+      "Tight coupling",
+      "Deployment dependencies",
+      "Scaling limitations"
+    ],
+    "use_cases": [
+      "Legacy systems",
+      "Monolith decomposition",
+      "Simple applications"
+    ],
     "tags": [
       "microservices",
       "data",

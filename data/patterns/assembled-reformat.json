@@ -1,0 +1,50 @@
+[
+  {
+    "id": "assembled-reformat",
+    "name": "Assembled Reformat",
+    "category": "AI/ML",
+    "complexity": "Low",
+    "description": "Assembles the risky facts (specifications, prices, names) from reliable sources such as databases or extraction systems, then asks the LLM only to reformat that accurate text into pleasant prose, limiting hallucination to style.",
+    "when_to_use": [
+      "Some attributes would be harmful if hallucinated",
+      "A trustworthy source holds those facts",
+      "The raw assembled text reads poorly"
+    ],
+    "benefits": [
+      "Facts are accurate by construction",
+      "LLM is used only for presentation",
+      "Simple to verify"
+    ],
+    "drawbacks": [
+      "Needs structured source data",
+      "The model may still alter facts when rewriting, so validate",
+      "Less creative output"
+    ],
+    "use_cases": [
+      "Product descriptions from catalog data",
+      "Reports from database rows",
+      "Summaries of extracted documents"
+    ],
+    "tags": [
+      "llm",
+      "hallucination",
+      "reformatting",
+      "grounding"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 9, Pattern 30: Assembled Reformat",
+    "relationships": [
+      {
+        "targetPatternId": "trustworthy-generation",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Both reduce the chance of ungrounded content"
+      },
+      {
+        "targetPatternId": "template-generation",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Both limit what the model is free to invent"
+      }
+    ]
+  }
+]

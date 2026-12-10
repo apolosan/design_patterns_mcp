@@ -4,11 +4,19 @@
     "name": "Event Delegation Pattern",
     "category": "Async/Event-Driven",
     "description": "Using event bubbling to handle events on parent elements instead of individual child elements",
-    "when_to_use": "Many similar elements, dynamic content, performance-critical applications",
-    "benefits": "Memory efficient, handles dynamic elements, simpler event management",
-    "drawbacks": "Requires bubbling events, potential for misfires, event.stopPropagation issues",
-    "use_cases": "Lists, tables, dynamic menus, large DOM trees",
     "complexity": "Low",
+    "when_to_use": [
+      "Many similar elements, dynamic content, performance-critical applications"
+    ],
+    "benefits": [
+      "Memory efficient, handles dynamic elements, simpler event management"
+    ],
+    "drawbacks": [
+      "Requires bubbling events, potential for misfires, event.stopPropagation issues"
+    ],
+    "use_cases": [
+      "Lists, tables, dynamic menus, large DOM trees"
+    ],
     "tags": [
       "javascript",
       "events",

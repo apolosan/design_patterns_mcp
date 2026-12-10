@@ -4,11 +4,28 @@
     "name": "Layered Architecture",
     "category": "Architectural",
     "description": "Organizes application into horizontal layers with defined responsibilities",
-    "when_to_use": "Traditional enterprise apps\nClear separation needed\nTeam specialization",
-    "benefits": "Separation of concerns\nTeam organization\nFamiliar pattern\nTechnology isolation",
-    "drawbacks": "Rigid structure\nPerformance overhead\nTight coupling risk",
-    "use_cases": "Enterprise applications\nWeb applications\nTraditional systems",
     "complexity": "Medium",
+    "when_to_use": [
+      "Traditional enterprise apps",
+      "Clear separation needed",
+      "Team specialization"
+    ],
+    "benefits": [
+      "Separation of concerns",
+      "Team organization",
+      "Familiar pattern",
+      "Technology isolation"
+    ],
+    "drawbacks": [
+      "Rigid structure",
+      "Performance overhead",
+      "Tight coupling risk"
+    ],
+    "use_cases": [
+      "Enterprise applications",
+      "Web applications",
+      "Traditional systems"
+    ],
     "tags": [
       "layers",
       "separation",

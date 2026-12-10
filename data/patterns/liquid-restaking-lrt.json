@@ -4,11 +4,31 @@
     "name": "Liquid Restaking Token (LRT)",
     "category": "Restaking",
     "description": "Liquidity for restaked positions via wrapped tokens. Composable restaking, DeFi integration.",
-    "when_to_use": "Liquidity while restaking, DeFi composability, yield optimization",
-    "benefits": "Liquidity while restaking, composable in DeFi, additional yield layers",
-    "drawbacks": "Smart contract risk, de-pegging risk, complexity stacking",
-    "use_cases": "ether.fi eETH, Puffer Finance, Renzo ezETH",
     "complexity": "Very High",
+    "when_to_use": [
+      "Liquidity while restaking, DeFi composability, yield optimization",
+      "Liquidity while restaking",
+      "DeFi composability",
+      "yield optimization"
+    ],
+    "benefits": [
+      "Liquidity while restaking, composable in DeFi, additional yield layers",
+      "Liquidity while restaking",
+      "composable in DeFi",
+      "additional yield layers"
+    ],
+    "drawbacks": [
+      "Smart contract risk, de-pegging risk, complexity stacking",
+      "Smart contract risk",
+      "de-pegging risk",
+      "complexity stacking"
+    ],
+    "use_cases": [
+      "ether.fi eETH, Puffer Finance, Renzo ezETH",
+      "ether.fi eETH",
+      "Puffer Finance",
+      "Renzo ezETH"
+    ],
     "tags": [
       "restaking",
       "lrt",

@@ -4,11 +4,19 @@
     "name": "Closures Pattern",
     "category": "Functional",
     "description": "Functions that capture and modify their environment, maintaining state between invocations",
-    "when_to_use": "Encapsulation, callbacks, stateful operations, event handlers, builders",
-    "benefits": "Encapsulation, flexibility, state management, composability",
-    "drawbacks": "Memory leaks, debugging complexity, performance overhead",
-    "use_cases": "Event handlers, builders, state machines, memoization, DSLs",
     "complexity": "Medium",
+    "when_to_use": [
+      "Encapsulation, callbacks, stateful operations, event handlers, builders"
+    ],
+    "benefits": [
+      "Encapsulation, flexibility, state management, composability"
+    ],
+    "drawbacks": [
+      "Memory leaks, debugging complexity, performance overhead"
+    ],
+    "use_cases": [
+      "Event handlers, builders, state machines, memoization, DSLs"
+    ],
     "tags": [
       "functional",
       "kotlin",

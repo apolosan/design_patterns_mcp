@@ -4,11 +4,27 @@
     "name": "Digital Twin Pattern",
     "category": "IoT",
     "description": "Digital replica of physical device that mirrors its state and behavior",
-    "when_to_use": "Simulation\nPredictive maintenance\nSystem optimization",
-    "benefits": "Simulation capability\nPredictive analytics\nSystem optimization",
-    "drawbacks": "Model complexity\nSynchronization overhead\nComputational requirements",
-    "use_cases": "Manufacturing\nSmart buildings\nPredictive maintenance",
     "complexity": "High",
+    "when_to_use": [
+      "Simulation",
+      "Predictive maintenance",
+      "System optimization"
+    ],
+    "benefits": [
+      "Simulation capability",
+      "Predictive analytics",
+      "System optimization"
+    ],
+    "drawbacks": [
+      "Model complexity",
+      "Synchronization overhead",
+      "Computational requirements"
+    ],
+    "use_cases": [
+      "Manufacturing",
+      "Smart buildings",
+      "Predictive maintenance"
+    ],
     "tags": [
       "iot",
       "twin",

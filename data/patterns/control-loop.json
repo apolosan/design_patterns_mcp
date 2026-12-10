@@ -1,0 +1,43 @@
+[
+  {
+    "id": "control-loop",
+    "name": "Control Loop (Reconciliation)",
+    "category": "Cloud-Native",
+    "description": "Continuously compares the desired state with the observed state and takes the smallest actions needed to converge them, repeating forever and tolerating missed events.",
+    "complexity": "Medium",
+    "when_to_use": [
+      "Self-healing infrastructure",
+      "Declarative systems",
+      "Handling drift and partial failure"
+    ],
+    "benefits": [
+      "Self-healing and convergent",
+      "Idempotent, level-triggered logic",
+      "Tolerates lost events and restarts"
+    ],
+    "drawbacks": [
+      "Needs idempotent actions",
+      "Convergence is eventual",
+      "Hot loops and thrashing if poorly tuned"
+    ],
+    "use_cases": [
+      "Kubernetes controllers",
+      "Autoscalers",
+      "Infrastructure reconcilers"
+    ],
+    "tags": [
+      "reconciliation",
+      "desired-state",
+      "controller",
+      "self-healing"
+    ],
+    "relationships": [
+      {
+        "targetPatternId": "operator-pattern",
+        "type": "enables",
+        "strength": 0.7,
+        "description": "Operators implement reconciliation control loops"
+      }
+    ]
+  }
+]

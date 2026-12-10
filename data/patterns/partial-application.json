@@ -4,11 +4,28 @@
     "name": "Partial Application Pattern",
     "category": "Functional",
     "description": "Fixes some arguments of function to produce new function with fewer parameters",
-    "when_to_use": "Code reuse\nConfiguration\nSpecialization",
-    "benefits": "Code reuse\nSpecialization\nCleaner interfaces\nConfiguration",
-    "drawbacks": "Memory overhead\nDebugging complexity\nPerformance cost",
-    "use_cases": "Database queries\nValidators\nEvent handlers",
     "complexity": "Medium",
+    "when_to_use": [
+      "Code reuse",
+      "Configuration",
+      "Specialization"
+    ],
+    "benefits": [
+      "Code reuse",
+      "Specialization",
+      "Cleaner interfaces",
+      "Configuration"
+    ],
+    "drawbacks": [
+      "Memory overhead",
+      "Debugging complexity",
+      "Performance cost"
+    ],
+    "use_cases": [
+      "Database queries",
+      "Validators",
+      "Event handlers"
+    ],
     "tags": [
       "functional",
       "partial",

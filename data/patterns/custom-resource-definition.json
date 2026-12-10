@@ -1,0 +1,43 @@
+[
+  {
+    "id": "custom-resource-definition",
+    "name": "Custom Resource Definition (CRD)",
+    "category": "Cloud-Native",
+    "description": "Extends the Kubernetes API with a new resource kind and schema, so domain objects are declared, stored and versioned like built-in resources and can be reconciled by a controller.",
+    "complexity": "Medium",
+    "when_to_use": [
+      "Exposing domain concepts as declarative Kubernetes objects",
+      "Building an operator",
+      "Standardising platform APIs for teams"
+    ],
+    "benefits": [
+      "Declarative, versioned domain API",
+      "Reuses Kubernetes storage, RBAC and tooling",
+      "Foundation for operators"
+    ],
+    "drawbacks": [
+      "A CRD without a controller does nothing",
+      "Schema evolution and conversion are hard",
+      "Adds load to the API server"
+    ],
+    "use_cases": [
+      "Database operators",
+      "Certificate and ingress managers",
+      "Internal platform abstractions"
+    ],
+    "tags": [
+      "kubernetes",
+      "crd",
+      "declarative",
+      "api"
+    ],
+    "relationships": [
+      {
+        "targetPatternId": "operator-pattern",
+        "type": "enables",
+        "strength": 0.7,
+        "description": "Operators use CRDs to extend the Kubernetes API"
+      }
+    ]
+  }
+]

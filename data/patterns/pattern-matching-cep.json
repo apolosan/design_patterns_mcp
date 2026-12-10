@@ -4,11 +4,31 @@
     "name": "Pattern Matching (CEP) Pattern",
     "category": "Stream Processing",
     "description": "Detects complex patterns in event streams using sequence matching and temporal constraints",
-    "when_to_use": "Fraud detection\nSystem monitoring\nIoT event correlation\nComplex alerting",
-    "benefits": "Pattern detection\nComplex event correlation\nEarly warning\nAutomated response",
-    "drawbacks": "Pattern complexity\nPerformance overhead\nState management\nFalse positives",
-    "use_cases": "Fraud detection\nAnomaly detection\nBehavior analysis\nProcess monitoring",
     "complexity": "High",
+    "when_to_use": [
+      "Fraud detection",
+      "System monitoring",
+      "IoT event correlation",
+      "Complex alerting"
+    ],
+    "benefits": [
+      "Pattern detection",
+      "Complex event correlation",
+      "Early warning",
+      "Automated response"
+    ],
+    "drawbacks": [
+      "Pattern complexity",
+      "Performance overhead",
+      "State management",
+      "False positives"
+    ],
+    "use_cases": [
+      "Fraud detection",
+      "Anomaly detection",
+      "Behavior analysis",
+      "Process monitoring"
+    ],
     "tags": [
       "stream-processing",
       "cep",

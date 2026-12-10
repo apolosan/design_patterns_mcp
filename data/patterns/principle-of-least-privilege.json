@@ -4,11 +4,27 @@
     "name": "Principle of Least Privilege",
     "category": "Security",
     "description": "Grants minimum necessary permissions required to perform specific tasks",
-    "when_to_use": "Access control design\nSecurity architecture\nRisk minimization",
-    "benefits": "Risk minimization\nSecurity enhancement\nDamage limitation",
-    "drawbacks": "Administrative overhead\nUser experience impact\nComplex permission management",
-    "use_cases": "System access\nApplication permissions\nDatabase access",
     "complexity": "Medium",
+    "when_to_use": [
+      "Access control design",
+      "Security architecture",
+      "Risk minimization"
+    ],
+    "benefits": [
+      "Risk minimization",
+      "Security enhancement",
+      "Damage limitation"
+    ],
+    "drawbacks": [
+      "Administrative overhead",
+      "User experience impact",
+      "Complex permission management"
+    ],
+    "use_cases": [
+      "System access",
+      "Application permissions",
+      "Database access"
+    ],
     "tags": [
       "security",
       "privilege",

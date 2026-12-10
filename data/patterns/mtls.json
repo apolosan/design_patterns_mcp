@@ -4,11 +4,31 @@
     "name": "mTLS Pattern",
     "category": "Security",
     "description": "Implements mutual authentication where both client and server present certificates",
-    "when_to_use": "Service-to-service authentication\nZero trust networks\nEncrypted service communication\nService mesh deployments",
-    "benefits": "Mutual authentication\nEncryption\nIdentity verification\nCompliance",
-    "drawbacks": "Certificate management\nInfrastructure complexity\nPerformance overhead\nOperational complexity",
-    "use_cases": "Service mesh\nMicroservices communication\nZero trust architecture\nAPI security",
     "complexity": "High",
+    "when_to_use": [
+      "Service-to-service authentication",
+      "Zero trust networks",
+      "Encrypted service communication",
+      "Service mesh deployments"
+    ],
+    "benefits": [
+      "Mutual authentication",
+      "Encryption",
+      "Identity verification",
+      "Compliance"
+    ],
+    "drawbacks": [
+      "Certificate management",
+      "Infrastructure complexity",
+      "Performance overhead",
+      "Operational complexity"
+    ],
+    "use_cases": [
+      "Service mesh",
+      "Microservices communication",
+      "Zero trust architecture",
+      "API security"
+    ],
     "tags": [
       "security",
       "mtls",

@@ -4,11 +4,27 @@
     "name": "Authentication Pattern",
     "category": "Security",
     "description": "Verifies identity of users or systems before granting access",
-    "when_to_use": "User verification\nSystem access control\nIdentity management",
-    "benefits": "Identity verification\nAccess control\nSecurity enforcement",
-    "drawbacks": "User experience impact\nImplementation complexity\nCredential management",
-    "use_cases": "User login systems\nAPI authentication\nSystem access",
     "complexity": "Medium",
+    "when_to_use": [
+      "User verification",
+      "System access control",
+      "Identity management"
+    ],
+    "benefits": [
+      "Identity verification",
+      "Access control",
+      "Security enforcement"
+    ],
+    "drawbacks": [
+      "User experience impact",
+      "Implementation complexity",
+      "Credential management"
+    ],
+    "use_cases": [
+      "User login systems",
+      "API authentication",
+      "System access"
+    ],
     "tags": [
       "security",
       "authentication",

@@ -4,11 +4,34 @@
     "name": "React Server Components (RSC)",
     "category": "React Server Components",
     "description": "Server-rendered components in React 18+. Default in Next.js App Router. Zero client JS.",
-    "when_to_use": "Data fetching, SEO, performance, reducing client bundle",
-    "benefits": "Zero client JS, direct DB access, better performance, automatic code splitting",
-    "drawbacks": "Cannot use hooks, event handlers, or browser APIs",
-    "use_cases": "Server data fetching, static content, SEO pages, dashboard data",
     "complexity": "High",
+    "when_to_use": [
+      "Data fetching, SEO, performance, reducing client bundle",
+      "Data fetching",
+      "SEO",
+      "performance",
+      "reducing client bundle"
+    ],
+    "benefits": [
+      "Zero client JS, direct DB access, better performance, automatic code splitting",
+      "Zero client JS",
+      "direct DB access",
+      "better performance",
+      "automatic code splitting"
+    ],
+    "drawbacks": [
+      "Cannot use hooks, event handlers, or browser APIs",
+      "Cannot use hooks",
+      "event handlers",
+      "or browser APIs"
+    ],
+    "use_cases": [
+      "Server data fetching, static content, SEO pages, dashboard data",
+      "Server data fetching",
+      "static content",
+      "SEO pages",
+      "dashboard data"
+    ],
     "tags": [
       "react",
       "rsc",

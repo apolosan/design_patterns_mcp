@@ -4,16 +4,28 @@
     "name": "Checkpointer",
     "category": "Error Management",
     "description": "The Checkpointer pattern ensures recoverability for continuous data processing workflows by tracking progress. It is particularly critical in stream processing where applications work on continuously arriving events stored in append-only logs.",
-    "when_to_use": "[\"Stream processing recovery\",\"Need to resume from failure\"]",
-    "benefits": "[\"Enables fault recovery\",\"Tracks processing progress\"]",
-    "drawbacks": "[\"State management\",\"Potential data reprocessing\"]",
-    "use_cases": "[\"Streaming applications\",\"Long-running jobs\"]",
     "complexity": "Medium",
+    "when_to_use": [
+      "Stream processing recovery",
+      "Need to resume from failure"
+    ],
+    "benefits": [
+      "Enables fault recovery",
+      "Tracks processing progress"
+    ],
+    "drawbacks": [
+      "State management",
+      "Potential data reprocessing"
+    ],
+    "use_cases": [
+      "Streaming applications",
+      "Long-running jobs"
+    ],
     "tags": [
-      "[\"error-management\"",
-      "\"checkpointing\"",
-      "\"recovery\"",
-      "\"data-engineering\"]"
+      "error-management",
+      "checkpointing",
+      "recovery",
+      "data-engineering"
     ]
   }
 ]

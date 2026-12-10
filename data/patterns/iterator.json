@@ -4,11 +4,26 @@
     "name": "Iterator",
     "category": "Behavioral",
     "description": "Provides sequential access to elements without exposing underlying representation",
-    "when_to_use": "Sequential access\nHide internal structure\nMultiple traversal algorithms",
-    "benefits": "Single Responsibility\nParallel iteration\nSimplified collections",
-    "drawbacks": "Overkill for simple collections\nSynchronization issues",
-    "use_cases": "Collection traversal\nDatabase cursors\nFile reading",
     "complexity": "Low",
+    "when_to_use": [
+      "Sequential access",
+      "Hide internal structure",
+      "Multiple traversal algorithms"
+    ],
+    "benefits": [
+      "Single Responsibility",
+      "Parallel iteration",
+      "Simplified collections"
+    ],
+    "drawbacks": [
+      "Overkill for simple collections",
+      "Synchronization issues"
+    ],
+    "use_cases": [
+      "Collection traversal",
+      "Database cursors",
+      "File reading"
+    ],
     "tags": [
       "behavioral",
       "traversal",

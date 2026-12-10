@@ -4,11 +4,29 @@
     "name": "Burn-and-Mint Bridge",
     "category": "Cross-Chain",
     "description": "Burn tokens on source, mint on destination. For native multi-chain tokens.",
-    "when_to_use": "Native multi-chain tokens, no canonical chain, symmetric chains",
-    "benefits": "No custodial risk, symmetric design, scalable to N chains",
-    "drawbacks": "Requires token contract control on all chains, irreversible burns",
-    "use_cases": "Circle USDC, native multi-chain protocols",
     "complexity": "Medium",
+    "when_to_use": [
+      "Native multi-chain tokens, no canonical chain, symmetric chains",
+      "Native multi-chain tokens",
+      "no canonical chain",
+      "symmetric chains"
+    ],
+    "benefits": [
+      "No custodial risk, symmetric design, scalable to N chains",
+      "No custodial risk",
+      "symmetric design",
+      "scalable to N chains"
+    ],
+    "drawbacks": [
+      "Requires token contract control on all chains, irreversible burns",
+      "Requires token contract control on all chains",
+      "irreversible burns"
+    ],
+    "use_cases": [
+      "Circle USDC, native multi-chain protocols",
+      "Circle USDC",
+      "native multi-chain protocols"
+    ],
     "tags": [
       "cross-chain",
       "bridge",

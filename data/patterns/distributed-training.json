@@ -1,0 +1,64 @@
+[
+  {
+    "id": "distributed-training",
+    "name": "Distributed Training Pattern",
+    "category": "AI/ML",
+    "description": "Distributes model training across multiple machines or GPUs to handle large datasets and models that exceed single-machine capabilities",
+    "complexity": "Very High",
+    "when_to_use": [
+      "Training data exceeds single machine memory",
+      "Model training time is prohibitively long",
+      "Large-scale deep learning models",
+      "Need to scale training to production datasets"
+    ],
+    "benefits": [
+      "Drastically reduced training time",
+      "Handle massive datasets",
+      "Scale to hundreds of GPUs",
+      "Enable larger model architectures",
+      "Cost-effective for large workloads"
+    ],
+    "drawbacks": [
+      "Complex setup and debugging",
+      "Communication overhead",
+      "Requires specialized frameworks",
+      "Potential gradient synchronization issues",
+      "Infrastructure costs"
+    ],
+    "use_cases": [
+      "Large language model training (GPT, BERT)",
+      "Computer vision on massive image datasets",
+      "Recommendation systems with billions of users",
+      "Scientific simulations and research",
+      "Traffic pattern analysis at city scale"
+    ],
+    "tags": [
+      "distributed-computing",
+      "training",
+      "scalability",
+      "deep-learning",
+      "parallelism"
+    ],
+    "problem": "Training large deep learning models on massive datasets requires computational resources beyond a single machine's capacity",
+    "solution": "Parallelize training across multiple compute nodes using data parallelism (split data) or model parallelism (split model), with synchronized gradient updates",
+    "related_patterns": [
+      "Model Parallelism",
+      "data-partitioning",
+      "load-balancing"
+    ],
+    "code_examples": [
+      {
+        "language": "python",
+        "code": "import torch\nimport torch.nn as nn\nimport torch.distributed as dist\nfrom torch.nn.parallel import DistributedDataParallel as DDP\nfrom torch.utils.data.distributed import DistributedSampler\n\ndef setup_distributed(rank, world_size):\n    \"\"\"Initialize distributed training environment\"\"\"\n    dist.init_process_group(\n        backend='nccl',  # Use 'gloo' for CPU\n        init_method='env://',\n        world_size=world_size,\n        rank=rank\n    )\n\ndef cleanup_distributed():\n    \"\"\"Clean up distributed training\"\"\"\n    dist.destroy_process_group()\n\nclass DistributedTrainer:\n    def __init__(self, model, rank, world_size):\n        self.rank = rank\n        self.world_size = world_size\n        \n        # Move model to GPU\n        self.device = torch.device(f'cuda:{rank}')\n        model = model.to(self.device)\n        \n        # Wrap model with DDP\n        self.model = DDP(model, device_ids=[rank])\n        \n    def train(self, train_loader, epochs=10):\n        optimizer = torch.optim.Adam(self.model.parameters(), lr=0.001)\n        criterion = nn.CrossEntropyLoss()\n        \n        for epoch in range(epochs):\n            self.model.train()\n            for batch_idx, (data, target) in enumerate(train_loader):\n                data, target = data.to(self.device), target.to(self.device)\n                \n                optimizer.zero_grad()\n                output = self.model(data)\n                loss = criterion(output, target)\n                loss.backward()\n                optimizer.step()\n                \n                if batch_idx % 100 == 0 and self.rank == 0:\n                    print(f'Epoch {epoch}, Batch {batch_idx}, Loss: {loss.item():.4f}')\n\n# Main training function\ndef main():\n    rank = int(os.environ['RANK'])\n    world_size = int(os.environ['WORLD_SIZE'])\n    \n    setup_distributed(rank, world_size)\n    \n    # Create model\n    model = YourModel()\n    \n    # Create distributed sampler\n    train_dataset = YourDataset()\n    train_sampler = DistributedSampler(\n        train_dataset,\n        num_replicas=world_size,\n        rank=rank\n    )\n    \n    train_loader = torch.utils.data.DataLoader(\n        train_dataset,\n        batch_size=32,\n        sampler=train_sampler\n    )\n    \n    # Train\n    trainer = DistributedTrainer(model, rank, world_size)\n    trainer.train(train_loader)\n    \n    cleanup_distributed()\n\nif __name__ == '__main__':\n    main()"
+      },
+      {
+        "language": "python",
+        "code": "# Using PyTorch Lightning for simplified distributed training\nimport pytorch_lightning as pl\nfrom torch.utils.data import DataLoader\n\nclass DistributedLightningModel(pl.LightningModule):\n    def __init__(self, model):\n        super().__init__()\n        self.model = model\n        self.criterion = nn.CrossEntropyLoss()\n        \n    def forward(self, x):\n        return self.model(x)\n    \n    def training_step(self, batch, batch_idx):\n        x, y = batch\n        y_hat = self(x)\n        loss = self.criterion(y_hat, y)\n        self.log('train_loss', loss)\n        return loss\n    \n    def configure_optimizers(self):\n        return torch.optim.Adam(self.parameters(), lr=0.001)\n\n# Trainer with distributed strategy\nmodel = DistributedLightningModel(YourModel())\n\ntrainer = pl.Trainer(\n    accelerator='gpu',\n    devices=4,  # Use 4 GPUs\n    strategy='ddp',  # Distributed Data Parallel\n    max_epochs=10,\n    precision=16  # Mixed precision for faster training\n)\n\ntrain_loader = DataLoader(train_dataset, batch_size=32, num_workers=4)\ntrainer.fit(model, train_loader)"
+      },
+      {
+        "language": "python",
+        "code": "# TensorFlow distributed training\nimport tensorflow as tf\n\nclass DistributedTensorFlowTrainer:\n    def __init__(self, num_gpus=4):\n        # Create distribution strategy\n        self.strategy = tf.distribute.MirroredStrategy(\n            devices=[f'/gpu:{i}' for i in range(num_gpus)]\n        )\n        print(f'Number of devices: {self.strategy.num_replicas_in_sync}')\n        \n    def create_model(self):\n        with self.strategy.scope():\n            model = tf.keras.Sequential([\n                tf.keras.layers.Dense(128, activation='relu'),\n                tf.keras.layers.Dense(64, activation='relu'),\n                tf.keras.layers.Dense(10, activation='softmax')\n            ])\n            \n            model.compile(\n                optimizer='adam',\n                loss='sparse_categorical_crossentropy',\n                metrics=['accuracy']\n            )\n        return model\n    \n    def train(self, train_dataset, epochs=10):\n        # Distribute dataset\n        dist_dataset = self.strategy.experimental_distribute_dataset(train_dataset)\n        \n        model = self.create_model()\n        \n        # Training loop\n        model.fit(\n            dist_dataset,\n            epochs=epochs,\n            verbose=1\n        )\n        \n        return model\n\n# Usage\ntrainer = DistributedTensorFlowTrainer(num_gpus=4)\ntrain_dataset = tf.data.Dataset.from_tensor_slices((X_train, y_train)).batch(32)\nmodel = trainer.train(train_dataset, epochs=10)"
+      }
+    ]
+  }
+]

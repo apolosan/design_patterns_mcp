@@ -4,11 +4,27 @@
     "name": "Test Spy",
     "category": "Testing",
     "description": "Records information about how it was called for later verification",
-    "when_to_use": "Interaction verification\nCall tracking\nBehavior testing",
-    "benefits": "Call verification\nArgument capture\nInteraction testing",
-    "drawbacks": "Complex setup\nState management\nVerification complexity",
-    "use_cases": "Logging verification\nEvent tracking\nCallback testing",
     "complexity": "Medium",
+    "when_to_use": [
+      "Interaction verification",
+      "Call tracking",
+      "Behavior testing"
+    ],
+    "benefits": [
+      "Call verification",
+      "Argument capture",
+      "Interaction testing"
+    ],
+    "drawbacks": [
+      "Complex setup",
+      "State management",
+      "Verification complexity"
+    ],
+    "use_cases": [
+      "Logging verification",
+      "Event tracking",
+      "Callback testing"
+    ],
     "tags": [
       "testing",
       "spy",

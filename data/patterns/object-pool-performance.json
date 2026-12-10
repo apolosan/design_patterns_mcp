@@ -4,11 +4,27 @@
     "name": "Object Pool (Performance)",
     "category": "Performance",
     "description": "Reuses expensive objects to avoid creation and garbage collection overhead",
-    "when_to_use": "Expensive object creation\nHigh-frequency allocation\nMemory optimization",
-    "benefits": "Reduced allocation\nBetter memory usage\nPredictable performance",
-    "drawbacks": "Pool management overhead\nMemory waste\nLifecycle complexity",
-    "use_cases": "Database connections\nThread pools\nGraphics objects",
     "complexity": "Medium",
+    "when_to_use": [
+      "Expensive object creation",
+      "High-frequency allocation",
+      "Memory optimization"
+    ],
+    "benefits": [
+      "Reduced allocation",
+      "Better memory usage",
+      "Predictable performance"
+    ],
+    "drawbacks": [
+      "Pool management overhead",
+      "Memory waste",
+      "Lifecycle complexity"
+    ],
+    "use_cases": [
+      "Database connections",
+      "Thread pools",
+      "Graphics objects"
+    ],
     "tags": [
       "performance",
       "pool",

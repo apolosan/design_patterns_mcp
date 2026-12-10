@@ -4,11 +4,32 @@
     "name": "React Testing Library Pattern",
     "category": "React Testing",
     "description": "User-centric testing with React Testing Library. Test components as users interact.",
-    "when_to_use": "Component testing, integration testing, user behavior testing",
-    "benefits": "User-focused, encourages accessible code, simple API, maintainable",
-    "drawbacks": "Learning curve, can be verbose for complex scenarios",
-    "use_cases": "Form validation, user interactions, accessibility, component behavior",
     "complexity": "Medium",
+    "when_to_use": [
+      "Component testing, integration testing, user behavior testing",
+      "Component testing",
+      "integration testing",
+      "user behavior testing"
+    ],
+    "benefits": [
+      "User-focused, encourages accessible code, simple API, maintainable",
+      "User-focused",
+      "encourages accessible code",
+      "simple API",
+      "maintainable"
+    ],
+    "drawbacks": [
+      "Learning curve, can be verbose for complex scenarios",
+      "Learning curve",
+      "can be verbose for complex scenarios"
+    ],
+    "use_cases": [
+      "Form validation, user interactions, accessibility, component behavior",
+      "Form validation",
+      "user interactions",
+      "accessibility",
+      "component behavior"
+    ],
     "tags": [
       "react",
       "testing",

@@ -2,13 +2,33 @@
   {
     "id": "sidecar-pattern",
     "name": "Sidecar Pattern",
-    "category": "Cloud Native",
+    "category": "Cloud-Native",
     "description": "Deploys secondary container alongside main application container for infrastructure concerns",
-    "when_to_use": "Multiple apps needing same infrastructure\nSeparation of infrastructure from business logic\nCross-cutting concerns\nMicroservices standardization",
-    "benefits": "Infrastructure modularity\nTechnology independence\nReusability\nSeparation of concerns",
-    "drawbacks": "Resource overhead\nNetwork complexity\nConfiguration complexity\nDebugging challenges",
-    "use_cases": "Service mesh proxies\nLogging and monitoring\nSecret injection\nProtocol translation",
     "complexity": "Low",
+    "when_to_use": [
+      "Multiple apps needing same infrastructure",
+      "Separation of infrastructure from business logic",
+      "Cross-cutting concerns",
+      "Microservices standardization"
+    ],
+    "benefits": [
+      "Infrastructure modularity",
+      "Technology independence",
+      "Reusability",
+      "Separation of concerns"
+    ],
+    "drawbacks": [
+      "Resource overhead",
+      "Network complexity",
+      "Configuration complexity",
+      "Debugging challenges"
+    ],
+    "use_cases": [
+      "Service mesh proxies",
+      "Logging and monitoring",
+      "Secret injection",
+      "Protocol translation"
+    ],
     "tags": [
       "cloud-native",
       "deployment",

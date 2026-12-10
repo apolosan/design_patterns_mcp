@@ -18,6 +18,7 @@ import { HealthCheckService } from '../health/health-check-service.js';
 import { DatabaseHealthCheck } from '../health/database-health-check.js';
 import { VectorOperationsHealthCheck } from '../health/vector-operations-health-check.js';
 import { EmbeddingCoverageHealthCheck } from '../health/embedding-coverage-health-check.js';
+import { EmbeddingServiceHealthCheck } from '../health/embedding-service-health-check.js';
 import { LLMBridgeHealthCheck } from '../health/llm-bridge-health-check.js';
 import { HealthStatus, type HealthCheck, type HealthCheckResult } from '../health/types.js';
 import { CacheService } from '../services/cache.js';
@@ -214,6 +215,8 @@ export function configureContainer(config: MCPServerConfig): SimpleContainer {
     return new DatabaseManager({
       filename: config.databasePath,
       options: {
+        // Plugin do Claude Code: catálogo imutável em runtime, nada é gravado ao encerrar.
+        readonly: process.env.DATABASE_READONLY === 'true',
         verbose:
           config.logLevel === 'debug'
             ? (message: string) => logger.debug('database', message)
@@ -572,6 +575,11 @@ export function configureContainer(config: MCPServerConfig): SimpleContainer {
       TOKENS.EMBEDDING_COVERAGE_HEALTH_CHECK
     );
     healthService.registerHealthCheck(coverageCheck);
+    healthService.registerHealthCheck(
+      new EmbeddingServiceHealthCheck(
+        container.getService<SemanticSearchService>(TOKENS.SEMANTIC_SEARCH).getEmbeddingAdapter()
+      )
+    );
 
     // Note: Hybrid search health check is optional and registered separately if needed
     return healthService;

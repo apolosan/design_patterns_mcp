@@ -4,11 +4,28 @@
     "name": "Pure Function Pattern",
     "category": "Functional",
     "description": "Functions with no side effects that always return same output for same input",
-    "when_to_use": "Predictable behavior\nTesting\nParallel processing",
-    "benefits": "Testable\nCacheable\nParallelizable\nNo side effects",
-    "drawbacks": "Limited applicability\nState management complexity\nIO restrictions",
-    "use_cases": "Calculations\nTransformations\nValidation",
     "complexity": "Low",
+    "when_to_use": [
+      "Predictable behavior",
+      "Testing",
+      "Parallel processing"
+    ],
+    "benefits": [
+      "Testable",
+      "Cacheable",
+      "Parallelizable",
+      "No side effects"
+    ],
+    "drawbacks": [
+      "Limited applicability",
+      "State management complexity",
+      "IO restrictions"
+    ],
+    "use_cases": [
+      "Calculations",
+      "Transformations",
+      "Validation"
+    ],
     "tags": [
       "pure",
       "functional",

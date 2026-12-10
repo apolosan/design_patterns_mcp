@@ -4,11 +4,31 @@
     "name": "Saga Pattern",
     "category": "Event-Driven",
     "description": "Coordinates distributed transactions across multiple services using sequence of local transactions with compensation",
-    "when_to_use": "Cross-service transactions\nLong-running business processes\nMicroservices without distributed transactions\nDistributed order processing",
-    "benefits": "No two-phase commit\nLong-running transactions\nService independence\nCompensation handling",
-    "drawbacks": "Eventual consistency\nCompensation complexity\nDebugging difficulty\nRace conditions",
-    "use_cases": "Order processing\nBooking systems\nMulti-step workflows\nDistributed payments",
     "complexity": "High",
+    "when_to_use": [
+      "Cross-service transactions",
+      "Long-running business processes",
+      "Microservices without distributed transactions",
+      "Distributed order processing"
+    ],
+    "benefits": [
+      "No two-phase commit",
+      "Long-running transactions",
+      "Service independence",
+      "Compensation handling"
+    ],
+    "drawbacks": [
+      "Eventual consistency",
+      "Compensation complexity",
+      "Debugging difficulty",
+      "Race conditions"
+    ],
+    "use_cases": [
+      "Order processing",
+      "Booking systems",
+      "Multi-step workflows",
+      "Distributed payments"
+    ],
     "tags": [
       "event-driven",
       "distributed-transaction",

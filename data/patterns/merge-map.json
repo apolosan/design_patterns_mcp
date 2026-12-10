@@ -4,11 +4,27 @@
     "name": "MergeMap Pattern",
     "category": "Reactive",
     "description": "Projects emissions to inner observables and merges all results",
-    "when_to_use": "Concurrent operations\nParallel processing\nOrder independence",
-    "benefits": "Concurrency\nParallel execution\nHigh throughput",
-    "drawbacks": "Order loss\nResource consumption\nComplexity",
-    "use_cases": "Parallel API calls\nFile processing\nConcurrent operations",
     "complexity": "High",
+    "when_to_use": [
+      "Concurrent operations",
+      "Parallel processing",
+      "Order independence"
+    ],
+    "benefits": [
+      "Concurrency",
+      "Parallel execution",
+      "High throughput"
+    ],
+    "drawbacks": [
+      "Order loss",
+      "Resource consumption",
+      "Complexity"
+    ],
+    "use_cases": [
+      "Parallel API calls",
+      "File processing",
+      "Concurrent operations"
+    ],
     "tags": [
       "reactive",
       "merge",

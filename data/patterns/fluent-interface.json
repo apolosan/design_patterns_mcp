@@ -4,11 +4,30 @@
     "name": "Fluent Interface",
     "category": "Behavioral",
     "description": "Design an API to be method chained so that it reads like a DSL",
-    "when_to_use": "Readable APIs\nMethod chaining\nDSL creation\nConfiguration builders",
-    "benefits": "Readable code\nMethod chaining\nDSL-like syntax\nExpressive APIs",
-    "drawbacks": "Implementation complexity\nDebugging difficulty\nReturn type management",
-    "use_cases": "Query builders\nConfiguration objects\nTest data builders\nAPI design",
     "complexity": "Medium",
+    "when_to_use": [
+      "Readable APIs",
+      "Method chaining",
+      "DSL creation",
+      "Configuration builders"
+    ],
+    "benefits": [
+      "Readable code",
+      "Method chaining",
+      "DSL-like syntax",
+      "Expressive APIs"
+    ],
+    "drawbacks": [
+      "Implementation complexity",
+      "Debugging difficulty",
+      "Return type management"
+    ],
+    "use_cases": [
+      "Query builders",
+      "Configuration objects",
+      "Test data builders",
+      "API design"
+    ],
     "tags": [
       "behavioral",
       "fluent-interface",

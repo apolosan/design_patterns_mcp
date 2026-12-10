@@ -1,0 +1,51 @@
+[
+  {
+    "id": "backtracking",
+    "name": "Backtracking",
+    "category": "Algorithms",
+    "complexity": "Medium",
+    "description": "Solves a problem by building a solution step by step with recursion, and when a step leads to a dead end it undoes that step and tries the next alternative, exploring the search space without enumerating complete invalid candidates.",
+    "when_to_use": [
+      "The solution is a sequence of choices subject to constraints",
+      "You can detect early that a partial solution cannot succeed",
+      "Examples include puzzles, mazes and constraint problems"
+    ],
+    "benefits": [
+      "Prunes large parts of the search space",
+      "Simple recursive structure",
+      "Finds all solutions or the first valid one"
+    ],
+    "drawbacks": [
+      "Worst case is still exponential",
+      "Needs a good constraint check to prune early",
+      "Deep recursion can hit stack limits"
+    ],
+    "use_cases": [
+      "Sudoku and N-queens solvers",
+      "Maze and path finding",
+      "Generating permutations or combinations with constraints"
+    ],
+    "tags": [
+      "recursion",
+      "search",
+      "constraints",
+      "algorithm",
+      "undo"
+    ],
+    "source": "Mak, Software Design for Python Programmers (Manning), Chapter 15, Backtracking",
+    "relationships": [
+      {
+        "targetPatternId": "tail-recursion",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Both rely on recursion; backtracking adds undoing choices"
+      },
+      {
+        "targetPatternId": "state-machine-pattern-typed",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Search states can be modeled explicitly"
+      }
+    ]
+  }
+]

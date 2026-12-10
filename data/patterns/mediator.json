@@ -4,11 +4,26 @@
     "name": "Mediator",
     "category": "Behavioral",
     "description": "Defines how a set of objects interact through a central mediator",
-    "when_to_use": "Complex communication\nReusable components\nDecoupling",
-    "benefits": "Reduced dependencies\nReusability\nSimplified maintenance",
-    "drawbacks": "God object risk\nComplexity",
-    "use_cases": "Chat rooms\nAir traffic control\nUI component communication",
     "complexity": "Medium",
+    "when_to_use": [
+      "Complex communication",
+      "Reusable components",
+      "Decoupling"
+    ],
+    "benefits": [
+      "Reduced dependencies",
+      "Reusability",
+      "Simplified maintenance"
+    ],
+    "drawbacks": [
+      "God object risk",
+      "Complexity"
+    ],
+    "use_cases": [
+      "Chat rooms",
+      "Air traffic control",
+      "UI component communication"
+    ],
     "tags": [
       "behavioral",
       "communication",

@@ -4,11 +4,27 @@
     "name": "Emergency Stop / Circuit Breaker",
     "category": "Smart Contract Security",
     "description": "Pause contract in case of discovered vulnerability Problem: Need to halt operations during security incidents",
-    "when_to_use": "Pausable pattern with whenNotPaused modifier",
-    "benefits": "Safety mechanism, limits exploit damage, recovery time",
-    "drawbacks": "Centralization risk, can lock funds, admin trust",
-    "use_cases": "All production contracts, high-value DeFi protocols",
     "complexity": "Low",
+    "when_to_use": [
+      "Pausable pattern with whenNotPaused modifier"
+    ],
+    "benefits": [
+      "Safety mechanism, limits exploit damage, recovery time",
+      "Safety mechanism",
+      "limits exploit damage",
+      "recovery time"
+    ],
+    "drawbacks": [
+      "Centralization risk, can lock funds, admin trust",
+      "Centralization risk",
+      "can lock funds",
+      "admin trust"
+    ],
+    "use_cases": [
+      "All production contracts, high-value DeFi protocols",
+      "All production contracts",
+      "high-value DeFi protocols"
+    ],
     "tags": [
       "security",
       "pausable",

@@ -4,11 +4,27 @@
     "name": "Lazy Loading",
     "category": "Data Access",
     "description": "Defers loading of data until it is actually needed",
-    "when_to_use": "Large object graphs\nPerformance optimization\nMemory constraints",
-    "benefits": "Performance optimization\nMemory efficiency\nOn-demand loading",
-    "drawbacks": "N+1 query problem\nComplex implementation\nDelayed loading",
-    "use_cases": "ORM frameworks\nLarge datasets\nPerformance-critical applications",
     "complexity": "Medium",
+    "when_to_use": [
+      "Large object graphs",
+      "Performance optimization",
+      "Memory constraints"
+    ],
+    "benefits": [
+      "Performance optimization",
+      "Memory efficiency",
+      "On-demand loading"
+    ],
+    "drawbacks": [
+      "N+1 query problem",
+      "Complex implementation",
+      "Delayed loading"
+    ],
+    "use_cases": [
+      "ORM frameworks",
+      "Large datasets",
+      "Performance-critical applications"
+    ],
     "tags": [
       "data-access",
       "optimization",

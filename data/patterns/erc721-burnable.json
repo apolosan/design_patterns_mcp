@@ -4,11 +4,31 @@
     "name": "ERC-721 Burnable",
     "category": "NFT",
     "description": "NFTs that can be permanently destroyed. Reduces supply, enables deflationary mechanics.",
-    "when_to_use": "Deflationary NFTs, redemption mechanisms, gamification",
-    "benefits": "Reduces supply, creates scarcity, enables redemption mechanics",
-    "drawbacks": "Irreversible, requires access control, potential loss",
-    "use_cases": "Burn-to-redeem, deflationary collections, game item consumption",
     "complexity": "Low",
+    "when_to_use": [
+      "Deflationary NFTs, redemption mechanisms, gamification",
+      "Deflationary NFTs",
+      "redemption mechanisms",
+      "gamification"
+    ],
+    "benefits": [
+      "Reduces supply, creates scarcity, enables redemption mechanics",
+      "Reduces supply",
+      "creates scarcity",
+      "enables redemption mechanics"
+    ],
+    "drawbacks": [
+      "Irreversible, requires access control, potential loss",
+      "Irreversible",
+      "requires access control",
+      "potential loss"
+    ],
+    "use_cases": [
+      "Burn-to-redeem, deflationary collections, game item consumption",
+      "Burn-to-redeem",
+      "deflationary collections",
+      "game item consumption"
+    ],
     "tags": [
       "nft",
       "erc721",

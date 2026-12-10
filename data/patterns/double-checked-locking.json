@@ -4,11 +4,27 @@
     "name": "Double-Checked Locking",
     "category": "Concurrency",
     "description": "Reduces locking overhead when implementing lazy initialization",
-    "when_to_use": "Lazy initialization\nPerformance optimization\nSingleton pattern",
-    "benefits": "Performance optimization\nLazy initialization\nReduced locking",
-    "drawbacks": "Complex implementation\nMemory model issues\nError-prone",
-    "use_cases": "Singleton pattern\nLazy loading\nResource initialization",
     "complexity": "High",
+    "when_to_use": [
+      "Lazy initialization",
+      "Performance optimization",
+      "Singleton pattern"
+    ],
+    "benefits": [
+      "Performance optimization",
+      "Lazy initialization",
+      "Reduced locking"
+    ],
+    "drawbacks": [
+      "Complex implementation",
+      "Memory model issues",
+      "Error-prone"
+    ],
+    "use_cases": [
+      "Singleton pattern",
+      "Lazy loading",
+      "Resource initialization"
+    ],
     "tags": [
       "concurrency",
       "initialization",

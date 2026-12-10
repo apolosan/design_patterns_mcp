@@ -4,11 +4,27 @@
     "name": "ReentrancyGuard",
     "category": "Smart Contract Security",
     "description": "Modifier-based mutex lock to prevent reentrant calls Problem: Need systematic reentrancy protection across multiple functions",
-    "when_to_use": "Use mutex state variable with nonReentrant modifier",
-    "benefits": "Easy implementation, comprehensive, battle-tested (OpenZeppelin)",
-    "drawbacks": "Gas cost (~2,900), storage slot overhead",
-    "use_cases": "DeFi protocols, token contracts, multi-function protection",
     "complexity": "Low",
+    "when_to_use": [
+      "Use mutex state variable with nonReentrant modifier"
+    ],
+    "benefits": [
+      "Easy implementation, comprehensive, battle-tested (OpenZeppelin)",
+      "Easy implementation",
+      "comprehensive",
+      "battle-tested (OpenZeppelin)"
+    ],
+    "drawbacks": [
+      "Gas cost (~2,900), storage slot overhead",
+      "Gas cost (~2,900)",
+      "storage slot overhead"
+    ],
+    "use_cases": [
+      "DeFi protocols, token contracts, multi-function protection",
+      "DeFi protocols",
+      "token contracts",
+      "multi-function protection"
+    ],
     "tags": [
       "security",
       "reentrancy",

@@ -4,11 +4,27 @@
     "name": "Claim Check Pattern",
     "category": "Cloud-Native",
     "description": "Stores large message payloads separately and passes only references",
-    "when_to_use": "Large message payloads\nMessage size limits\nCost optimization",
-    "benefits": "Reduced message size\nLower messaging costs\nBetter performance",
-    "drawbacks": "Additional storage\nComplexity\nReference management",
-    "use_cases": "File processing workflows\nLarge data transfers\nMessage queues",
     "complexity": "Medium",
+    "when_to_use": [
+      "Large message payloads",
+      "Message size limits",
+      "Cost optimization"
+    ],
+    "benefits": [
+      "Reduced message size",
+      "Lower messaging costs",
+      "Better performance"
+    ],
+    "drawbacks": [
+      "Additional storage",
+      "Complexity",
+      "Reference management"
+    ],
+    "use_cases": [
+      "File processing workflows",
+      "Large data transfers",
+      "Message queues"
+    ],
     "tags": [
       "messaging",
       "storage",

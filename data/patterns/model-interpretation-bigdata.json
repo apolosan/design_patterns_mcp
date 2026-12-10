@@ -4,11 +4,34 @@
     "name": "Model Interpretation for Big Data",
     "category": "Big Data Analysis",
     "description": "Techniques to explain and interpret machine learning models, ensuring transparency and accountability in big data applications",
-    "when_to_use": "Regulatory compliance\nModel debugging\nFeature importance analysis\nBias detection\nStakeholder communication",
-    "benefits": "Increases model trust\nIdentifies biases\nSupports regulatory compliance\nImproves model debugging\nEnhances decision-making",
-    "drawbacks": "Computational overhead\nMay reduce accuracy\nComplex implementation\nLimited for some model types",
-    "use_cases": "Financial risk assessment\nHealthcare diagnostics\nAutonomous systems\nCredit scoring\nLegal decision support",
     "complexity": "High",
+    "when_to_use": [
+      "Regulatory compliance",
+      "Model debugging",
+      "Feature importance analysis",
+      "Bias detection",
+      "Stakeholder communication"
+    ],
+    "benefits": [
+      "Increases model trust",
+      "Identifies biases",
+      "Supports regulatory compliance",
+      "Improves model debugging",
+      "Enhances decision-making"
+    ],
+    "drawbacks": [
+      "Computational overhead",
+      "May reduce accuracy",
+      "Complex implementation",
+      "Limited for some model types"
+    ],
+    "use_cases": [
+      "Financial risk assessment",
+      "Healthcare diagnostics",
+      "Autonomous systems",
+      "Credit scoring",
+      "Legal decision support"
+    ],
     "tags": [
       "big-data",
       "model-interpretation",

@@ -4,11 +4,27 @@
     "name": "Streaming Integration",
     "category": "Integration",
     "description": "Continuous processing of data streams for real-time integration",
-    "when_to_use": "Real-time processing\nContinuous data\nLow latency",
-    "benefits": "Real-time processing\nLow latency\nContinuous flow",
-    "drawbacks": "Complex implementation\nResource intensive\nError handling",
-    "use_cases": "Real-time analytics\nEvent streaming\nLive data feeds",
     "complexity": "High",
+    "when_to_use": [
+      "Real-time processing",
+      "Continuous data",
+      "Low latency"
+    ],
+    "benefits": [
+      "Real-time processing",
+      "Low latency",
+      "Continuous flow"
+    ],
+    "drawbacks": [
+      "Complex implementation",
+      "Resource intensive",
+      "Error handling"
+    ],
+    "use_cases": [
+      "Real-time analytics",
+      "Event streaming",
+      "Live data feeds"
+    ],
     "tags": [
       "integration",
       "streaming",

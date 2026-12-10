@@ -4,11 +4,27 @@
     "name": "Spatial Partitioning (Performance)",
     "category": "Performance",
     "description": "Divides space into regions to optimize spatial queries and reduce search complexity",
-    "when_to_use": "Spatial data\nCollision detection\nProximity searches",
-    "benefits": "Faster queries\nReduced complexity\nScalable searches",
-    "drawbacks": "Implementation complexity\nMemory overhead\nDynamic updates",
-    "use_cases": "Collision detection\nGeographic systems\nSpatial databases",
     "complexity": "High",
+    "when_to_use": [
+      "Spatial data",
+      "Collision detection",
+      "Proximity searches"
+    ],
+    "benefits": [
+      "Faster queries",
+      "Reduced complexity",
+      "Scalable searches"
+    ],
+    "drawbacks": [
+      "Implementation complexity",
+      "Memory overhead",
+      "Dynamic updates"
+    ],
+    "use_cases": [
+      "Collision detection",
+      "Geographic systems",
+      "Spatial databases"
+    ],
     "tags": [
       "performance",
       "spatial",

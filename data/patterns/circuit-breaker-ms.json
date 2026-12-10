@@ -4,11 +4,28 @@
     "name": "Circuit Breaker (Microservices)",
     "category": "Microservices",
     "description": "Prevents cascading failures in distributed systems",
-    "when_to_use": "Service dependencies\nFault tolerance\nResilience",
-    "benefits": "Failure isolation\nFast failure\nSystem stability\nResource protection",
-    "drawbacks": "False positives\nConfiguration complexity\nMonitoring overhead",
-    "use_cases": "External service calls\nDatabase connections\nInter-service communication",
     "complexity": "Medium",
+    "when_to_use": [
+      "Service dependencies",
+      "Fault tolerance",
+      "Resilience"
+    ],
+    "benefits": [
+      "Failure isolation",
+      "Fast failure",
+      "System stability",
+      "Resource protection"
+    ],
+    "drawbacks": [
+      "False positives",
+      "Configuration complexity",
+      "Monitoring overhead"
+    ],
+    "use_cases": [
+      "External service calls",
+      "Database connections",
+      "Inter-service communication"
+    ],
     "tags": [
       "microservices",
       "resilience",

@@ -4,11 +4,27 @@
     "name": "Device Lifecycle Management",
     "category": "IoT",
     "description": "Manages complete lifecycle of IoT devices from provisioning to decommissioning",
-    "when_to_use": "Device management\nFleet operations\nSecurity compliance",
-    "benefits": "Complete lifecycle control\nSecurity management\nOperational efficiency",
-    "drawbacks": "Management complexity\nProcess overhead\nCoordination challenges",
-    "use_cases": "Enterprise IoT\nSmart city infrastructure\nIndustrial systems",
     "complexity": "High",
+    "when_to_use": [
+      "Device management",
+      "Fleet operations",
+      "Security compliance"
+    ],
+    "benefits": [
+      "Complete lifecycle control",
+      "Security management",
+      "Operational efficiency"
+    ],
+    "drawbacks": [
+      "Management complexity",
+      "Process overhead",
+      "Coordination challenges"
+    ],
+    "use_cases": [
+      "Enterprise IoT",
+      "Smart city infrastructure",
+      "Industrial systems"
+    ],
     "tags": [
       "iot",
       "lifecycle",

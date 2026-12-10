@@ -1,0 +1,43 @@
+[
+  {
+    "id": "pkce",
+    "name": "Proof Key for Code Exchange (PKCE)",
+    "category": "Security",
+    "description": "An OAuth 2.0 extension where the client creates a random code verifier, sends its hash (code challenge) with the authorization request and proves possession of the verifier when redeeming the code, so an intercepted authorization code is useless.",
+    "complexity": "Low",
+    "when_to_use": [
+      "Public clients that cannot keep a client secret (SPAs, mobile, CLI)",
+      "Any authorization-code flow, as defense in depth",
+      "Native apps using custom URI schemes"
+    ],
+    "benefits": [
+      "Blocks authorization-code interception and injection",
+      "No client secret needed",
+      "Small addition to the standard flow"
+    ],
+    "drawbacks": [
+      "Requires authorization-server support",
+      "Verifier must be generated with a secure random source and kept per request",
+      "Does not authenticate the client itself"
+    ],
+    "use_cases": [
+      "Single-page apps",
+      "Mobile apps",
+      "Command-line tools signing in via browser"
+    ],
+    "tags": [
+      "oauth2",
+      "security",
+      "authorization-code",
+      "public-client"
+    ],
+    "relationships": [
+      {
+        "targetPatternId": "oauth2-authorization",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "PKCE hardens the OAuth 2.0 authorization-code flow"
+      }
+    ]
+  }
+]

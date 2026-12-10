@@ -4,6 +4,7 @@
     "name": "In-Place Overwriter",
     "category": "Data Engineering",
     "description": "Updates existing records in place at their natural key location (e.g., primary key in a row store, partition key in a warehouse) rather than appending a new version. Reduces storage churn and downstream churn when only the latest state matters.",
+    "complexity": "Medium",
     "when_to_use": [
       "Only the latest value per key is needed downstream",
       "Storage is partitioned/clustered by natural key",
@@ -24,7 +25,6 @@
       "Latest price/quote tables",
       "Inventory level updates"
     ],
-    "complexity": "Medium",
     "tags": [
       "data-engineering",
       "update",

@@ -4,11 +4,27 @@
     "name": "Telemetry Pattern",
     "category": "IoT",
     "description": "Collects and transmits device data to remote monitoring systems",
-    "when_to_use": "Remote monitoring\nData collection\nSystem diagnostics",
-    "benefits": "Remote monitoring\nData analytics\nPredictive maintenance",
-    "drawbacks": "Bandwidth usage\nData volume\nPrivacy concerns",
-    "use_cases": "Sensor networks\nVehicle tracking\nHealth monitoring",
     "complexity": "Medium",
+    "when_to_use": [
+      "Remote monitoring",
+      "Data collection",
+      "System diagnostics"
+    ],
+    "benefits": [
+      "Remote monitoring",
+      "Data analytics",
+      "Predictive maintenance"
+    ],
+    "drawbacks": [
+      "Bandwidth usage",
+      "Data volume",
+      "Privacy concerns"
+    ],
+    "use_cases": [
+      "Sensor networks",
+      "Vehicle tracking",
+      "Health monitoring"
+    ],
     "tags": [
       "iot",
       "telemetry",

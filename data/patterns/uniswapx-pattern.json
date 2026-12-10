@@ -4,11 +4,31 @@
     "name": "UniswapX Pattern",
     "category": "Intent-Based Architecture",
     "description": "Intent-based DEX with Dutch auctions. Fillers compete to fill swaps, no gas for swappers.",
-    "when_to_use": "Gas-free swaps, cross-chain trading, MEV protection",
-    "benefits": "No gas for swappers, MEV protection, cross-chain capable",
-    "drawbacks": "Newer ecosystem, filler dependency, price discovery period",
-    "use_cases": "DEX trading, cross-chain swaps, gasless UX",
     "complexity": "Very High",
+    "when_to_use": [
+      "Gas-free swaps, cross-chain trading, MEV protection",
+      "Gas-free swaps",
+      "cross-chain trading",
+      "MEV protection"
+    ],
+    "benefits": [
+      "No gas for swappers, MEV protection, cross-chain capable",
+      "No gas for swappers",
+      "MEV protection",
+      "cross-chain capable"
+    ],
+    "drawbacks": [
+      "Newer ecosystem, filler dependency, price discovery period",
+      "Newer ecosystem",
+      "filler dependency",
+      "price discovery period"
+    ],
+    "use_cases": [
+      "DEX trading, cross-chain swaps, gasless UX",
+      "DEX trading",
+      "cross-chain swaps",
+      "gasless UX"
+    ],
     "tags": [
       "intent",
       "uniswapx",

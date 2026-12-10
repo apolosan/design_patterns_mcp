@@ -1,0 +1,51 @@
+[
+  {
+    "id": "bucket",
+    "name": "Bucket",
+    "category": "Data Storage",
+    "complexity": "Medium",
+    "description": "Groups rows into a fixed number of buckets by the hash of a high-cardinality column, so queries that filter or join on that column read only the relevant buckets without creating millions of partitions.",
+    "when_to_use": [
+      "A column is used constantly in predicates or joins but has too many distinct values to partition on",
+      "You want to speed up joins by colocating matching keys",
+      "Partitioning by that column would create too many small files"
+    ],
+    "benefits": [
+      "Reads touch only the buckets that can contain the value",
+      "Joins on the bucketed key can avoid shuffles",
+      "Works together with horizontal or vertical partitioning"
+    ],
+    "drawbacks": [
+      "The number of buckets is hard to change later",
+      "Skewed keys create uneven buckets",
+      "Only helps queries on the bucketing column"
+    ],
+    "use_cases": [
+      "Lookups by user or device id in a data lake",
+      "Bucketed joins in Spark or Hive tables",
+      "Large fact tables keyed by customer"
+    ],
+    "tags": [
+      "bucketing",
+      "hash",
+      "storage-layout",
+      "query-performance",
+      "data-lake"
+    ],
+    "source": "Konieczny, Data Engineering Design Patterns (O'Reilly), Chapter 8, Pattern: Bucket",
+    "relationships": [
+      {
+        "targetPatternId": "horizontal-partitioner",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Partitioning handles low-cardinality columns; buckets handle high-cardinality ones"
+      },
+      {
+        "targetPatternId": "data-partitioning",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Bucketing is a hash-based form of colocating data"
+      }
+    ]
+  }
+]

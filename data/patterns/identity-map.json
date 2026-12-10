@@ -4,11 +4,28 @@
     "name": "Identity Map",
     "category": "Enterprise",
     "description": "Ensures that each object gets loaded only once by keeping every loaded object in a map",
-    "when_to_use": "Object identity\nPerformance optimization\nMemory management",
-    "benefits": "Object identity\nPerformance\nMemory efficiency\nConsistency",
-    "drawbacks": "Memory overhead\nComplex cleanup\nConcurrency issues",
-    "use_cases": "ORM systems\nCaching layers\nSession management",
     "complexity": "Medium",
+    "when_to_use": [
+      "Object identity",
+      "Performance optimization",
+      "Memory management"
+    ],
+    "benefits": [
+      "Object identity",
+      "Performance",
+      "Memory efficiency",
+      "Consistency"
+    ],
+    "drawbacks": [
+      "Memory overhead",
+      "Complex cleanup",
+      "Concurrency issues"
+    ],
+    "use_cases": [
+      "ORM systems",
+      "Caching layers",
+      "Session management"
+    ],
     "tags": [
       "enterprise",
       "identity",

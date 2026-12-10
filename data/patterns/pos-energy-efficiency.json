@@ -4,11 +4,30 @@
     "name": "Proof of Stake Energy Efficiency",
     "category": "Sustainable Blockchain",
     "description": "Replace energy-intensive PoW with PoS. 99.95% energy reduction.",
-    "when_to_use": "Sustainable blockchains, energy-efficient consensus",
-    "benefits": "99.95% less energy than PoW, sustainable, lower operating costs",
-    "drawbacks": "Different security model (nothing at stake), wealth concentration",
-    "use_cases": "Ethereum (post-Merge), Cardano, Polkadot, most modern chains",
     "complexity": "High",
+    "when_to_use": [
+      "Sustainable blockchains, energy-efficient consensus",
+      "Sustainable blockchains",
+      "energy-efficient consensus"
+    ],
+    "benefits": [
+      "99.95% less energy than PoW, sustainable, lower operating costs",
+      "99.95% less energy than PoW",
+      "sustainable",
+      "lower operating costs"
+    ],
+    "drawbacks": [
+      "Different security model (nothing at stake), wealth concentration",
+      "Different security model (nothing at stake)",
+      "wealth concentration"
+    ],
+    "use_cases": [
+      "Ethereum (post-Merge), Cardano, Polkadot, most modern chains",
+      "Ethereum (post-Merge)",
+      "Cardano",
+      "Polkadot",
+      "most modern chains"
+    ],
     "tags": [
       "sustainable",
       "pos",

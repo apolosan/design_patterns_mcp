@@ -1,0 +1,60 @@
+[
+  {
+    "id": "edge-ai-optimization",
+    "name": "Edge AI Optimization Pattern",
+    "category": "Edge Computing",
+    "description": "Optimizes AI models for deployment on resource-constrained edge devices through quantization, pruning, and knowledge distillation",
+    "complexity": "Very High",
+    "when_to_use": [
+      "Deploy models on mobile devices",
+      "IoT and embedded systems",
+      "Real-time edge inference needed",
+      "Limited power budget",
+      "Network connectivity constraints"
+    ],
+    "benefits": [
+      "Reduced model size (4-10x)",
+      "Faster inference",
+      "Lower power consumption",
+      "Offline capability",
+      "Reduced latency"
+    ],
+    "drawbacks": [
+      "Accuracy degradation",
+      "Complex optimization process",
+      "Hardware-specific tuning",
+      "Limited model complexity"
+    ],
+    "use_cases": [
+      "Mobile computer vision",
+      "Voice assistants on devices",
+      "Smart camera analytics",
+      "Autonomous vehicle perception",
+      "Industrial IoT predictive maintenance"
+    ],
+    "tags": [
+      "edge-computing",
+      "model-optimization",
+      "quantization",
+      "pruning",
+      "mobile-ai"
+    ],
+    "problem": "Full-sized AI models are too large and computationally expensive for edge devices with limited CPU, memory, and power",
+    "solution": "Apply model compression techniques (quantization, pruning, distillation) to reduce model size and inference time while preserving accuracy",
+    "related_patterns": [
+      "Knowledge Distillation",
+      "transfer-learning",
+      "Model Compression"
+    ],
+    "code_examples": [
+      {
+        "language": "python",
+        "code": "import torch\nimport torch.nn as nn\nimport torch.quantization as quant\n\nclass EdgeOptimizer:\n    \"\"\"Optimize models for edge deployment\"\"\"\n    \n    @staticmethod\n    def quantize_model(model, calibration_data):\n        \"\"\"Post-training static quantization\"\"\"\n        model.eval()\n        \n        # Prepare model for quantization\n        model.qconfig = quant.get_default_qconfig('fbgemm')\n        quant.prepare(model, inplace=True)\n        \n        # Calibrate with representative data\n        with torch.no_grad():\n            for data in calibration_data:\n                model(data)\n        \n        # Convert to quantized model\n        quantized_model = quant.convert(model, inplace=False)\n        return quantized_model\n    \n    @staticmethod\n    def prune_model(model, amount=0.3):\n        \"\"\"Structured pruning to reduce model size\"\"\"\n        import torch.nn.utils.prune as prune\n        \n        parameters_to_prune = []\n        for name, module in model.named_modules():\n            if isinstance(module, nn.Conv2d) or isinstance(module, nn.Linear):\n                parameters_to_prune.append((module, 'weight'))\n        \n        # Apply global unstructured pruning\n        prune.global_unstructured(\n            parameters_to_prune,\n            pruning_method=prune.L1Unstructured,\n            amount=amount\n        )\n        \n        # Remove pruning reparameterization\n        for module, _ in parameters_to_prune:\n            prune.remove(module, 'weight')\n        \n        return model\n    \n    @staticmethod\n    def export_to_mobile(model, sample_input, output_path):\n        \"\"\"Export model for mobile deployment\"\"\"\n        model.eval()\n        traced_model = torch.jit.trace(model, sample_input)\n        \n        # Optimize for mobile\n        optimized_model = torch.jit.optimize_for_mobile(traced_model)\n        optimized_model._save_for_lite_interpreter(output_path)\n        \n        return output_path\n\nclass KnowledgeDistillation:\n    \"\"\"Train smaller model from larger teacher model\"\"\"\n    \n    def __init__(self, teacher_model, student_model, temperature=3.0):\n        self.teacher = teacher_model\n        self.student = student_model\n        self.temperature = temperature\n        self.teacher.eval()\n    \n    def distillation_loss(self, student_logits, teacher_logits, labels, alpha=0.5):\n        \"\"\"Combined loss: soft targets + hard targets\"\"\"\n        # Soft targets from teacher\n        soft_targets = nn.functional.softmax(teacher_logits / self.temperature, dim=1)\n        soft_student = nn.functional.log_softmax(student_logits / self.temperature, dim=1)\n        distillation_loss = nn.functional.kl_div(\n            soft_student, \n            soft_targets, \n            reduction='batchmean'\n        ) * (self.temperature ** 2)\n        \n        # Hard targets (ground truth)\n        student_loss = nn.functional.cross_entropy(student_logits, labels)\n        \n        # Combined loss\n        return alpha * distillation_loss + (1 - alpha) * student_loss\n    \n    def train_student(self, train_loader, epochs=10, lr=0.001):\n        \"\"\"Train student model\"\"\"\n        optimizer = torch.optim.Adam(self.student.parameters(), lr=lr)\n        \n        for epoch in range(epochs):\n            self.student.train()\n            total_loss = 0\n            \n            for data, labels in train_loader:\n                optimizer.zero_grad()\n                \n                # Get teacher predictions\n                with torch.no_grad():\n                    teacher_logits = self.teacher(data)\n                \n                # Get student predictions\n                student_logits = self.student(data)\n                \n                # Compute distillation loss\n                loss = self.distillation_loss(student_logits, teacher_logits, labels)\n                loss.backward()\n                optimizer.step()\n                \n                total_loss += loss.item()\n            \n            print(f\"Epoch {epoch+1}/{epochs}, Loss: {total_loss/len(train_loader):.4f}\")\n        \n        return self.student\n\n# Usage Example\nimport torchvision.models as models\n\n# Load pretrained teacher model\nteacher = models.resnet50(pretrained=True)\n\n# Define smaller student model\nstudent = models.mobilenet_v2(pretrained=False)\n\n# Knowledge Distillation\ndistiller = KnowledgeDistillation(teacher, student, temperature=4.0)\nstudent_model = distiller.train_student(train_loader, epochs=10)\n\n# Post-training optimization\noptimizer = EdgeOptimizer()\n\n# Quantization\ncalibration_data = [next(iter(train_loader))[0] for _ in range(100)]\nquantized_model = optimizer.quantize_model(student_model, calibration_data)\n\n# Pruning\npruned_model = optimizer.prune_model(quantized_model, amount=0.4)\n\n# Export for mobile\nsample_input = torch.randn(1, 3, 224, 224)\noptimizer.export_to_mobile(pruned_model, sample_input, 'model_mobile.pt')\n\nprint(\"Model optimized for edge deployment!\")"
+      },
+      {
+        "language": "python",
+        "code": "# TensorFlow Lite optimization\nimport tensorflow as tf\nimport numpy as np\n\nclass TFLiteOptimizer:\n    \"\"\"Optimize TensorFlow models for mobile/edge\"\"\"\n    \n    @staticmethod\n    def convert_to_tflite(\n        model,\n        representative_dataset=None,\n        quantize=True,\n        optimize_for='latency'\n    ):\n        \"\"\"Convert to TensorFlow Lite with optimizations\"\"\"\n        converter = tf.lite.TFLiteConverter.from_keras_model(model)\n        \n        # Optimization settings\n        if optimize_for == 'size':\n            converter.optimizations = [tf.lite.Optimize.DEFAULT]\n        elif optimize_for == 'latency':\n            converter.optimizations = [tf.lite.Optimize.OPTIMIZE_FOR_LATENCY]\n        \n        # Quantization\n        if quantize and representative_dataset:\n            converter.representative_dataset = representative_dataset\n            converter.target_spec.supported_ops = [\n                tf.lite.OpsSet.TFLITE_BUILTINS_INT8\n            ]\n            converter.inference_input_type = tf.uint8\n            converter.inference_output_type = tf.uint8\n        \n        # Convert\n        tflite_model = converter.convert()\n        return tflite_model\n    \n    @staticmethod\n    def benchmark_model(tflite_model, test_data, num_runs=100):\n        \"\"\"Benchmark TFLite model performance\"\"\"\n        import time\n        \n        interpreter = tf.lite.Interpreter(model_content=tflite_model)\n        interpreter.allocate_tensors()\n        \n        input_details = interpreter.get_input_details()\n        output_details = interpreter.get_output_details()\n        \n        # Warmup\n        for _ in range(10):\n            interpreter.set_tensor(input_details[0]['index'], test_data[0:1])\n            interpreter.invoke()\n        \n        # Benchmark\n        times = []\n        for i in range(num_runs):\n            start = time.time()\n            interpreter.set_tensor(input_details[0]['index'], test_data[i:i+1])\n            interpreter.invoke()\n            output = interpreter.get_tensor(output_details[0]['index'])\n            times.append(time.time() - start)\n        \n        return {\n            'avg_latency_ms': np.mean(times) * 1000,\n            'std_latency_ms': np.std(times) * 1000,\n            'min_latency_ms': np.min(times) * 1000,\n            'max_latency_ms': np.max(times) * 1000\n        }\n    \n    @staticmethod\n    def compare_model_sizes(original_model, optimized_model_path):\n        \"\"\"Compare model sizes\"\"\"\n        import os\n        \n        # Save original model temporarily\n        original_model.save('/tmp/original_model.h5')\n        original_size = os.path.getsize('/tmp/original_model.h5')\n        optimized_size = os.path.getsize(optimized_model_path)\n        \n        compression_ratio = original_size / optimized_size\n        \n        return {\n            'original_mb': original_size / (1024 * 1024),\n            'optimized_mb': optimized_size / (1024 * 1024),\n            'compression_ratio': compression_ratio,\n            'size_reduction_percent': (1 - 1/compression_ratio) * 100\n        }\n\n# Usage\nmodel = tf.keras.applications.MobileNetV2(\n    input_shape=(224, 224, 3),\n    include_top=True,\n    weights='imagenet'\n)\n\n# Representative dataset for quantization\ndef representative_dataset_gen():\n    for _ in range(100):\n        yield [np.random.rand(1, 224, 224, 3).astype(np.float32)]\n\noptimizer = TFLiteOptimizer()\n\n# Convert with quantization\ntflite_model = optimizer.convert_to_tflite(\n    model,\n    representative_dataset=representative_dataset_gen,\n    quantize=True,\n    optimize_for='latency'\n)\n\n# Save optimized model\nwith open('model_optimized.tflite', 'wb') as f:\n    f.write(tflite_model)\n\n# Benchmark\ntest_data = np.random.rand(100, 224, 224, 3).astype(np.float32)\nresults = optimizer.benchmark_model(tflite_model, test_data)\nprint(f\"Average latency: {results['avg_latency_ms']:.2f} ms\")\n\n# Compare sizes\nsize_comparison = optimizer.compare_model_sizes(model, 'model_optimized.tflite')\nprint(f\"Size reduction: {size_comparison['size_reduction_percent']:.1f}%\")\nprint(f\"Compression ratio: {size_comparison['compression_ratio']:.1f}x\")"
+      }
+    ]
+  }
+]

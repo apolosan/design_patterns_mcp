@@ -4,11 +4,27 @@
     "name": "Eager Loading",
     "category": "Data Access",
     "description": "Loads related data upfront to avoid multiple database queries",
-    "when_to_use": "Known data requirements\nQuery optimization\nReducing database calls",
-    "benefits": "Fewer database calls\nPredictable performance\nSimple implementation",
-    "drawbacks": "Memory overhead\nPotential over-fetching\nComplex queries",
-    "use_cases": "Known access patterns\nPerformance optimization\nReporting systems",
     "complexity": "Medium",
+    "when_to_use": [
+      "Known data requirements",
+      "Query optimization",
+      "Reducing database calls"
+    ],
+    "benefits": [
+      "Fewer database calls",
+      "Predictable performance",
+      "Simple implementation"
+    ],
+    "drawbacks": [
+      "Memory overhead",
+      "Potential over-fetching",
+      "Complex queries"
+    ],
+    "use_cases": [
+      "Known access patterns",
+      "Performance optimization",
+      "Reporting systems"
+    ],
     "tags": [
       "data-access",
       "optimization",

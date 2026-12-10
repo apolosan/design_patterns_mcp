@@ -4,11 +4,28 @@
     "name": "Map/Filter Pattern",
     "category": "Functional",
     "description": "Transforms and filters collections using function composition",
-    "when_to_use": "Data transformation\nCollection processing\nPipeline operations",
-    "benefits": "Composable\nReadable\nImmutable\nChainable",
-    "drawbacks": "Multiple iterations\nMemory overhead\nPerformance cost",
-    "use_cases": "Data processing\nArray transformations\nStream operations",
     "complexity": "Low",
+    "when_to_use": [
+      "Data transformation",
+      "Collection processing",
+      "Pipeline operations"
+    ],
+    "benefits": [
+      "Composable",
+      "Readable",
+      "Immutable",
+      "Chainable"
+    ],
+    "drawbacks": [
+      "Multiple iterations",
+      "Memory overhead",
+      "Performance cost"
+    ],
+    "use_cases": [
+      "Data processing",
+      "Array transformations",
+      "Stream operations"
+    ],
     "tags": [
       "functional",
       "transformation",

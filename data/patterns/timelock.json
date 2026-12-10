@@ -4,11 +4,28 @@
     "name": "Timelock Controller",
     "category": "DAO Governance",
     "description": "Delay execution to allow exit opportunity",
-    "when_to_use": "Protocol upgrades, critical parameter changes",
-    "benefits": "Security buffer, exit opportunity, transparency",
-    "drawbacks": "Slows emergency response, coordination overhead",
-    "use_cases": "All governance systems, security buffer",
     "complexity": "Medium",
+    "when_to_use": [
+      "Protocol upgrades, critical parameter changes",
+      "Protocol upgrades",
+      "critical parameter changes"
+    ],
+    "benefits": [
+      "Security buffer, exit opportunity, transparency",
+      "Security buffer",
+      "exit opportunity",
+      "transparency"
+    ],
+    "drawbacks": [
+      "Slows emergency response, coordination overhead",
+      "Slows emergency response",
+      "coordination overhead"
+    ],
+    "use_cases": [
+      "All governance systems, security buffer",
+      "All governance systems",
+      "security buffer"
+    ],
     "tags": [
       "governance",
       "dao",

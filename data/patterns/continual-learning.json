@@ -4,11 +4,28 @@
     "name": "Continual Learning",
     "category": "AI/ML",
     "description": "Learns new tasks while retaining knowledge of previous tasks",
-    "when_to_use": "Sequential tasks\nLifelong learning\nDynamic environments",
-    "benefits": "Knowledge retention\nContinuous adaptation\nNo catastrophic forgetting\nEfficiency",
-    "drawbacks": "Complex algorithms\nMemory requirements\nStability-plasticity dilemma",
-    "use_cases": "Personalization\nAdaptive systems\nLifelong AI",
     "complexity": "Very High",
+    "when_to_use": [
+      "Sequential tasks",
+      "Lifelong learning",
+      "Dynamic environments"
+    ],
+    "benefits": [
+      "Knowledge retention",
+      "Continuous adaptation",
+      "No catastrophic forgetting",
+      "Efficiency"
+    ],
+    "drawbacks": [
+      "Complex algorithms",
+      "Memory requirements",
+      "Stability-plasticity dilemma"
+    ],
+    "use_cases": [
+      "Personalization",
+      "Adaptive systems",
+      "Lifelong AI"
+    ],
     "tags": [
       "continual",
       "lifelong",

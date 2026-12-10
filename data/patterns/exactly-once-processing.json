@@ -4,11 +4,31 @@
     "name": "Exactly-Once Processing Pattern",
     "category": "Stream Processing",
     "description": "Guarantees each event is processed exactly once, neither more nor less, even with failures",
-    "when_to_use": "Financial systems\nBilling processing\nAny application where duplication is unacceptable\nCritical data pipelines",
-    "benefits": "No data loss\nNo duplication\nCorrect results\nFault tolerance",
-    "drawbacks": "Performance overhead\nImplementation complexity\nState management\nIdempotency requirements",
-    "use_cases": "Financial transactions\nBilling systems\nOrder processing\nAudit-critical systems",
     "complexity": "Very High",
+    "when_to_use": [
+      "Financial systems",
+      "Billing processing",
+      "Any application where duplication is unacceptable",
+      "Critical data pipelines"
+    ],
+    "benefits": [
+      "No data loss",
+      "No duplication",
+      "Correct results",
+      "Fault tolerance"
+    ],
+    "drawbacks": [
+      "Performance overhead",
+      "Implementation complexity",
+      "State management",
+      "Idempotency requirements"
+    ],
+    "use_cases": [
+      "Financial transactions",
+      "Billing systems",
+      "Order processing",
+      "Audit-critical systems"
+    ],
     "tags": [
       "stream-processing",
       "exactly-once",
@@ -23,7 +43,7 @@
     },
     "relationships": [
       {
-        "target_pattern_id": "checkpoint",
+        "target_pattern_id": "checkpointer",
         "type": "requires",
         "description": "Exactly-once processing requires regular checkpoints"
       },

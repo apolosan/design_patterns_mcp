@@ -4,11 +4,29 @@
     "name": "zkSNARK (Groth16)",
     "category": "Zero-Knowledge",
     "description": "Succinct zero-knowledge proofs with trusted setup. Constant ~200 byte proofs, fast verification.",
-    "when_to_use": "Privacy-preserving verification, private transactions, scaling",
-    "benefits": "Tiny proofs (288 bytes), fast on-chain verification (~280k gas)",
-    "drawbacks": "Requires trusted setup per circuit, not quantum-resistant",
-    "use_cases": "Tornado Cash, zkRollups, private voting",
     "complexity": "Very High",
+    "when_to_use": [
+      "Privacy-preserving verification, private transactions, scaling",
+      "Privacy-preserving verification",
+      "private transactions",
+      "scaling"
+    ],
+    "benefits": [
+      "Tiny proofs (288 bytes), fast on-chain verification (~280k gas)",
+      "Tiny proofs (288 bytes)",
+      "fast on-chain verification (~280k gas)"
+    ],
+    "drawbacks": [
+      "Requires trusted setup per circuit, not quantum-resistant",
+      "Requires trusted setup per circuit",
+      "not quantum-resistant"
+    ],
+    "use_cases": [
+      "Tornado Cash, zkRollups, private voting",
+      "Tornado Cash",
+      "zkRollups",
+      "private voting"
+    ],
     "tags": [
       "zero-knowledge",
       "zksnark",

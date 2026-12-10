@@ -4,11 +4,28 @@
     "name": "Producer-Consumer",
     "category": "Concurrency",
     "description": "Decouples production and consumption of data through shared buffer",
-    "when_to_use": "Data streaming\nRate matching\nBuffering",
-    "benefits": "Decoupling\nRate matching\nBuffering\nScalability",
-    "drawbacks": "Buffer management\nSynchronization complexity\nMemory overhead",
-    "use_cases": "Data pipelines\nEvent processing\nStreaming systems",
     "complexity": "Medium",
+    "when_to_use": [
+      "Data streaming",
+      "Rate matching",
+      "Buffering"
+    ],
+    "benefits": [
+      "Decoupling",
+      "Rate matching",
+      "Buffering",
+      "Scalability"
+    ],
+    "drawbacks": [
+      "Buffer management",
+      "Synchronization complexity",
+      "Memory overhead"
+    ],
+    "use_cases": [
+      "Data pipelines",
+      "Event processing",
+      "Streaming systems"
+    ],
     "tags": [
       "concurrency",
       "buffering",

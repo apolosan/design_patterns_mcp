@@ -2,13 +2,33 @@
   {
     "id": "adapter-pattern-cloud-native",
     "name": "Adapter Pattern (Cloud Native)",
-    "category": "Cloud Native",
+    "category": "Cloud-Native",
     "description": "Normalizes interfaces of legacy or heterogeneous applications for modern system integration",
-    "when_to_use": "Legacy system integration\nAPI normalization\nMulti-vendor systems\nCloud migration preparation",
-    "benefits": "Legacy integration\nInterface standardization\nIncremental migration\nReduced coupling",
-    "drawbacks": "Translation complexity\nPerformance overhead\nMaintenance burden\nDebugging complexity",
-    "use_cases": "Legacy app modernization\nMulti-cloud integration\nAPI gateway adapters\nProtocol converters",
     "complexity": "Medium",
+    "when_to_use": [
+      "Legacy system integration",
+      "API normalization",
+      "Multi-vendor systems",
+      "Cloud migration preparation"
+    ],
+    "benefits": [
+      "Legacy integration",
+      "Interface standardization",
+      "Incremental migration",
+      "Reduced coupling"
+    ],
+    "drawbacks": [
+      "Translation complexity",
+      "Performance overhead",
+      "Maintenance burden",
+      "Debugging complexity"
+    ],
+    "use_cases": [
+      "Legacy app modernization",
+      "Multi-cloud integration",
+      "API gateway adapters",
+      "Protocol converters"
+    ],
     "tags": [
       "cloud-native",
       "adapter",

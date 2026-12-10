@@ -4,11 +4,26 @@
     "name": "Builder",
     "category": "Creational",
     "description": "Constructs complex objects step by step, separating construction from representation",
-    "when_to_use": "Complex object construction\nMultiple representations\nStep-by-step creation",
-    "benefits": "Fine control over construction\nCode reusability\nImmutable objects",
-    "drawbacks": "Code duplication\nIncreased complexity",
-    "use_cases": "SQL query builders\nUI component builders\nConfiguration builders",
     "complexity": "Medium",
+    "when_to_use": [
+      "Complex object construction",
+      "Multiple representations",
+      "Step-by-step creation"
+    ],
+    "benefits": [
+      "Fine control over construction",
+      "Code reusability",
+      "Immutable objects"
+    ],
+    "drawbacks": [
+      "Code duplication",
+      "Increased complexity"
+    ],
+    "use_cases": [
+      "SQL query builders",
+      "UI component builders",
+      "Configuration builders"
+    ],
     "tags": [
       "creational",
       "builder",

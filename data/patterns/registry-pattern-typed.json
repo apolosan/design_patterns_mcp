@@ -4,11 +4,31 @@
     "name": "Registry Pattern (Typed)",
     "category": "Functional",
     "description": "Implements type-safe dynamic registration and lookup of implementations",
-    "when_to_use": "Plugin systems\nStrategy pattern\nExtensible architectures\nDependency injection",
-    "benefits": "Type safety\nDynamic registration\nExtensibility\nDecoupling",
-    "drawbacks": "Complexity\nRuntime errors possible\nTesting challenges\nInitialization order",
-    "use_cases": "Plugin architectures\nStrategy selection\nService discovery\nHandler registration",
     "complexity": "Medium",
+    "when_to_use": [
+      "Plugin systems",
+      "Strategy pattern",
+      "Extensible architectures",
+      "Dependency injection"
+    ],
+    "benefits": [
+      "Type safety",
+      "Dynamic registration",
+      "Extensibility",
+      "Decoupling"
+    ],
+    "drawbacks": [
+      "Complexity",
+      "Runtime errors possible",
+      "Testing challenges",
+      "Initialization order"
+    ],
+    "use_cases": [
+      "Plugin architectures",
+      "Strategy selection",
+      "Service discovery",
+      "Handler registration"
+    ],
     "tags": [
       "functional",
       "registry",
@@ -23,7 +43,7 @@
     },
     "relationships": [
       {
-        "target_pattern_id": "strategy-pattern",
+        "target_pattern_id": "strategy",
         "type": "dynamic-version",
         "description": "Registry enables dynamic strategy selection"
       },

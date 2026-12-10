@@ -4,11 +4,28 @@
     "name": "Currying Pattern",
     "category": "Functional",
     "description": "Transforms function with multiple arguments into sequence of single-argument functions",
-    "when_to_use": "Partial application\nFunction composition\nConfiguration",
-    "benefits": "Partial application\nReusable\nComposable\nFlexible",
-    "drawbacks": "Performance overhead\nDebugging complexity\nMemory usage",
-    "use_cases": "Event handlers\nConfiguration functions\nAPI builders",
     "complexity": "Medium",
+    "when_to_use": [
+      "Partial application",
+      "Function composition",
+      "Configuration"
+    ],
+    "benefits": [
+      "Partial application",
+      "Reusable",
+      "Composable",
+      "Flexible"
+    ],
+    "drawbacks": [
+      "Performance overhead",
+      "Debugging complexity",
+      "Memory usage"
+    ],
+    "use_cases": [
+      "Event handlers",
+      "Configuration functions",
+      "API builders"
+    ],
     "tags": [
       "functional",
       "currying",

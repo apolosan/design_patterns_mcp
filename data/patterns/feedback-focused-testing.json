@@ -4,11 +4,31 @@
     "name": "Feedback-Focused Testing",
     "category": "Testing",
     "description": "Test design pattern that integrates continuous feedback mechanisms into the testing process, providing rapid insights for development teams",
-    "when_to_use": "CI/CD pipelines\nAgile development\nContinuous integration\nReal-time monitoring",
-    "benefits": "Rapid issue detection\nImproved productivity\nHigher quality software\nContinuous improvement",
-    "drawbacks": "Infrastructure requirements\nNotification fatigue\nFalse positives\nResource intensive",
-    "use_cases": "DevOps pipelines\nContinuous deployment\nQuality gates\nAutomated monitoring",
     "complexity": "Medium",
+    "when_to_use": [
+      "CI/CD pipelines",
+      "Agile development",
+      "Continuous integration",
+      "Real-time monitoring"
+    ],
+    "benefits": [
+      "Rapid issue detection",
+      "Improved productivity",
+      "Higher quality software",
+      "Continuous improvement"
+    ],
+    "drawbacks": [
+      "Infrastructure requirements",
+      "Notification fatigue",
+      "False positives",
+      "Resource intensive"
+    ],
+    "use_cases": [
+      "DevOps pipelines",
+      "Continuous deployment",
+      "Quality gates",
+      "Automated monitoring"
+    ],
     "tags": [
       "testing",
       "ci-cd",

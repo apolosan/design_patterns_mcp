@@ -4,11 +4,27 @@
     "name": "Object Mother",
     "category": "Testing",
     "description": "Factory for creating commonly used test objects with meaningful names",
-    "when_to_use": "Common test objects\nShared test data\nDomain-specific objects",
-    "benefits": "Shared test data\nMeaningful names\nReduced duplication",
-    "drawbacks": "Centralized dependency\nMaintenance burden\nCoupling risk",
-    "use_cases": "Domain objects\nCommon scenarios\nShared fixtures",
     "complexity": "Medium",
+    "when_to_use": [
+      "Common test objects",
+      "Shared test data",
+      "Domain-specific objects"
+    ],
+    "benefits": [
+      "Shared test data",
+      "Meaningful names",
+      "Reduced duplication"
+    ],
+    "drawbacks": [
+      "Centralized dependency",
+      "Maintenance burden",
+      "Coupling risk"
+    ],
+    "use_cases": [
+      "Domain objects",
+      "Common scenarios",
+      "Shared fixtures"
+    ],
     "tags": [
       "testing",
       "factory",

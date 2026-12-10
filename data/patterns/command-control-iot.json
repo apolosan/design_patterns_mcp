@@ -4,11 +4,27 @@
     "name": "Command and Control",
     "category": "IoT",
     "description": "Sends commands to IoT devices and receives acknowledgments for remote control",
-    "when_to_use": "Device control\nRemote operations\nAutomation systems",
-    "benefits": "Remote control\nAutomation\nCentralized management",
-    "drawbacks": "Latency issues\nCommand reliability\nSecurity risks",
-    "use_cases": "Smart thermostats\nIndustrial automation\nSecurity systems",
     "complexity": "Medium",
+    "when_to_use": [
+      "Device control",
+      "Remote operations",
+      "Automation systems"
+    ],
+    "benefits": [
+      "Remote control",
+      "Automation",
+      "Centralized management"
+    ],
+    "drawbacks": [
+      "Latency issues",
+      "Command reliability",
+      "Security risks"
+    ],
+    "use_cases": [
+      "Smart thermostats",
+      "Industrial automation",
+      "Security systems"
+    ],
     "tags": [
       "iot",
       "command",

@@ -4,11 +4,32 @@
     "name": "IPFS Storage Pattern",
     "category": "Storage",
     "description": "Content-addressed storage for NFT metadata and large files. Store hash on-chain, content on IPFS.",
-    "when_to_use": "NFT metadata, documents, media files, immutable content",
-    "benefits": "Immutable, decentralized, cost-efficient vs on-chain",
-    "drawbacks": "Requires pinning service, potential unavailability, not queryable",
-    "use_cases": "NFT marketplaces, DAOs, decentralized content",
     "complexity": "Low",
+    "when_to_use": [
+      "NFT metadata, documents, media files, immutable content",
+      "NFT metadata",
+      "documents",
+      "media files",
+      "immutable content"
+    ],
+    "benefits": [
+      "Immutable, decentralized, cost-efficient vs on-chain",
+      "Immutable",
+      "decentralized",
+      "cost-efficient vs on-chain"
+    ],
+    "drawbacks": [
+      "Requires pinning service, potential unavailability, not queryable",
+      "Requires pinning service",
+      "potential unavailability",
+      "not queryable"
+    ],
+    "use_cases": [
+      "NFT marketplaces, DAOs, decentralized content",
+      "NFT marketplaces",
+      "DAOs",
+      "decentralized content"
+    ],
     "tags": [
       "storage",
       "ipfs",

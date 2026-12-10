@@ -4,11 +4,26 @@
     "name": "State",
     "category": "Behavioral",
     "description": "Allows object to alter behavior when internal state changes",
-    "when_to_use": "State-dependent behavior\nReplace conditionals\nState machines",
-    "benefits": "Single Responsibility\nOpen/Closed\nExplicit states",
-    "drawbacks": "Increased classes\nState transition complexity",
-    "use_cases": "TCP connections\nUI components\nGame character states",
     "complexity": "Medium",
+    "when_to_use": [
+      "State-dependent behavior",
+      "Replace conditionals",
+      "State machines"
+    ],
+    "benefits": [
+      "Single Responsibility",
+      "Open/Closed",
+      "Explicit states"
+    ],
+    "drawbacks": [
+      "Increased classes",
+      "State transition complexity"
+    ],
+    "use_cases": [
+      "TCP connections",
+      "UI components",
+      "Game character states"
+    ],
     "tags": [
       "behavioral",
       "state-machine",

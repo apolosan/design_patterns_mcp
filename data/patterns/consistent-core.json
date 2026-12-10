@@ -4,11 +4,19 @@
     "name": "Consistent Core",
     "category": "Distributed Systems",
     "description": "A pattern ensuring core business logic remains consistent across distributed services",
-    "when_to_use": "Microservices architecture, distributed systems, data consistency requirements",
-    "benefits": "Data consistency, predictable behavior, easier debugging",
-    "drawbacks": "Increased complexity, potential performance overhead",
-    "use_cases": "Financial systems, e-commerce, inventory management",
     "complexity": "High",
+    "when_to_use": [
+      "Microservices architecture, distributed systems, data consistency requirements"
+    ],
+    "benefits": [
+      "Data consistency, predictable behavior, easier debugging"
+    ],
+    "drawbacks": [
+      "Increased complexity, potential performance overhead"
+    ],
+    "use_cases": [
+      "Financial systems, e-commerce, inventory management"
+    ],
     "tags": [
       "distributed-systems",
       "consistency",

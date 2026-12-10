@@ -4,11 +4,26 @@
     "name": "Interpreter",
     "category": "Behavioral",
     "description": "Defines grammar representation and interpreter for a language",
-    "when_to_use": "Simple grammars\nDomain-specific languages\nExpression evaluation",
-    "benefits": "Easy to extend\nEasy to implement\nSeparation of concerns",
-    "drawbacks": "Complex grammars difficult\nPerformance issues",
-    "use_cases": "Regular expressions\nSQL parsing\nConfiguration languages",
     "complexity": "High",
+    "when_to_use": [
+      "Simple grammars",
+      "Domain-specific languages",
+      "Expression evaluation"
+    ],
+    "benefits": [
+      "Easy to extend",
+      "Easy to implement",
+      "Separation of concerns"
+    ],
+    "drawbacks": [
+      "Complex grammars difficult",
+      "Performance issues"
+    ],
+    "use_cases": [
+      "Regular expressions",
+      "SQL parsing",
+      "Configuration languages"
+    ],
     "tags": [
       "behavioral",
       "language",

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "style-transfer",
+    "name": "Style Transfer",
+    "category": "AI/ML",
+    "complexity": "Low",
+    "description": "Teaches a model to convert content into a target style by showing input and output example pairs, either as few-shot examples in the prompt or by fine-tuning on a larger set of pairs.",
+    "when_to_use": [
+      "The style is hard to describe with rules but easy to show",
+      "You have a few hand-crafted conversions, or a larger set of pairs",
+      "Content must be consistently rewritten (papers to posts, notes to emails)"
+    ],
+    "benefits": [
+      "Captures nuance that rules cannot express",
+      "Few-shot needs no training",
+      "Fine-tuning scales to consistent house style"
+    ],
+    "drawbacks": [
+      "Needs good example pairs",
+      "Few-shot examples consume context and cost",
+      "Fine-tuned models need maintenance when style shifts"
+    ],
+    "use_cases": [
+      "Research papers into blog posts",
+      "Marketing copy in brand voice",
+      "Rewriting support replies"
+    ],
+    "tags": [
+      "llm",
+      "few-shot",
+      "fine-tuning",
+      "style",
+      "content"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 2, Pattern 3: Style Transfer",
+    "relationships": [
+      {
+        "targetPatternId": "fine-tuning-pattern",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "The fine-tuned variant adapts a model on example pairs"
+      },
+      {
+        "targetPatternId": "prompt-engineering",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "The few-shot variant puts examples in the prompt"
+      }
+    ]
+  }
+]

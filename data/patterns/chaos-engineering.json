@@ -4,11 +4,31 @@
     "name": "Chaos Engineering Patterns",
     "category": "Resilience",
     "description": "Proactively tests system resilience through controlled fault injection",
-    "when_to_use": "Resilience validation\nFailover testing\nSingle point of failure identification\nProduction resilience testing",
-    "benefits": "Proactive issue discovery\nSystem hardening\nConfidence in resilience\nReduced incident severity",
-    "drawbacks": "Production risk\nComplexity in experiment design\nPotential customer impact\nResource intensive",
-    "use_cases": "Failure mode testing\nDisaster recovery validation\nAuto-scaling testing\nDependency failure testing",
     "complexity": "High",
+    "when_to_use": [
+      "Resilience validation",
+      "Failover testing",
+      "Single point of failure identification",
+      "Production resilience testing"
+    ],
+    "benefits": [
+      "Proactive issue discovery",
+      "System hardening",
+      "Confidence in resilience",
+      "Reduced incident severity"
+    ],
+    "drawbacks": [
+      "Production risk",
+      "Complexity in experiment design",
+      "Potential customer impact",
+      "Resource intensive"
+    ],
+    "use_cases": [
+      "Failure mode testing",
+      "Disaster recovery validation",
+      "Auto-scaling testing",
+      "Dependency failure testing"
+    ],
     "tags": [
       "resilience",
       "chaos-engineering",
@@ -28,7 +48,7 @@
         "description": "Chaos engineering can validate circuit breaker effectiveness"
       },
       {
-        "target_pattern_id": "bulkhead-pattern",
+        "target_pattern_id": "bulkhead",
         "type": "validates",
         "description": "Chaos experiments can verify bulkhead isolation effectiveness"
       }

@@ -4,11 +4,28 @@
     "name": "Self-Supervised Learning",
     "category": "AI/ML",
     "description": "Creates supervision signals from the data itself without manual labels",
-    "when_to_use": "Limited labeled data\nLarge unlabeled datasets\nRepresentation learning",
-    "benefits": "No manual labeling\nScalable\nRich representations\nDomain adaptation",
-    "drawbacks": "Task design critical\nEvaluation challenges\nProxy task quality",
-    "use_cases": "Representation learning\nPre-training\nData-rich domains",
     "complexity": "High",
+    "when_to_use": [
+      "Limited labeled data",
+      "Large unlabeled datasets",
+      "Representation learning"
+    ],
+    "benefits": [
+      "No manual labeling",
+      "Scalable",
+      "Rich representations",
+      "Domain adaptation"
+    ],
+    "drawbacks": [
+      "Task design critical",
+      "Evaluation challenges",
+      "Proxy task quality"
+    ],
+    "use_cases": [
+      "Representation learning",
+      "Pre-training",
+      "Data-rich domains"
+    ],
     "tags": [
       "self-supervised",
       "representation",

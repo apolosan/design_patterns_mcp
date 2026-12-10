@@ -4,6 +4,7 @@
     "name": "Offline Observer",
     "category": "Data Engineering",
     "description": "Monitors batch jobs and historical data for anomalies, drift, or SLA misses by replaying or scanning offline stores on a schedule. Complements Online Observer by catching issues only visible across long time windows.",
+    "complexity": "Medium",
     "when_to_use": [
       "Drift or seasonality requires multi-day windows",
       "Online detectors miss batch-only anomalies",
@@ -24,7 +25,6 @@
       "Weekly model drift reports",
       "Backfill reconciliation audits"
     ],
-    "complexity": "Medium",
     "tags": [
       "data-engineering",
       "observability",

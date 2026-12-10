@@ -4,11 +4,19 @@
     "name": "Low-Water Mark",
     "category": "Distributed Systems",
     "description": "A pattern for tracking the minimum level of resources or progress in a system",
-    "when_to_use": "Resource management, progress tracking, cleanup operations, batch processing",
-    "benefits": "Efficient resource usage, prevents resource exhaustion, enables incremental processing",
-    "drawbacks": "State management complexity, potential for lost progress on failures",
-    "use_cases": "Log processing, queue management, cache invalidation, database cleanup",
     "complexity": "Medium",
+    "when_to_use": [
+      "Resource management, progress tracking, cleanup operations, batch processing"
+    ],
+    "benefits": [
+      "Efficient resource usage, prevents resource exhaustion, enables incremental processing"
+    ],
+    "drawbacks": [
+      "State management complexity, potential for lost progress on failures"
+    ],
+    "use_cases": [
+      "Log processing, queue management, cache invalidation, database cleanup"
+    ],
     "tags": [
       "distributed-systems",
       "resource-management",

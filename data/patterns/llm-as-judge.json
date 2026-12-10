@@ -1,0 +1,50 @@
+[
+  {
+    "id": "llm-as-judge",
+    "name": "LLM-as-Judge",
+    "category": "AI/ML",
+    "complexity": "Medium",
+    "description": "Uses a capable language model to evaluate other model outputs against criteria, by prompting it, training a classifier on its scores, or fine-tuning a judge, giving scalable and consistent evaluation beyond simple metrics.",
+    "when_to_use": [
+      "Human evaluation does not scale",
+      "Automated metrics miss quality dimensions you care about",
+      "You need consistent scoring of free-form output"
+    ],
+    "benefits": [
+      "Scales better than human review",
+      "More nuanced than string-overlap metrics",
+      "Criteria are customizable"
+    ],
+    "drawbacks": [
+      "Judges have biases (position, verbosity, self-preference)",
+      "Needs calibration against human labels",
+      "Adds model cost to evaluation"
+    ],
+    "use_cases": [
+      "Regression testing of prompts",
+      "Ranking candidate answers",
+      "Filtering synthetic training data"
+    ],
+    "tags": [
+      "llm",
+      "evaluation",
+      "judge",
+      "quality"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 6, Pattern 17: LLM-as-Judge",
+    "relationships": [
+      {
+        "targetPatternId": "evaluation-monitoring-pattern",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Provides the scoring used in evaluation and monitoring"
+      },
+      {
+        "targetPatternId": "reflection-pattern",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Reflection lets a model critique its own work; the judge is a separate evaluator"
+      }
+    ]
+  }
+]

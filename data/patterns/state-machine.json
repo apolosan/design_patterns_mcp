@@ -4,11 +4,32 @@
     "name": "State Machine",
     "category": "Embedded Systems",
     "description": "Manages system behavior through discrete states and transitions, fundamental to embedded systems for handling complex logic flows",
-    "when_to_use": "Complex system behavior with multiple operating modes\nEvent-driven systems requiring predictable responses\nResource-constrained environments needing deterministic behavior\nSystems with clear state boundaries and transitions",
-    "benefits": "Predictable behavior\nEasier debugging and testing\nClear system state visibility\nReduced complexity in large systems",
-    "drawbacks": "Can become complex with many states\nState explosion in large systems\nRequires careful transition design\nMay need different implementations for different constraints",
-    "use_cases": "Device control systems\nCommunication protocol handlers\nUser interface state management\nProcess control systems\nReal-time system event handling",
     "complexity": "Medium",
+    "when_to_use": [
+      "Complex system behavior with multiple operating modes",
+      "Event-driven systems requiring predictable responses",
+      "Resource-constrained environments needing deterministic behavior",
+      "Systems with clear state boundaries and transitions"
+    ],
+    "benefits": [
+      "Predictable behavior",
+      "Easier debugging and testing",
+      "Clear system state visibility",
+      "Reduced complexity in large systems"
+    ],
+    "drawbacks": [
+      "Can become complex with many states",
+      "State explosion in large systems",
+      "Requires careful transition design",
+      "May need different implementations for different constraints"
+    ],
+    "use_cases": [
+      "Device control systems",
+      "Communication protocol handlers",
+      "User interface state management",
+      "Process control systems",
+      "Real-time system event handling"
+    ],
     "tags": [
       "embedded",
       "state-management",

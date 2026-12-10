@@ -1,0 +1,43 @@
+[
+  {
+    "id": "vector-search",
+    "name": "Vector Search",
+    "category": "Database",
+    "description": "Retrieves items by similarity in an embedding space, ranking stored vectors by distance to a query vector, usually with an approximate nearest-neighbour index (HNSW, IVF) to stay fast at scale.",
+    "complexity": "Medium",
+    "when_to_use": [
+      "Semantic retrieval where keywords do not match meaning",
+      "Retrieval-augmented generation",
+      "Recommendations and near-duplicate detection"
+    ],
+    "benefits": [
+      "Matches by meaning rather than exact terms",
+      "Works across text, image and audio embeddings",
+      "Sub-linear query time with ANN indexes"
+    ],
+    "drawbacks": [
+      "Approximate results can miss true neighbours",
+      "Index memory and build cost",
+      "Quality depends on the embedding model"
+    ],
+    "use_cases": [
+      "RAG knowledge retrieval",
+      "Semantic product search",
+      "Agent long-term memory"
+    ],
+    "tags": [
+      "embeddings",
+      "similarity",
+      "ann",
+      "retrieval"
+    ],
+    "relationships": [
+      {
+        "targetPatternId": "memory-context-management-pattern",
+        "type": "enables",
+        "strength": 0.7,
+        "description": "Memory retrieval is enhanced by vector similarity search"
+      }
+    ]
+  }
+]

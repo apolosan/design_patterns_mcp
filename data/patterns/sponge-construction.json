@@ -4,11 +4,35 @@
     "name": "Sponge Construction",
     "category": "Security",
     "description": "Revolutionary hash construction using a fixed-size state divided into rate (r) and capacity (c) portions. Absorbing phase XORs input blocks into rate portion, squeezing phase extracts output from rate portion. Security level is min(t/2, c/2) for t-bit output.",
-    "when_to_use": "[\"SHA-3\",\"Arbitrary-length output\",\"Quantum-resistant applications\",\"Length extension immunity\",\"Authenticated encryption\",\"Stream ciphers\"]",
-    "benefits": "[\"Immune to length extension attacks\",\"Arbitrary output length\",\"Inherently quantum-resistant\",\"Single construction for multiple primitives\"]",
-    "drawbacks": "[\"Complex implementation\",\"Slower than optimized Merkle-Damgård\",\"Requires strong permutation function\",\"Higher memory usage\"]",
-    "use_cases": "[\"SHA-3 (Keccak)\",\"SHAKE128/256\",\"ASCON\",\"Authenticated encryption (AEAD)\",\"Zero-knowledge proofs\",\"Stream ciphers\"]",
     "complexity": "Very High",
+    "when_to_use": [
+      "SHA-3",
+      "Arbitrary-length output",
+      "Quantum-resistant applications",
+      "Length extension immunity",
+      "Authenticated encryption",
+      "Stream ciphers"
+    ],
+    "benefits": [
+      "Immune to length extension attacks",
+      "Arbitrary output length",
+      "Inherently quantum-resistant",
+      "Single construction for multiple primitives"
+    ],
+    "drawbacks": [
+      "Complex implementation",
+      "Slower than optimized Merkle-Damgård",
+      "Requires strong permutation function",
+      "Higher memory usage"
+    ],
+    "use_cases": [
+      "SHA-3 (Keccak)",
+      "SHAKE128/256",
+      "ASCON",
+      "Authenticated encryption (AEAD)",
+      "Zero-knowledge proofs",
+      "Stream ciphers"
+    ],
     "tags": [
       "cryptography",
       "hash-function",

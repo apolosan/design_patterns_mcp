@@ -1,0 +1,51 @@
+[
+  {
+    "id": "zk-proof",
+    "name": "Zero-Knowledge Proof",
+    "category": "Zero-Knowledge",
+    "description": "A cryptographic protocol where a prover convinces a verifier that a statement is true without revealing anything beyond its truth, typically compiled from a circuit into a succinct proof checked cheaply on-chain.",
+    "complexity": "High",
+    "when_to_use": [
+      "Proving a computation was done correctly without re-executing it",
+      "Proving a property of private data (age, balance, membership)",
+      "Compressing many transactions into one verifiable proof"
+    ],
+    "benefits": [
+      "Privacy of inputs",
+      "Succinct verification independent of computation size",
+      "Trust-minimised verification"
+    ],
+    "drawbacks": [
+      "Heavy proving cost",
+      "Circuit design is specialised and error-prone",
+      "Some schemes need a trusted setup"
+    ],
+    "use_cases": [
+      "ZK rollups",
+      "Private transfers",
+      "Identity attestations",
+      "Proof of reserves"
+    ],
+    "tags": [
+      "zk",
+      "snark",
+      "stark",
+      "privacy",
+      "verification"
+    ],
+    "relationships": [
+      {
+        "targetPatternId": "zk-rollup",
+        "type": "enables",
+        "strength": 0.7,
+        "description": "ZK rollups are built on validity proofs"
+      },
+      {
+        "targetPatternId": "on-chain-aggregation",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Aggregation can verify results via proofs"
+      }
+    ]
+  }
+]

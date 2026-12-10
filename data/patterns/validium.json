@@ -4,11 +4,31 @@
     "name": "Validium",
     "category": "Layer 2 Scaling",
     "description": "ZK-rollup variant with off-chain data availability. Uses validity proofs but stores transaction data off-chain.",
-    "when_to_use": "Ultra-low cost transactions, privacy requirements, trusted data availability",
-    "benefits": "Lowest L2 costs, instant finality, privacy",
-    "drawbacks": "Data availability assumptions, potential censorship, withdrawal delays if DA fails",
-    "use_cases": "Gaming, NFT marketplaces, private payments",
     "complexity": "Very High",
+    "when_to_use": [
+      "Ultra-low cost transactions, privacy requirements, trusted data availability",
+      "Ultra-low cost transactions",
+      "privacy requirements",
+      "trusted data availability"
+    ],
+    "benefits": [
+      "Lowest L2 costs, instant finality, privacy",
+      "Lowest L2 costs",
+      "instant finality",
+      "privacy"
+    ],
+    "drawbacks": [
+      "Data availability assumptions, potential censorship, withdrawal delays if DA fails",
+      "Data availability assumptions",
+      "potential censorship",
+      "withdrawal delays if DA fails"
+    ],
+    "use_cases": [
+      "Gaming, NFT marketplaces, private payments",
+      "Gaming",
+      "NFT marketplaces",
+      "private payments"
+    ],
     "tags": [
       "layer2",
       "validium",

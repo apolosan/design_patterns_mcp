@@ -4,11 +4,28 @@
     "name": "Application Controller",
     "category": "Enterprise",
     "description": "Centralized point for handling screen navigation and flow of application",
-    "when_to_use": "Complex navigation\nWorkflow management\nCentralized control",
-    "benefits": "Centralized navigation\nFlow control\nState management\nReusability",
-    "drawbacks": "Complex implementation\nSingle point of failure\nPerformance overhead",
-    "use_cases": "Wizards\nComplex workflows\nNavigation systems",
     "complexity": "High",
+    "when_to_use": [
+      "Complex navigation",
+      "Workflow management",
+      "Centralized control"
+    ],
+    "benefits": [
+      "Centralized navigation",
+      "Flow control",
+      "State management",
+      "Reusability"
+    ],
+    "drawbacks": [
+      "Complex implementation",
+      "Single point of failure",
+      "Performance overhead"
+    ],
+    "use_cases": [
+      "Wizards",
+      "Complex workflows",
+      "Navigation systems"
+    ],
     "tags": [
       "enterprise",
       "navigation",

@@ -4,11 +4,26 @@
     "name": "Hybrid Stablecoin (Frax)",
     "category": "DeFi Stablecoin",
     "description": "Partially collateralized stablecoin. Balance between full collateral and algorithmic.",
-    "when_to_use": "Stablecoins seeking balance between capital efficiency and stability",
-    "benefits": "More capital efficient than fully collateralized, more stable than algorithmic",
-    "drawbacks": "Complex mechanism, still has stability risks, governance dependency",
-    "use_cases": "FRAX (fractional reserves), hybrid collateral models",
     "complexity": "Very High",
+    "when_to_use": [
+      "Stablecoins seeking balance between capital efficiency and stability"
+    ],
+    "benefits": [
+      "More capital efficient than fully collateralized, more stable than algorithmic",
+      "More capital efficient than fully collateralized",
+      "more stable than algorithmic"
+    ],
+    "drawbacks": [
+      "Complex mechanism, still has stability risks, governance dependency",
+      "Complex mechanism",
+      "still has stability risks",
+      "governance dependency"
+    ],
+    "use_cases": [
+      "FRAX (fractional reserves), hybrid collateral models",
+      "FRAX (fractional reserves)",
+      "hybrid collateral models"
+    ],
     "tags": [
       "defi",
       "stablecoin",

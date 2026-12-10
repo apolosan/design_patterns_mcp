@@ -4,11 +4,33 @@
     "name": "JSX Syntax and Features Pattern",
     "category": "React Fundamentals",
     "description": "XML-like syntax extension for JavaScript. JSX provides a concise way to describe UI structure.",
-    "when_to_use": "All React components, UI templates, component composition",
-    "benefits": "Readable, familiar HTML-like syntax, type-safe with TypeScript, tooling support",
-    "drawbacks": "Requires transpilation (Babel), not valid JavaScript, learning curve",
-    "use_cases": "Component rendering, conditional rendering, lists, inline styles",
     "complexity": "Low",
+    "when_to_use": [
+      "All React components, UI templates, component composition",
+      "All React components",
+      "UI templates",
+      "component composition"
+    ],
+    "benefits": [
+      "Readable, familiar HTML-like syntax, type-safe with TypeScript, tooling support",
+      "Readable",
+      "familiar HTML-like syntax",
+      "type-safe with TypeScript",
+      "tooling support"
+    ],
+    "drawbacks": [
+      "Requires transpilation (Babel), not valid JavaScript, learning curve",
+      "Requires transpilation (Babel)",
+      "not valid JavaScript",
+      "learning curve"
+    ],
+    "use_cases": [
+      "Component rendering, conditional rendering, lists, inline styles",
+      "Component rendering",
+      "conditional rendering",
+      "lists",
+      "inline styles"
+    ],
     "tags": [
       "react",
       "jsx",

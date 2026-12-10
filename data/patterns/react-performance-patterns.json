@@ -4,11 +4,32 @@
     "name": "React Performance Optimization Patterns",
     "category": "React Performance",
     "description": "Techniques for optimizing React performance: React.memo, lazy loading, code splitting.",
-    "when_to_use": "Performance issues, large lists, heavy components, bundle size",
-    "benefits": "Better performance, smaller bundles, faster initial load",
-    "drawbacks": "Complexity, premature optimization risks",
-    "use_cases": "Component memoization, route-based splitting, dynamic imports, virtual scrolling",
     "complexity": "Medium",
+    "when_to_use": [
+      "Performance issues, large lists, heavy components, bundle size",
+      "Performance issues",
+      "large lists",
+      "heavy components",
+      "bundle size"
+    ],
+    "benefits": [
+      "Better performance, smaller bundles, faster initial load",
+      "Better performance",
+      "smaller bundles",
+      "faster initial load"
+    ],
+    "drawbacks": [
+      "Complexity, premature optimization risks",
+      "Complexity",
+      "premature optimization risks"
+    ],
+    "use_cases": [
+      "Component memoization, route-based splitting, dynamic imports, virtual scrolling",
+      "Component memoization",
+      "route-based splitting",
+      "dynamic imports",
+      "virtual scrolling"
+    ],
     "tags": [
       "react",
       "performance",

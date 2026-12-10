@@ -4,6 +4,7 @@
     "name": "Exception Handling and Recovery",
     "category": "Agentic AI",
     "description": "Agent detects execution failures, classifies them by recoverability, and applies a tiered recovery strategy: retry with backoff, fall back to alternative tool, escalate to human, or abort with structured error. Keeps the agent robust under unreliable tools and APIs.",
+    "complexity": "Medium",
     "when_to_use": [
       "Tool calls or API integrations may fail transiently",
       "Long-running autonomous workflows must self-heal",
@@ -28,7 +29,6 @@
       "Browser automation handling UI changes",
       "Distributed agent systems with circuit breakers"
     ],
-    "complexity": "Medium",
     "tags": [
       "agentic",
       "resilience",

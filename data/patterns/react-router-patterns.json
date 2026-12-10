@@ -4,11 +4,34 @@
     "name": "React Router Patterns",
     "category": "React Routing",
     "description": "Client-side routing with React Router v6. SPA navigation and route management.",
-    "when_to_use": "Multi-page SPAs, navigation, protected routes, nested routes",
-    "benefits": "Declarative routing, nested routes, hooks API, code splitting",
-    "drawbacks": "Learning curve, breaking changes between versions",
-    "use_cases": "App navigation, authentication flows, layouts, 404 pages, dynamic routes",
     "complexity": "Medium",
+    "when_to_use": [
+      "Multi-page SPAs, navigation, protected routes, nested routes",
+      "Multi-page SPAs",
+      "navigation",
+      "protected routes",
+      "nested routes"
+    ],
+    "benefits": [
+      "Declarative routing, nested routes, hooks API, code splitting",
+      "Declarative routing",
+      "nested routes",
+      "hooks API",
+      "code splitting"
+    ],
+    "drawbacks": [
+      "Learning curve, breaking changes between versions",
+      "Learning curve",
+      "breaking changes between versions"
+    ],
+    "use_cases": [
+      "App navigation, authentication flows, layouts, 404 pages, dynamic routes",
+      "App navigation",
+      "authentication flows",
+      "layouts",
+      "404 pages",
+      "dynamic routes"
+    ],
     "tags": [
       "react",
       "routing",

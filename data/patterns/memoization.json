@@ -4,15 +4,41 @@
     "name": "Memoization Pattern",
     "category": "Functional",
     "description": "Caches function results to avoid repeated calculations",
-    "when_to_use": "Expensive computations\nPure functions\nRecursive algorithms",
-    "benefits": "Performance improvement\nTime complexity reduction\nAutomatic caching",
-    "drawbacks": "Memory usage\nCache invalidation\nNot suitable for impure functions",
-    "use_cases": "Fibonacci calculation\nAPI responses\nComplex calculations",
     "complexity": "Medium",
+    "when_to_use": [
+      "Expensive computations",
+      "Pure functions",
+      "Recursive algorithms",
+      "Repeated calculations"
+    ],
+    "benefits": [
+      "Performance improvement",
+      "Time complexity reduction",
+      "Automatic caching",
+      "Computational savings",
+      "Improved response time",
+      "CPU efficiency"
+    ],
+    "drawbacks": [
+      "Memory usage",
+      "Cache invalidation",
+      "Not suitable for impure functions",
+      "Memory overhead",
+      "Stale data risk"
+    ],
+    "use_cases": [
+      "Fibonacci calculation",
+      "API responses",
+      "Complex calculations",
+      "Mathematical calculations",
+      "Database queries"
+    ],
     "tags": [
       "functional",
       "optimization",
-      "caching"
+      "caching",
+      "performance",
+      "computation"
     ]
   }
 ]

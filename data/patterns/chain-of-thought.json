@@ -4,11 +4,28 @@
     "name": "Chain-of-Thought Prompting",
     "category": "AI/ML",
     "description": "Breaks down complex problems into step-by-step reasoning chains",
-    "when_to_use": "Complex reasoning\nMathematical problems\nMulti-step analysis",
-    "benefits": "Improved reasoning\nTransparency\nBetter accuracy\nDebuggable",
-    "drawbacks": "Longer responses\nHigher token usage\nPotential verbosity",
-    "use_cases": "Math problems\nLogic puzzles\nAnalysis tasks",
     "complexity": "Low",
+    "when_to_use": [
+      "Complex reasoning",
+      "Mathematical problems",
+      "Multi-step analysis"
+    ],
+    "benefits": [
+      "Improved reasoning",
+      "Transparency",
+      "Better accuracy",
+      "Debuggable"
+    ],
+    "drawbacks": [
+      "Longer responses",
+      "Higher token usage",
+      "Potential verbosity"
+    ],
+    "use_cases": [
+      "Math problems",
+      "Logic puzzles",
+      "Analysis tasks"
+    ],
     "tags": [
       "reasoning",
       "step-by-step",

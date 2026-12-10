@@ -4,6 +4,7 @@
     "name": "Goal Setting and Monitoring",
     "category": "Agentic AI",
     "description": "Agent explicitly formulates measurable goals, tracks progress against those goals, and adapts its plan when deviation or new information is detected. Separates the what (goal) from the how (plan) and provides an evaluation loop for autonomous behavior.",
+    "complexity": "Medium",
     "when_to_use": [
       "Long-horizon tasks where intermediate feedback is sparse",
       "Autonomous agents operating without human steering",
@@ -28,7 +29,6 @@
       "Robotics and embodied agents monitoring mission completion",
       "Multi-day enterprise workflows with milestone checkpoints"
     ],
-    "complexity": "Medium",
     "tags": [
       "agentic",
       "goal",

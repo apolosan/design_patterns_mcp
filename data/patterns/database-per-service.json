@@ -4,11 +4,27 @@
     "name": "Database per Service",
     "category": "Microservices",
     "description": "Each service has its own private database",
-    "when_to_use": "Service autonomy\nTechnology diversity\nScaling independence",
-    "benefits": "Service autonomy\nTechnology choice\nIndependent scaling",
-    "drawbacks": "Data consistency\nComplex queries\nData duplication",
-    "use_cases": "Bounded contexts\nTeam ownership\nTechnology optimization",
     "complexity": "High",
+    "when_to_use": [
+      "Service autonomy",
+      "Technology diversity",
+      "Scaling independence"
+    ],
+    "benefits": [
+      "Service autonomy",
+      "Technology choice",
+      "Independent scaling"
+    ],
+    "drawbacks": [
+      "Data consistency",
+      "Complex queries",
+      "Data duplication"
+    ],
+    "use_cases": [
+      "Bounded contexts",
+      "Team ownership",
+      "Technology optimization"
+    ],
     "tags": [
       "microservices",
       "data",

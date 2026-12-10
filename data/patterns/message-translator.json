@@ -4,11 +4,27 @@
     "name": "Message Translator",
     "category": "Integration",
     "description": "Translates data format between different systems",
-    "when_to_use": "Format differences\nProtocol translation\nLegacy integration",
-    "benefits": "Format compatibility\nSystem independence\nLegacy support",
-    "drawbacks": "Translation overhead\nData loss risk\nMaintenance complexity",
-    "use_cases": "API integration\nLegacy systems\nData format conversion",
     "complexity": "Medium",
+    "when_to_use": [
+      "Format differences",
+      "Protocol translation",
+      "Legacy integration"
+    ],
+    "benefits": [
+      "Format compatibility",
+      "System independence",
+      "Legacy support"
+    ],
+    "drawbacks": [
+      "Translation overhead",
+      "Data loss risk",
+      "Maintenance complexity"
+    ],
+    "use_cases": [
+      "API integration",
+      "Legacy systems",
+      "Data format conversion"
+    ],
     "tags": [
       "integration",
       "translation",

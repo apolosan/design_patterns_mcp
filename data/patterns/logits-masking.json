@@ -1,0 +1,51 @@
+[
+  {
+    "id": "logits-masking",
+    "name": "Logits Masking",
+    "category": "AI/ML",
+    "complexity": "High",
+    "description": "Intercepts text generation at the sampling step and zeroes the probability of next tokens that break your rules (brand words, compliance terms, formatting limits), so the model can only produce conforming text.",
+    "when_to_use": [
+      "Generated text must obey rules such as brand, compliance or accuracy constraints",
+      "Rules can be checked token by token or depend on what was already generated",
+      "You control the decoding loop of an open-weight model or a provider that exposes logit bias"
+    ],
+    "benefits": [
+      "Guarantees the rules are respected instead of hoping the prompt works",
+      "Rules may change dynamically during generation",
+      "No retries or post-hoc rejection needed"
+    ],
+    "drawbacks": [
+      "Needs access to logits, usually self-hosted or a supporting API",
+      "Heavy-handed masking can produce awkward text",
+      "Adds implementation and latency overhead per token"
+    ],
+    "use_cases": [
+      "Blocking competitor names",
+      "Forcing vocabulary or reading level",
+      "Constraining output to allowed tokens"
+    ],
+    "tags": [
+      "llm",
+      "decoding",
+      "logits",
+      "constrained-generation",
+      "style"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 2, Pattern 1: Logits Masking",
+    "relationships": [
+      {
+        "targetPatternId": "guardrails-safety-patterns",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Masking enforces rules during decoding; guardrails also check inputs and outputs"
+      },
+      {
+        "targetPatternId": "grammar",
+        "type": "enables",
+        "strength": 0.7,
+        "description": "Grammar is logits masking driven by a formal grammar"
+      }
+    ]
+  }
+]

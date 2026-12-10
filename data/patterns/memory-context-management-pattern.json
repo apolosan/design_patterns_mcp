@@ -4,11 +4,31 @@
     "name": "Memory and Context Management Pattern",
     "category": "Agentic AI",
     "description": "Manages short-term and long-term memories for AI agents efficiently",
-    "when_to_use": "Agents learning from past interactions\nLong-running dialogue systems\nPersonalized assistants\nExperience-based learning",
-    "benefits": "Persistent context\nLearning from history\nPersonalization\nImproved recall efficiency",
-    "drawbacks": "Storage complexity\nMemory contamination\nPrivacy concerns\nRetrieval accuracy",
-    "use_cases": "Personal AI assistants\nCustomer service with history\nEducational systems\nCollaborative workspaces",
     "complexity": "High",
+    "when_to_use": [
+      "Agents learning from past interactions",
+      "Long-running dialogue systems",
+      "Personalized assistants",
+      "Experience-based learning"
+    ],
+    "benefits": [
+      "Persistent context",
+      "Learning from history",
+      "Personalization",
+      "Improved recall efficiency"
+    ],
+    "drawbacks": [
+      "Storage complexity",
+      "Memory contamination",
+      "Privacy concerns",
+      "Retrieval accuracy"
+    ],
+    "use_cases": [
+      "Personal AI assistants",
+      "Customer service with history",
+      "Educational systems",
+      "Collaborative workspaces"
+    ],
     "tags": [
       "agentic-ai",
       "memory-management",

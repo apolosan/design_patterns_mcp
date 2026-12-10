@@ -4,11 +4,30 @@
     "name": "Null Object",
     "category": "Behavioral",
     "description": "Avoid null references by providing a default object",
-    "when_to_use": "Defensive programming\nAvoid null checks\nConsistent behavior\nAPI design",
-    "benefits": "No null checks\nConsistent behavior\nDefensive programming\nCleaner code",
-    "drawbacks": "Hidden behavior\nTesting complexity\nMemory overhead",
-    "use_cases": "Optional dependencies\nDefault behaviors\nError handling\nAPI design",
     "complexity": "Low",
+    "when_to_use": [
+      "Defensive programming",
+      "Avoid null checks",
+      "Consistent behavior",
+      "API design"
+    ],
+    "benefits": [
+      "No null checks",
+      "Consistent behavior",
+      "Defensive programming",
+      "Cleaner code"
+    ],
+    "drawbacks": [
+      "Hidden behavior",
+      "Testing complexity",
+      "Memory overhead"
+    ],
+    "use_cases": [
+      "Optional dependencies",
+      "Default behaviors",
+      "Error handling",
+      "API design"
+    ],
     "tags": [
       "behavioral",
       "null-object",

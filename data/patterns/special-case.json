@@ -4,11 +4,28 @@
     "name": "Special Case",
     "category": "Enterprise",
     "description": "Subclass that provides special behavior for particular cases",
-    "when_to_use": "Null object pattern\nDefault behaviors\nSpecial conditions",
-    "benefits": "Eliminates conditionals\nPolymorphism\nDefault behavior\nClean code",
-    "drawbacks": "Class proliferation\nComplex hierarchies\nDiscovery issues",
-    "use_cases": "Null objects\nDefault customers\nUnknown users",
     "complexity": "Medium",
+    "when_to_use": [
+      "Null object pattern",
+      "Default behaviors",
+      "Special conditions"
+    ],
+    "benefits": [
+      "Eliminates conditionals",
+      "Polymorphism",
+      "Default behavior",
+      "Clean code"
+    ],
+    "drawbacks": [
+      "Class proliferation",
+      "Complex hierarchies",
+      "Discovery issues"
+    ],
+    "use_cases": [
+      "Null objects",
+      "Default customers",
+      "Unknown users"
+    ],
     "tags": [
       "enterprise",
       "special-case",

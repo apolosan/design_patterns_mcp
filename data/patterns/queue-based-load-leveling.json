@@ -4,11 +4,28 @@
     "name": "Queue-Based Load Leveling",
     "category": "Messaging",
     "description": "Uses queue to buffer between services for load management",
-    "when_to_use": "Variable workloads\nLoad spikes\nService decoupling",
-    "benefits": "Load smoothing\nService isolation\nScalability\nReliability",
-    "drawbacks": "Increased latency\nQueue management\nComplexity",
-    "use_cases": "Order processing\nImage processing\nBatch jobs",
     "complexity": "Medium",
+    "when_to_use": [
+      "Variable workloads",
+      "Load spikes",
+      "Service decoupling"
+    ],
+    "benefits": [
+      "Load smoothing",
+      "Service isolation",
+      "Scalability",
+      "Reliability"
+    ],
+    "drawbacks": [
+      "Increased latency",
+      "Queue management",
+      "Complexity"
+    ],
+    "use_cases": [
+      "Order processing",
+      "Image processing",
+      "Batch jobs"
+    ],
     "tags": [
       "messaging",
       "load-balancing",

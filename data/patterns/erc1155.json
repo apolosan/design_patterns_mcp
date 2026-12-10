@@ -4,11 +4,27 @@
     "name": "ERC-1155 Multi-Token",
     "category": "NFT",
     "description": "Multi-token standard for fungible and non-fungible Problem: Efficient multi-token management",
-    "when_to_use": "Single contract for multiple token types",
-    "benefits": "Batch operations, gas-efficient, flexible",
-    "drawbacks": "More complex, less marketplace support",
-    "use_cases": "Gaming items, batch operations, mixed tokens",
     "complexity": "Medium",
+    "when_to_use": [
+      "Single contract for multiple token types"
+    ],
+    "benefits": [
+      "Batch operations, gas-efficient, flexible",
+      "Batch operations",
+      "gas-efficient",
+      "flexible"
+    ],
+    "drawbacks": [
+      "More complex, less marketplace support",
+      "More complex",
+      "less marketplace support"
+    ],
+    "use_cases": [
+      "Gaming items, batch operations, mixed tokens",
+      "Gaming items",
+      "batch operations",
+      "mixed tokens"
+    ],
     "tags": [
       "nft",
       "erc1155",

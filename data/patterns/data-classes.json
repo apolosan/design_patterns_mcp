@@ -4,11 +4,19 @@
     "name": "Data Classes Pattern",
     "category": "Creational",
     "description": "Immutable data containers with automatic equals, hashCode, copy, and toString methods",
-    "when_to_use": "Value objects, DTOs, configuration objects, domain models",
-    "benefits": "Immutability, automatic methods, concise syntax, destructuring support",
-    "drawbacks": "Limited inheritance, no custom logic in auto-generated methods, compilation overhead",
-    "use_cases": "API responses, configuration, domain entities, data transfer",
     "complexity": "Low",
+    "when_to_use": [
+      "Value objects, DTOs, configuration objects, domain models"
+    ],
+    "benefits": [
+      "Immutability, automatic methods, concise syntax, destructuring support"
+    ],
+    "drawbacks": [
+      "Limited inheritance, no custom logic in auto-generated methods, compilation overhead"
+    ],
+    "use_cases": [
+      "API responses, configuration, domain entities, data transfer"
+    ],
     "tags": [
       "kotlin",
       "immutable",

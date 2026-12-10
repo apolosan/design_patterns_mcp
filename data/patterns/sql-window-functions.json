@@ -4,11 +4,37 @@
     "name": "Window Functions Pattern",
     "category": "Data Query",
     "description": "Performs calculations across a set of rows related to the current row using OVER clause. Unlike GROUP BY which collapses rows, window functions preserve individual rows while adding calculated values. Supports ranking, running totals, moving averages, and row comparisons without self-joins.",
-    "when_to_use": "[\"Calculate running totals or cumulative sums\",\"Rank or number rows within partitions\",\"Calculate moving averages\",\"Compare current row with previous/next rows\",\"Perform analytics without losing row detail\",\"Avoid complex self-joins\"]",
-    "benefits": "[\"Preserves all rows (unlike GROUP BY)\",\"Eliminates need for self-joins\",\"Enables complex analytics in single query\",\"Better performance than correlated subqueries\",\"Supports partitioning and ordering\",\"Clean, readable syntax\"]",
-    "drawbacks": "[\"Can be memory-intensive for large datasets\",\"May impact performance without proper indexing\",\"Complex syntax for beginners\",\"Not all databases support all window functions\"]",
-    "use_cases": "[\"Sales running totals and YoY comparisons\",\"Ranking products, customers, employees\",\"Calculating moving averages (stock prices)\",\"Finding gaps and islands in sequences\",\"Page views and session analytics\",\"Salary percentile calculations\"]",
     "complexity": "Medium",
+    "when_to_use": [
+      "Calculate running totals or cumulative sums",
+      "Rank or number rows within partitions",
+      "Calculate moving averages",
+      "Compare current row with previous/next rows",
+      "Perform analytics without losing row detail",
+      "Avoid complex self-joins"
+    ],
+    "benefits": [
+      "Preserves all rows (unlike GROUP BY)",
+      "Eliminates need for self-joins",
+      "Enables complex analytics in single query",
+      "Better performance than correlated subqueries",
+      "Supports partitioning and ordering",
+      "Clean, readable syntax"
+    ],
+    "drawbacks": [
+      "Can be memory-intensive for large datasets",
+      "May impact performance without proper indexing",
+      "Complex syntax for beginners",
+      "Not all databases support all window functions"
+    ],
+    "use_cases": [
+      "Sales running totals and YoY comparisons",
+      "Ranking products, customers, employees",
+      "Calculating moving averages (stock prices)",
+      "Finding gaps and islands in sequences",
+      "Page views and session analytics",
+      "Salary percentile calculations"
+    ],
     "tags": [
       "sql",
       "window-functions",

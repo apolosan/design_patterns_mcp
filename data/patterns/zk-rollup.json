@@ -4,11 +4,32 @@
     "name": "ZK-Rollup",
     "category": "Layer 2 Scaling",
     "description": "Layer 2 scaling using zero-knowledge proofs for state transitions. Validates off-chain computation with succinct on-chain proofs.",
-    "when_to_use": "High throughput with instant finality, privacy-preserving transactions, Ethereum security guarantees",
-    "benefits": "Instant L1 finality, higher TPS than optimistic rollups, no fraud proof delay",
-    "drawbacks": "Complex prover circuits, high proving costs, limited EVM compatibility",
-    "use_cases": "zkSync, StarkNet, Polygon zkEVM, payment networks",
     "complexity": "Very High",
+    "when_to_use": [
+      "High throughput with instant finality, privacy-preserving transactions, Ethereum security guarantees",
+      "High throughput with instant finality",
+      "privacy-preserving transactions",
+      "Ethereum security guarantees"
+    ],
+    "benefits": [
+      "Instant L1 finality, higher TPS than optimistic rollups, no fraud proof delay",
+      "Instant L1 finality",
+      "higher TPS than optimistic rollups",
+      "no fraud proof delay"
+    ],
+    "drawbacks": [
+      "Complex prover circuits, high proving costs, limited EVM compatibility",
+      "Complex prover circuits",
+      "high proving costs",
+      "limited EVM compatibility"
+    ],
+    "use_cases": [
+      "zkSync, StarkNet, Polygon zkEVM, payment networks",
+      "zkSync",
+      "StarkNet",
+      "Polygon zkEVM",
+      "payment networks"
+    ],
     "tags": [
       "layer2",
       "zk-rollup",

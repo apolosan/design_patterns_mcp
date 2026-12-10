@@ -4,11 +4,27 @@
     "name": "Backends for Frontends (BFF)",
     "category": "Cloud-Native",
     "description": "Creates separate backend services for different frontend experiences",
-    "when_to_use": "Multiple client types\nDifferent data needs\nClient optimization",
-    "benefits": "Client optimization\nTeam autonomy\nFlexible APIs",
-    "drawbacks": "Code duplication\nMultiple services\nCoordination complexity",
-    "use_cases": "Mobile vs web apps\nPartner APIs\nDevice-specific backends",
     "complexity": "Medium",
+    "when_to_use": [
+      "Multiple client types",
+      "Different data needs",
+      "Client optimization"
+    ],
+    "benefits": [
+      "Client optimization",
+      "Team autonomy",
+      "Flexible APIs"
+    ],
+    "drawbacks": [
+      "Code duplication",
+      "Multiple services",
+      "Coordination complexity"
+    ],
+    "use_cases": [
+      "Mobile vs web apps",
+      "Partner APIs",
+      "Device-specific backends"
+    ],
     "tags": [
       "api-design",
       "client-optimization",

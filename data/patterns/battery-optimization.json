@@ -4,11 +4,27 @@
     "name": "Battery Optimization Pattern",
     "category": "Mobile",
     "description": "Optimizes app behavior to minimize battery consumption on mobile devices",
-    "when_to_use": "Mobile applications\nBattery-sensitive operations\nBackground processing",
-    "benefits": "Extended battery life\nBetter user experience\nSystem optimization",
-    "drawbacks": "Feature limitations\nComplex optimization\nPlatform-specific",
-    "use_cases": "Location services\nBackground tasks\nReal-time features",
     "complexity": "High",
+    "when_to_use": [
+      "Mobile applications",
+      "Battery-sensitive operations",
+      "Background processing"
+    ],
+    "benefits": [
+      "Extended battery life",
+      "Better user experience",
+      "System optimization"
+    ],
+    "drawbacks": [
+      "Feature limitations",
+      "Complex optimization",
+      "Platform-specific"
+    ],
+    "use_cases": [
+      "Location services",
+      "Background tasks",
+      "Real-time features"
+    ],
     "tags": [
       "mobile",
       "battery",

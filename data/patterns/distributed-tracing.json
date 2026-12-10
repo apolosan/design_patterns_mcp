@@ -1,0 +1,49 @@
+[
+  {
+    "id": "distributed-tracing",
+    "name": "Distributed Tracing",
+    "category": "Cloud-Native",
+    "description": "Propagates a trace context (trace id, span id) across service boundaries so each service records timed spans that are stitched into one end-to-end view of a request.",
+    "complexity": "Medium",
+    "when_to_use": [
+      "Finding where latency accumulates across microservices",
+      "Debugging failures that span several services",
+      "Understanding real service dependencies"
+    ],
+    "benefits": [
+      "End-to-end request visibility",
+      "Pinpoints slow or failing hops",
+      "Reveals the real dependency graph"
+    ],
+    "drawbacks": [
+      "Instrumentation and context-propagation effort",
+      "Storage and sampling trade-offs",
+      "Broken propagation yields partial traces"
+    ],
+    "use_cases": [
+      "Microservice latency analysis",
+      "Timeout and deadline debugging",
+      "Service map generation"
+    ],
+    "tags": [
+      "observability",
+      "tracing",
+      "spans",
+      "microservices"
+    ],
+    "relationships": [
+      {
+        "targetPatternId": "deadline-pattern",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Deadlines propagate along the same call chain"
+      },
+      {
+        "targetPatternId": "microservices",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Tracing is the main way to observe microservice call chains"
+      }
+    ]
+  }
+]

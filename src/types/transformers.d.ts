@@ -14,6 +14,12 @@ declare module '@xenova/transformers' {
     data: Float32Array | number[];
   }
 
+  export const env: {
+    allowRemoteModels: boolean;
+    allowLocalModels: boolean;
+    localModelPath: string;
+  };
+
   export function pipeline(
     task: string,
     model: string,

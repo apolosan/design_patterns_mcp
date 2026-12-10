@@ -4,11 +4,31 @@
     "name": "Token-Based Authentication Pattern",
     "category": "Security",
     "description": "Implements stateless authentication using tokens like JWT issued by identity providers",
-    "when_to_use": "Scalable APIs\nSingle-page applications\nMicroservices with high request rates\nStateless architectures",
-    "benefits": "Statelessness\nScalability\nCross-domain authentication\nPerformance",
-    "drawbacks": "Token size\nRevocation complexity\nToken exposure risk\nAlgorithm vulnerabilities",
-    "use_cases": "REST APIs\nSPA authentication\nMobile app backends\nMicroservices auth",
     "complexity": "Medium",
+    "when_to_use": [
+      "Scalable APIs",
+      "Single-page applications",
+      "Microservices with high request rates",
+      "Stateless architectures"
+    ],
+    "benefits": [
+      "Statelessness",
+      "Scalability",
+      "Cross-domain authentication",
+      "Performance"
+    ],
+    "drawbacks": [
+      "Token size",
+      "Revocation complexity",
+      "Token exposure risk",
+      "Algorithm vulnerabilities"
+    ],
+    "use_cases": [
+      "REST APIs",
+      "SPA authentication",
+      "Mobile app backends",
+      "Microservices auth"
+    ],
     "tags": [
       "security",
       "authentication",

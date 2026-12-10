@@ -4,11 +4,27 @@
     "name": "Map-Reduce",
     "category": "Concurrency",
     "description": "Processes large datasets by mapping operations and reducing results",
-    "when_to_use": "Big data processing\nDistributed computation\nBatch processing",
-    "benefits": "Scalability\nFault tolerance\nDistributed processing",
-    "drawbacks": "Overhead\nNetwork communication\nFramework dependency",
-    "use_cases": "Big data analytics\nLog processing\nMachine learning",
     "complexity": "High",
+    "when_to_use": [
+      "Big data processing",
+      "Distributed computation",
+      "Batch processing"
+    ],
+    "benefits": [
+      "Scalability",
+      "Fault tolerance",
+      "Distributed processing"
+    ],
+    "drawbacks": [
+      "Overhead",
+      "Network communication",
+      "Framework dependency"
+    ],
+    "use_cases": [
+      "Big data analytics",
+      "Log processing",
+      "Machine learning"
+    ],
     "tags": [
       "concurrency",
       "distributed",

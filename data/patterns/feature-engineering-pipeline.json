@@ -1,0 +1,59 @@
+[
+  {
+    "id": "feature-engineering-pipeline",
+    "name": "Feature Engineering Pipeline Pattern",
+    "category": "Data Engineering",
+    "description": "Automates feature transformation and engineering processes in reusable, versioned pipelines that ensure consistency between training and inference",
+    "complexity": "High",
+    "when_to_use": [
+      "Complex feature transformations needed",
+      "Multiple models share features",
+      "Training-serving skew risks",
+      "Need reproducible feature engineering"
+    ],
+    "benefits": [
+      "Consistency guarantee",
+      "Reusability across models",
+      "Version control for features",
+      "Reduced training-serving skew",
+      "Automated transformations"
+    ],
+    "drawbacks": [
+      "Initial setup complexity",
+      "Pipeline maintenance overhead",
+      "Debugging challenges",
+      "Performance tuning needed"
+    ],
+    "use_cases": [
+      "Time-series feature generation",
+      "Text feature extraction",
+      "Image preprocessing pipelines",
+      "Categorical encoding",
+      "Anomaly detection features"
+    ],
+    "tags": [
+      "feature-engineering",
+      "pipeline",
+      "data-preprocessing",
+      "mlops",
+      "transformation"
+    ],
+    "problem": "Manual feature engineering is error-prone, inconsistent between training/inference, and difficult to reproduce",
+    "solution": "Create structured, versioned transformation pipelines with consistent feature extraction logic that can be applied identically across training and production",
+    "related_patterns": [
+      "feature-engineering-pipeline",
+      "Data Preprocessing",
+      "model-versioning"
+    ],
+    "code_examples": [
+      {
+        "language": "python",
+        "code": "from sklearn.base import BaseEstimator, TransformerMixin\nfrom sklearn.pipeline import Pipeline\nfrom sklearn.preprocessing import StandardScaler, OneHotEncoder\nfrom sklearn.compose import ColumnTransformer\nimport pandas as pd\nimport numpy as np\n\nclass TemporalFeatureExtractor(BaseEstimator, TransformerMixin):\n    \"\"\"Extract temporal features from datetime column\"\"\"\n    \n    def __init__(self, datetime_column='timestamp'):\n        self.datetime_column = datetime_column\n    \n    def fit(self, X, y=None):\n        return self\n    \n    def transform(self, X):\n        X = X.copy()\n        dt = pd.to_datetime(X[self.datetime_column])\n        \n        X['hour'] = dt.dt.hour\n        X['day_of_week'] = dt.dt.dayofweek\n        X['day_of_month'] = dt.dt.day\n        X['month'] = dt.dt.month\n        X['is_weekend'] = dt.dt.dayofweek.isin([5, 6]).astype(int)\n        X['is_business_hours'] = ((dt.dt.hour >= 9) & (dt.dt.hour < 17)).astype(int)\n        \n        return X.drop(columns=[self.datetime_column])\n\nclass RollingStatsTransformer(BaseEstimator, TransformerMixin):\n    \"\"\"Calculate rolling statistics\"\"\"\n    \n    def __init__(self, column, windows=[7, 30]):\n        self.column = column\n        self.windows = windows\n    \n    def fit(self, X, y=None):\n        return self\n    \n    def transform(self, X):\n        X = X.copy()\n        \n        for window in self.windows:\n            X[f'{self.column}_rolling_mean_{window}'] = X[self.column].rolling(\n                window=window, min_periods=1\n            ).mean()\n            X[f'{self.column}_rolling_std_{window}'] = X[self.column].rolling(\n                window=window, min_periods=1\n            ).std().fillna(0)\n        \n        return X\n\nclass FeatureEngineeringPipeline:\n    \"\"\"Complete feature engineering pipeline\"\"\"\n    \n    def __init__(self):\n        # Define numeric and categorical features\n        self.numeric_features = ['age', 'income', 'transaction_amount']\n        self.categorical_features = ['category', 'region', 'product_type']\n        \n        # Numeric pipeline\n        numeric_transformer = Pipeline(steps=[\n            ('scaler', StandardScaler())\n        ])\n        \n        # Categorical pipeline\n        categorical_transformer = Pipeline(steps=[\n            ('onehot', OneHotEncoder(handle_unknown='ignore', sparse_output=False))\n        ])\n        \n        # Combine transformers\n        self.preprocessor = ColumnTransformer(\n            transformers=[\n                ('num', numeric_transformer, self.numeric_features),\n                ('cat', categorical_transformer, self.categorical_features)\n            ],\n            remainder='passthrough'\n        )\n        \n        # Full pipeline\n        self.pipeline = Pipeline([\n            ('temporal', TemporalFeatureExtractor('timestamp')),\n            ('rolling', RollingStatsTransformer('transaction_amount', windows=[7, 30])),\n            ('preprocessor', self.preprocessor)\n        ])\n    \n    def fit(self, X, y=None):\n        self.pipeline.fit(X, y)\n        return self\n    \n    def transform(self, X):\n        return self.pipeline.transform(X)\n    \n    def fit_transform(self, X, y=None):\n        return self.pipeline.fit_transform(X, y)\n    \n    def save(self, path: str):\n        import joblib\n        joblib.dump(self.pipeline, path)\n    \n    @classmethod\n    def load(cls, path: str):\n        import joblib\n        instance = cls()\n        instance.pipeline = joblib.load(path)\n        return instance\n\n# Usage\ndf_train = pd.read_csv('training_data.csv')\ndf_test = pd.read_csv('test_data.csv')\n\n# Create and fit pipeline\nfeature_pipeline = FeatureEngineeringPipeline()\nX_train_transformed = feature_pipeline.fit_transform(df_train)\n\n# Save pipeline for production\nfeature_pipeline.save('feature_pipeline.pkl')\n\n# In production\nproduction_pipeline = FeatureEngineeringPipeline.load('feature_pipeline.pkl')\nX_test_transformed = production_pipeline.transform(df_test)\n\nprint(f\"Original features: {df_train.shape[1]}\")\nprint(f\"Engineered features: {X_train_transformed.shape[1]}\")"
+      },
+      {
+        "language": "python",
+        "code": "# Advanced feature engineering with custom transformers\nimport pandas as pd\nimport numpy as np\nfrom typing import List, Callable\n\nclass FeatureStore:\n    \"\"\"Centralized feature engineering and storage\"\"\"\n    \n    def __init__(self):\n        self.features = {}\n        self.transformers = []\n    \n    def add_transformer(self, name: str, func: Callable):\n        \"\"\"Add feature transformation function\"\"\"\n        self.transformers.append((name, func))\n    \n    def engineer_features(self, df: pd.DataFrame) -> pd.DataFrame:\n        \"\"\"Apply all registered transformers\"\"\"\n        result = df.copy()\n        \n        for name, func in self.transformers:\n            try:\n                result = func(result)\n                self.features[name] = True\n                print(f\"✓ Applied {name}\")\n            except Exception as e:\n                print(f\"✗ Failed {name}: {e}\")\n                self.features[name] = False\n        \n        return result\n    \n    def get_feature_names(self) -> List[str]:\n        return list(self.features.keys())\n\n# Define feature engineering functions\ndef create_interaction_features(df: pd.DataFrame) -> pd.DataFrame:\n    \"\"\"Create interaction features\"\"\"\n    df['price_per_quantity'] = df['price'] / (df['quantity'] + 1)\n    df['revenue'] = df['price'] * df['quantity']\n    return df\n\ndef create_aggregation_features(df: pd.DataFrame) -> pd.DataFrame:\n    \"\"\"Create aggregated features by customer\"\"\"\n    customer_agg = df.groupby('customer_id').agg({\n        'transaction_amount': ['mean', 'sum', 'count'],\n        'timestamp': 'max'\n    }).reset_index()\n    \n    customer_agg.columns = ['_'.join(col).strip('_') for col in customer_agg.columns]\n    df = df.merge(customer_agg, on='customer_id', how='left', suffixes=('', '_agg'))\n    return df\n\ndef create_text_features(df: pd.DataFrame) -> pd.DataFrame:\n    \"\"\"Extract features from text\"\"\"\n    if 'description' in df.columns:\n        df['description_length'] = df['description'].str.len()\n        df['word_count'] = df['description'].str.split().str.len()\n        df['has_special_chars'] = df['description'].str.contains(r'[!@#$%^&*]').astype(int)\n    return df\n\ndef create_recency_features(df: pd.DataFrame) -> pd.DataFrame:\n    \"\"\"Create recency-based features\"\"\"\n    df = df.sort_values('timestamp')\n    df['days_since_last_transaction'] = df.groupby('customer_id')['timestamp'].diff().dt.days\n    df['days_since_last_transaction'].fillna(0, inplace=True)\n    return df\n\n# Usage\nfeature_store = FeatureStore()\n\n# Register transformers\nfeature_store.add_transformer('interaction', create_interaction_features)\nfeature_store.add_transformer('aggregation', create_aggregation_features)\nfeature_store.add_transformer('text', create_text_features)\nfeature_store.add_transformer('recency', create_recency_features)\n\n# Apply all transformations\ndf_raw = pd.read_csv('raw_data.csv')\ndf_engineered = feature_store.engineer_features(df_raw)\n\nprint(f\"\\nOriginal columns: {len(df_raw.columns)}\")\nprint(f\"Engineered columns: {len(df_engineered.columns)}\")\nprint(f\"\\nFeatures created: {feature_store.get_feature_names()}\")"
+      }
+    ]
+  }
+]

@@ -4,11 +4,38 @@
     "name": "Query Optimization Pattern",
     "category": "Performance",
     "description": "Techniques and best practices for optimizing SQL query performance through query plan analysis, execution statistics, and query rewriting. Focuses on understanding query execution, identifying bottlenecks, and applying optimization strategies to improve response times and resource utilization.",
-    "when_to_use": "[\"Queries running slower than expected\",\"High CPU or memory usage\",\"Need to improve application performance\",\"Analyzing execution plans\",\"Optimizing for large datasets\",\"Reducing database server load\"]",
-    "benefits": "[\"Dramatically improves query performance\",\"Reduces server resource consumption\",\"Better user experience\",\"Enables scaling without hardware upgrades\",\"Identifies missing indexes\",\"Reveals inefficient query patterns\"]",
-    "drawbacks": "[\"Requires understanding of query execution\",\"Optimization can be time-consuming\",\"May need database-specific knowledge\",\"Over-optimization can reduce maintainability\",\"Performance depends on data distribution\"]",
-    "use_cases": "[\"Slow-running reports and dashboards\",\"High-volume transaction processing\",\"Real-time analytics queries\",\"Data warehousing ETL processes\",\"API endpoint performance tuning\",\"Database migration optimization\"]",
     "complexity": "High",
+    "when_to_use": [
+      "Queries running slower than expected",
+      "High CPU or memory usage",
+      "Need to improve application performance",
+      "Analyzing execution plans",
+      "Optimizing for large datasets",
+      "Reducing database server load"
+    ],
+    "benefits": [
+      "Dramatically improves query performance",
+      "Reduces server resource consumption",
+      "Better user experience",
+      "Enables scaling without hardware upgrades",
+      "Identifies missing indexes",
+      "Reveals inefficient query patterns"
+    ],
+    "drawbacks": [
+      "Requires understanding of query execution",
+      "Optimization can be time-consuming",
+      "May need database-specific knowledge",
+      "Over-optimization can reduce maintainability",
+      "Performance depends on data distribution"
+    ],
+    "use_cases": [
+      "Slow-running reports and dashboards",
+      "High-volume transaction processing",
+      "Real-time analytics queries",
+      "Data warehousing ETL processes",
+      "API endpoint performance tuning",
+      "Database migration optimization"
+    ],
     "tags": [
       "sql",
       "performance",

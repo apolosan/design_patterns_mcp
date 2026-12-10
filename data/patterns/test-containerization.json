@@ -4,11 +4,27 @@
     "name": "Test Containerization",
     "category": "Testing",
     "description": "Uses containers to create isolated, reproducible test environments",
-    "when_to_use": "Integration testing\nEnvironment consistency\nCI/CD pipelines",
-    "benefits": "Environment consistency\nIsolation\nReproducibility",
-    "drawbacks": "Resource overhead\nSetup complexity\nContainer management",
-    "use_cases": "Database testing\nService integration\nEnd-to-end testing",
     "complexity": "High",
+    "when_to_use": [
+      "Integration testing",
+      "Environment consistency",
+      "CI/CD pipelines"
+    ],
+    "benefits": [
+      "Environment consistency",
+      "Isolation",
+      "Reproducibility"
+    ],
+    "drawbacks": [
+      "Resource overhead",
+      "Setup complexity",
+      "Container management"
+    ],
+    "use_cases": [
+      "Database testing",
+      "Service integration",
+      "End-to-end testing"
+    ],
     "tags": [
       "testing",
       "containers",

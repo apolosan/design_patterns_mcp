@@ -4,11 +4,32 @@
     "name": "AI Oracle Pattern",
     "category": "AI & Blockchain",
     "description": "Connect AI models to smart contracts via oracles. Verified AI outputs trigger on-chain actions.",
-    "when_to_use": "AI-powered DeFi, automated decisions, AI-driven contracts",
-    "benefits": "AI-driven automation, verified outputs, composable AI+DeFi",
-    "drawbacks": "AI reliability risk, complexity, cost, oracle dependency",
-    "use_cases": "Chainlink AI integration, Oraichain, aelf AI oracle",
     "complexity": "Very High",
+    "when_to_use": [
+      "AI-powered DeFi, automated decisions, AI-driven contracts",
+      "AI-powered DeFi",
+      "automated decisions",
+      "AI-driven contracts"
+    ],
+    "benefits": [
+      "AI-driven automation, verified outputs, composable AI+DeFi",
+      "AI-driven automation",
+      "verified outputs",
+      "composable AI+DeFi"
+    ],
+    "drawbacks": [
+      "AI reliability risk, complexity, cost, oracle dependency",
+      "AI reliability risk",
+      "complexity",
+      "cost",
+      "oracle dependency"
+    ],
+    "use_cases": [
+      "Chainlink AI integration, Oraichain, aelf AI oracle",
+      "Chainlink AI integration",
+      "Oraichain",
+      "aelf AI oracle"
+    ],
     "tags": [
       "ai",
       "oracle",

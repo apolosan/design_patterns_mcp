@@ -4,11 +4,27 @@
     "name": "AsyncSubject Pattern",
     "category": "Reactive",
     "description": "Subject that only emits the last value when the sequence completes",
-    "when_to_use": "Single final result\nAsync operations\nPromise-like behavior",
-    "benefits": "Single value emission\nCompletion-based\nPromise compatibility",
-    "drawbacks": "No intermediate values\nCompletion dependency\nLimited use cases",
-    "use_cases": "Single API calls\nFinal calculations\nPromise conversions",
     "complexity": "Medium",
+    "when_to_use": [
+      "Single final result",
+      "Async operations",
+      "Promise-like behavior"
+    ],
+    "benefits": [
+      "Single value emission",
+      "Completion-based",
+      "Promise compatibility"
+    ],
+    "drawbacks": [
+      "No intermediate values",
+      "Completion dependency",
+      "Limited use cases"
+    ],
+    "use_cases": [
+      "Single API calls",
+      "Final calculations",
+      "Promise conversions"
+    ],
     "tags": [
       "reactive",
       "async",

@@ -4,11 +4,35 @@
     "name": "GROUP BY Aggregation Pattern",
     "category": "Data Query",
     "description": "Aggregates data into groups using GROUP BY clause combined with aggregate functions (SUM, AVG, COUNT, MAX, MIN). This pattern transforms detailed data into summary statistics, enabling analytical queries and reporting at various granularity levels.",
-    "when_to_use": "[\"Need summary statistics from detailed data\",\"Calculate totals, averages, or counts per category\",\"Generate reports with grouped data\",\"Analyze data at different granularity levels\",\"Combine with HAVING for filtered aggregates\"]",
-    "benefits": "[\"Reduces data volume through aggregation\",\"Provides meaningful business metrics\",\"Enables multi-level analysis\",\"Improves query performance with proper indexing\",\"Supports complex analytical queries\"]",
-    "drawbacks": "[\"Can be memory-intensive for large groups\",\"May require careful index design\",\"HAVING clause evaluated after grouping\",\"Complex grouping can impact readability\"]",
-    "use_cases": "[\"Sales reporting by region or period\",\"Calculating customer lifetime value\",\"Inventory analysis by category\",\"Website analytics (page views, sessions)\",\"Financial summaries and KPIs\",\"Trend analysis over time periods\"]",
     "complexity": "Medium",
+    "when_to_use": [
+      "Need summary statistics from detailed data",
+      "Calculate totals, averages, or counts per category",
+      "Generate reports with grouped data",
+      "Analyze data at different granularity levels",
+      "Combine with HAVING for filtered aggregates"
+    ],
+    "benefits": [
+      "Reduces data volume through aggregation",
+      "Provides meaningful business metrics",
+      "Enables multi-level analysis",
+      "Improves query performance with proper indexing",
+      "Supports complex analytical queries"
+    ],
+    "drawbacks": [
+      "Can be memory-intensive for large groups",
+      "May require careful index design",
+      "HAVING clause evaluated after grouping",
+      "Complex grouping can impact readability"
+    ],
+    "use_cases": [
+      "Sales reporting by region or period",
+      "Calculating customer lifetime value",
+      "Inventory analysis by category",
+      "Website analytics (page views, sessions)",
+      "Financial summaries and KPIs",
+      "Trend analysis over time periods"
+    ],
     "tags": [
       "sql",
       "aggregation",

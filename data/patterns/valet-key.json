@@ -4,11 +4,28 @@
     "name": "Valet Key Pattern",
     "category": "Cloud-Native",
     "description": "Provides clients with restricted direct access to specific resources",
-    "when_to_use": "Direct resource access\nReduced server load\nTemporary access",
-    "benefits": "Reduced server load\nDirect access\nScalability\nCost effective",
-    "drawbacks": "Security complexity\nToken management\nLimited control",
-    "use_cases": "File uploads\nDirect storage access\nCDN integration",
     "complexity": "Medium",
+    "when_to_use": [
+      "Direct resource access",
+      "Reduced server load",
+      "Temporary access"
+    ],
+    "benefits": [
+      "Reduced server load",
+      "Direct access",
+      "Scalability",
+      "Cost effective"
+    ],
+    "drawbacks": [
+      "Security complexity",
+      "Token management",
+      "Limited control"
+    ],
+    "use_cases": [
+      "File uploads",
+      "Direct storage access",
+      "CDN integration"
+    ],
     "tags": [
       "security",
       "access-control",

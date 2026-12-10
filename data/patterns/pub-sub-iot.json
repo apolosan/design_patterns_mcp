@@ -4,11 +4,27 @@
     "name": "Publish-Subscribe (IoT)",
     "category": "IoT",
     "description": "Message pattern for decoupled communication between IoT devices and services",
-    "when_to_use": "Event-driven systems\nDevice communication\nScalable messaging",
-    "benefits": "Decoupled communication\nScalability\nEvent-driven architecture",
-    "drawbacks": "Message delivery\nBroker dependency\nNetwork overhead",
-    "use_cases": "Sensor networks\nSmart cities\nIndustrial IoT",
     "complexity": "Medium",
+    "when_to_use": [
+      "Event-driven systems",
+      "Device communication",
+      "Scalable messaging"
+    ],
+    "benefits": [
+      "Decoupled communication",
+      "Scalability",
+      "Event-driven architecture"
+    ],
+    "drawbacks": [
+      "Message delivery",
+      "Broker dependency",
+      "Network overhead"
+    ],
+    "use_cases": [
+      "Sensor networks",
+      "Smart cities",
+      "Industrial IoT"
+    ],
     "tags": [
       "iot",
       "pubsub",

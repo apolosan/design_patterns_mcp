@@ -4,11 +4,26 @@
     "name": "Storage Packing",
     "category": "Gas Optimization",
     "description": "Pack variables into 256-bit storage slots Problem: Storage operations are expensive (20,000 gas per slot)",
-    "when_to_use": "Order variables by size to minimize slots used",
-    "benefits": "Significant gas savings (2,100-20,000 per slot), efficient",
-    "drawbacks": "Reduced readability, planning required, type constraints",
-    "use_cases": "All contracts with state variables, gas-sensitive apps",
     "complexity": "Low",
+    "when_to_use": [
+      "Order variables by size to minimize slots used"
+    ],
+    "benefits": [
+      "Significant gas savings (2,100-20,000 per slot), efficient",
+      "Significant gas savings (2,100-20,000 per slot)",
+      "efficient"
+    ],
+    "drawbacks": [
+      "Reduced readability, planning required, type constraints",
+      "Reduced readability",
+      "planning required",
+      "type constraints"
+    ],
+    "use_cases": [
+      "All contracts with state variables, gas-sensitive apps",
+      "All contracts with state variables",
+      "gas-sensitive apps"
+    ],
     "tags": [
       "gas-optimization",
       "storage",

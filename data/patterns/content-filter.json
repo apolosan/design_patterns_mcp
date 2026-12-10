@@ -4,11 +4,28 @@
     "name": "Content Filter",
     "category": "Integration",
     "description": "Filters message content based on criteria to remove unnecessary data",
-    "when_to_use": "Data filtering\nBandwidth optimization\nSecurity filtering",
-    "benefits": "Reduced bandwidth\nSecurity\nPerformance\nSelective processing",
-    "drawbacks": "Filter complexity\nData loss risk\nMaintenance overhead",
-    "use_cases": "Data streaming\nSecurity filtering\nBandwidth optimization",
     "complexity": "Medium",
+    "when_to_use": [
+      "Data filtering",
+      "Bandwidth optimization",
+      "Security filtering"
+    ],
+    "benefits": [
+      "Reduced bandwidth",
+      "Security",
+      "Performance",
+      "Selective processing"
+    ],
+    "drawbacks": [
+      "Filter complexity",
+      "Data loss risk",
+      "Maintenance overhead"
+    ],
+    "use_cases": [
+      "Data streaming",
+      "Security filtering",
+      "Bandwidth optimization"
+    ],
     "tags": [
       "integration",
       "filtering",

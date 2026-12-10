@@ -4,11 +4,26 @@
     "name": "Proxy",
     "category": "Structural",
     "description": "Provides a placeholder or surrogate for another object to control access",
-    "when_to_use": "Access control\nLazy initialization\nRemote objects",
-    "benefits": "Security\nPerformance\nSeparation of concerns",
-    "drawbacks": "Response time\nComplexity",
-    "use_cases": "Virtual proxies\nProtection proxies\nRemote proxies",
     "complexity": "Medium",
+    "when_to_use": [
+      "Access control",
+      "Lazy initialization",
+      "Remote objects"
+    ],
+    "benefits": [
+      "Security",
+      "Performance",
+      "Separation of concerns"
+    ],
+    "drawbacks": [
+      "Response time",
+      "Complexity"
+    ],
+    "use_cases": [
+      "Virtual proxies",
+      "Protection proxies",
+      "Remote proxies"
+    ],
     "tags": [
       "structural",
       "proxy",

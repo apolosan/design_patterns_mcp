@@ -107,6 +107,7 @@ class DesignPatternsMCPServer {
       this.db = new DatabaseManager({
         filename: this.config.databasePath,
         options: {
+          readonly: process.env.DATABASE_READONLY === 'true',
           verbose:
             this.config.logLevel === 'debug'
               ? (message: string) => this.logger.debug('database', message)
@@ -197,7 +198,7 @@ class DesignPatternsMCPServer {
     this.server = new Server(
       {
         name: 'design-patterns-mcp',
-        version: '0.7.3',
+        version: '0.8.0',
       },
       {
         capabilities: {
@@ -558,7 +559,7 @@ class DesignPatternsMCPServer {
   } {
     const info = {
       name: 'Design Patterns MCP Server',
-      version: '0.7.3',
+      version: '0.8.0',
       status: 'running',
       database: {
         path: this.config.databasePath,

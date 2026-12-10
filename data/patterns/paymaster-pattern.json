@@ -4,11 +4,31 @@
     "name": "Paymaster Pattern (ERC-4337)",
     "category": "Account Abstraction",
     "description": "Third-party gas sponsorship. Paymasters pay gas for users, enabling novel business models.",
-    "when_to_use": "Sponsored transactions, ERC-20 gas payment, dApp gas subsidies",
-    "benefits": "Flexible fee structures, novel business models, improved UX",
-    "drawbacks": "Staking requirements, DoS vectors, paymaster griefing",
-    "use_cases": "Free onboarding, ERC-20 gas fees, subscription models",
     "complexity": "Very High",
+    "when_to_use": [
+      "Sponsored transactions, ERC-20 gas payment, dApp gas subsidies",
+      "Sponsored transactions",
+      "ERC-20 gas payment",
+      "dApp gas subsidies"
+    ],
+    "benefits": [
+      "Flexible fee structures, novel business models, improved UX",
+      "Flexible fee structures",
+      "novel business models",
+      "improved UX"
+    ],
+    "drawbacks": [
+      "Staking requirements, DoS vectors, paymaster griefing",
+      "Staking requirements",
+      "DoS vectors",
+      "paymaster griefing"
+    ],
+    "use_cases": [
+      "Free onboarding, ERC-20 gas fees, subscription models",
+      "Free onboarding",
+      "ERC-20 gas fees",
+      "subscription models"
+    ],
     "tags": [
       "account-abstraction",
       "paymaster",

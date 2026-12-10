@@ -4,11 +4,28 @@
     "name": "Hexagonal Architecture",
     "category": "Architectural",
     "description": "Isolates core application logic from external concerns using ports and adapters",
-    "when_to_use": "Multiple external systems\nTesting isolation\nFramework flexibility",
-    "benefits": "Testability\nFlexibility\nExternal system isolation\nClear boundaries",
-    "drawbacks": "Complex setup\nInterface proliferation\nOver-abstraction risk",
-    "use_cases": "Integration-heavy systems\nLegacy system modernization\nAPI-first applications",
     "complexity": "High",
+    "when_to_use": [
+      "Multiple external systems",
+      "Testing isolation",
+      "Framework flexibility"
+    ],
+    "benefits": [
+      "Testability",
+      "Flexibility",
+      "External system isolation",
+      "Clear boundaries"
+    ],
+    "drawbacks": [
+      "Complex setup",
+      "Interface proliferation",
+      "Over-abstraction risk"
+    ],
+    "use_cases": [
+      "Integration-heavy systems",
+      "Legacy system modernization",
+      "API-first applications"
+    ],
     "tags": [
       "ports-and-adapters",
       "isolation",

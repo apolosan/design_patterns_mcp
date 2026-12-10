@@ -4,6 +4,7 @@
     "name": "Metadata Decorator",
     "category": "Data Engineering",
     "description": "Enriches records with derived metadata attributes at pipeline boundaries without altering the original payload semantics. Adds columns such as ingestion timestamp, source version, partition hints, or lineage tags as sidecar fields.",
+    "complexity": "Low",
     "when_to_use": [
       "Downstream consumers need lineage or origin metadata",
       "Schema evolution requires tagging versions",
@@ -24,7 +25,6 @@
       "Parquet partition key tagging",
       "ETL provenance columns"
     ],
-    "complexity": "Low",
     "tags": [
       "data-engineering",
       "metadata",

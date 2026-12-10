@@ -1,0 +1,51 @@
+[
+  {
+    "id": "small-language-model",
+    "name": "Small Language Model",
+    "category": "AI/ML",
+    "complexity": "Medium",
+    "description": "Replaces a large foundation model with a smaller one for a given application, using distillation, quantization or speculative decoding to cut cost, latency and memory without unacceptable quality loss.",
+    "when_to_use": [
+      "A prototype works with a frontier model but cost or latency is too high",
+      "Tasks are narrow enough for a smaller model",
+      "You need on-device or private deployment"
+    ],
+    "benefits": [
+      "Lower inference cost and latency",
+      "Smaller memory footprint",
+      "Enables edge and private hosting"
+    ],
+    "drawbacks": [
+      "Quality can drop on harder cases",
+      "Needs evaluation against the large model",
+      "Distillation and quantization add engineering work"
+    ],
+    "use_cases": [
+      "On-device assistants",
+      "High-volume classification",
+      "Latency-sensitive features"
+    ],
+    "tags": [
+      "llm",
+      "distillation",
+      "quantization",
+      "speculative-decoding",
+      "cost"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 8, Pattern 24: Small Language Model",
+    "relationships": [
+      {
+        "targetPatternId": "knowledge-distillation",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "Distillation is one route to a smaller model"
+      },
+      {
+        "targetPatternId": "model-compression",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "Quantization compresses the model"
+      }
+    ]
+  }
+]

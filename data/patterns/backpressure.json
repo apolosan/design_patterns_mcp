@@ -4,11 +4,28 @@
     "name": "Backpressure Pattern",
     "category": "Reactive",
     "description": "Handles situations where data producers are faster than consumers",
-    "when_to_use": "High-throughput systems\nStream processing\nRate limiting",
-    "benefits": "System stability\nResource protection\nFlow control\nPerformance",
-    "drawbacks": "Implementation complexity\nBuffering overhead\nLatency",
-    "use_cases": "Stream processing\nMessage queues\nData pipelines",
     "complexity": "High",
+    "when_to_use": [
+      "High-throughput systems",
+      "Stream processing",
+      "Rate limiting"
+    ],
+    "benefits": [
+      "System stability",
+      "Resource protection",
+      "Flow control",
+      "Performance"
+    ],
+    "drawbacks": [
+      "Implementation complexity",
+      "Buffering overhead",
+      "Latency"
+    ],
+    "use_cases": [
+      "Stream processing",
+      "Message queues",
+      "Data pipelines"
+    ],
     "tags": [
       "backpressure",
       "flow-control",

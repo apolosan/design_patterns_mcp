@@ -4,11 +4,27 @@
     "name": "Golden Master Testing",
     "category": "Testing",
     "description": "Compares current output against approved golden master for regression testing",
-    "when_to_use": "Legacy code testing\nRegression testing\nComplex output validation",
-    "benefits": "Regression detection\nLegacy code support\nComprehensive validation",
-    "drawbacks": "Brittle tests\nOutput management\nChange detection",
-    "use_cases": "Legacy systems\nReport generation\nComplex algorithms",
     "complexity": "Medium",
+    "when_to_use": [
+      "Legacy code testing",
+      "Regression testing",
+      "Complex output validation"
+    ],
+    "benefits": [
+      "Regression detection",
+      "Legacy code support",
+      "Comprehensive validation"
+    ],
+    "drawbacks": [
+      "Brittle tests",
+      "Output management",
+      "Change detection"
+    ],
+    "use_cases": [
+      "Legacy systems",
+      "Report generation",
+      "Complex algorithms"
+    ],
     "tags": [
       "testing",
       "regression",

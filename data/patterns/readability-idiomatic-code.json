@@ -1,0 +1,61 @@
+[
+  {
+    "id": "readability-idiomatic-code",
+    "name": "Readability and Idiomatic Code",
+    "category": "Development Principles",
+    "description": "Write code that follows community conventions and is easy for others to understand. Use language idioms, consistent naming, and clear structure. Prioritize human readability over clever optimizations.",
+    "complexity": "Low",
+    "when_to_use": [
+      "Writing new code",
+      "Reviewing pull requests",
+      "Refactoring legacy code",
+      "Onboarding new team members",
+      "Maintaining long-term projects"
+    ],
+    "benefits": [
+      "Faster code comprehension",
+      "Reduced onboarding time",
+      "Fewer bugs from misunderstandings",
+      "Better collaboration",
+      "Easier maintenance"
+    ],
+    "drawbacks": [
+      "May require learning language conventions",
+      "Can conflict with personal style preferences",
+      "Subjective judgments on readability",
+      "May require more verbose code"
+    ],
+    "use_cases": [
+      "Code style guidelines",
+      "Team coding standards",
+      "Code review checklists",
+      "Documentation writing",
+      "API design"
+    ],
+    "tags": [
+      "principle",
+      "readability",
+      "conventions",
+      "style",
+      "collaboration"
+    ],
+    "examples": {
+      "typescript": {
+        "description": "Idiomatic TypeScript patterns",
+        "code": "// NON-IDIOMATIC: Unclear, non-standard patterns\nconst x = (a, b) => { return a > b ? a : b }; // Unnecessary braces\nconst data = arr.map(function(item) { return item.value }); // Old function syntax\nconst config = {}; config.host = 'localhost'; config.port = 3000; // Side effects\n\n// IDIOMATIC: Clear, conventional TypeScript\nconst max = (a: number, b: number): number => a > b ? a : b;\nconst values = items.map(item => item.value);\nconst config = {\n  host: 'localhost',\n  port: 3000,\n};\n\n// Use optional chaining instead of nested checks\n// NON-IDIOMATIC\nconst userName = user && user.profile && user.profile.name;\n// IDIOMATIC\nconst userName = user?.profile?.name;\n\n// Use destructuring for clarity\n// NON-IDIOMATIC\nfunction processUser(user) {\n  return {\n    id: user.id,\n    name: user.name,\n    email: user.email\n  };\n}\n// IDIOMATIC\nfunction processUser({ id, name, email }) {\n  return { id, name, email };\n}\n\n// Use meaningful variable names\n// NON-IDIOMATIC\nconst x = calculateTotal(p, t, r);\n// IDIOMATIC\nconst totalPrice = calculateTotal(price, taxRate, discount);"
+      },
+      "python": {
+        "description": "Pythonic code following PEP 8 and idioms",
+        "code": "# NON-IDIOMATIC: Not Pythonic\nresult = []\nfor i in range(len(items)):\n    if items[i] % 2 == 0:\n        result.append(items[i] * 2)\n\n# IDIOMATIC: Pythonic list comprehension\neven_doubled = [x * 2 for x in items if x % 2 == 0]\n\n# Use context managers\n# NON-IDIOMATIC\nfile = open('data.txt', 'r')\ntry:\n    content = file.read()\nfinally:\n    file.close()\n\n# IDIOMATIC\nwith open('data.txt', 'r') as file:\n    content = file.read()\n\n# Use enumerate instead of range(len())\n# NON-IDIOMATIC\nfor i in range(len(names)):\n    print(f\"{i}: {names[i]}\")\n\n# IDIOMATIC\nfor index, name in enumerate(names, 1):\n    print(f\"{index}: {name}\")\n\n# Use truthiness checks\n# NON-IDIOMATIC\nif len(my_list) > 0:\n    process_list(my_list)\n\n# IDIOMATIC\nif my_list:\n    process_list(my_list)\n\n# Follow naming conventions\n# NON-IDIOMATIC\ndef calculate_total_price(product_list):\n    totalPrice = 0\n    for product in product_list:\n        totalPrice += product.price\n    return totalPrice\n\n# IDIOMATIC\ndef calculate_total_price(products):\n    \"\"\"Calculate total price of products.\"\"\"\n    total_price = 0\n    for product in products:\n        total_price += product.price\n    return total_price"
+      },
+      "java": {
+        "description": "Readable Java code following conventions",
+        "code": "// NON-IDIOMATIC: Poor readability\npublic List<User> getUsers() {\n    List<User> u = new ArrayList<>();\n    for(User usr : userList) {\n        if (usr.getAge() > 18) {\n            u.add(usr);\n        }\n    }\n    return u;\n}\n\n// IDIOMATIC: Clear and readable\npublic List<User> getAdultUsers() {\n    return userList.stream()\n        .filter(user -> user.getAge() > 18)\n        .collect(Collectors.toList());\n}\n\n// Use meaningful names\n// NON-IDIOMATIC\npublic void proc(List<String> l, int i) {\n    for (int j = 0; j < i; j++) {\n        System.out.println(l.get(j));\n    }\n}\n\n// IDIOMATIC\npublic void printFirstItems(List<String> items, int numberOfItems) {\n    for (int index = 0; index < numberOfItems; index++) {\n        System.out.println(items.get(index));\n    }\n}\n\n// Follow Java naming conventions\n// NON-IDIOMATIC\npublic class userService {\n    private List<user> users;\n    \n    public List<user> getusers() {\n        return users;\n    }\n}\n\n// IDIOMATIC\npublic class UserService {\n    private List<User> users;\n    \n    public List<User> getUsers() {\n        return users;\n    }\n}"
+      },
+      "csharp": {
+        "description": "Readable C# code following .NET conventions",
+        "code": "// NON-IDIOMATIC: Unclear patterns\npublic List<User> GetUsers() {\n    var u = new List<User>();\n    foreach (var usr in userList) {\n        if (usr.Age > 18) {\n            u.Add(usr);\n        }\n    }\n    return u;\n}\n\n// IDIOMATIC: LINQ for clarity\npublic IEnumerable<User> GetAdultUsers() {\n    return userList.Where(user => user.Age > 18);\n}\n\n// Use var appropriately\n// NON-IDIOMATIC\nDictionary<string, List<int>> dictionary = new Dictionary<string, List<int>>();\n\n// IDIOMATIC\nvar dictionary = new Dictionary<string, List<int>>();\n\n// Use expression-bodied members\n// NON-IDIOMATIC\npublic string FullName {\n    get {\n        return $\"{FirstName} {LastName}\";\n    }\n}\n\n// IDIOMATIC\npublic string FullName => $\"{FirstName} {LastName}\";\n\n// Use meaningful property names\n// NON-IDIOMATIC\npublic class Data {\n    public string Nm { get; set; }\n    public int Cnt { get; set; }\n}\n\n// IDIOMATIC\npublic class Product {\n    public string Name { get; set; }\n    public int Count { get; set; }\n}\n\n// Follow async/await patterns\n// NON-IDIOMATIC\npublic Task<string> GetDataAsync() {\n    return Task.Run(() => {\n        Thread.Sleep(1000);\n        return \"data\";\n    });\n}\n\n// IDIOMATIC\npublic async Task<string> GetDataAsync() {\n    await Task.Delay(1000);\n    return \"data\";\n}"
+      }
+    }
+  }
+]

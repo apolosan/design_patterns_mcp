@@ -4,11 +4,28 @@
     "name": "Future/Promise",
     "category": "Concurrency",
     "description": "Represents result of asynchronous computation that may not be available yet",
-    "when_to_use": "Asynchronous operations\nNon-blocking calls\nParallel execution",
-    "benefits": "Non-blocking\nComposable\nError handling\nParallel execution",
-    "drawbacks": "Complex error handling\nMemory overhead\nCallback complexity",
-    "use_cases": "Async APIs\nParallel computation\nI/O operations",
     "complexity": "Medium",
+    "when_to_use": [
+      "Asynchronous operations",
+      "Non-blocking calls",
+      "Parallel execution"
+    ],
+    "benefits": [
+      "Non-blocking",
+      "Composable",
+      "Error handling",
+      "Parallel execution"
+    ],
+    "drawbacks": [
+      "Complex error handling",
+      "Memory overhead",
+      "Callback complexity"
+    ],
+    "use_cases": [
+      "Async APIs",
+      "Parallel computation",
+      "I/O operations"
+    ],
     "tags": [
       "concurrency",
       "asynchronous",

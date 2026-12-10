@@ -609,6 +609,11 @@ export class PatternSeeder {
    * Get all pattern files
    */
   private getPatternFiles(): string[] {
+    if (!fs.existsSync(this.config.patternsPath)) {
+      // Distribuições sem data/patterns (ex.: plugin do Claude Code) trazem só o banco pronto.
+      logger.info('pattern-seeder', `No patterns directory at ${this.config.patternsPath}; using existing database`);
+      return [];
+    }
     try {
       const files = fs
         .readdirSync(this.config.patternsPath)

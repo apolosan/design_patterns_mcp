@@ -4,11 +4,31 @@
     "name": "ERC-4337 Account Abstraction",
     "category": "Account Abstraction",
     "description": "Smart wallets with gasless transactions Problem: EOAs lack programmability and require ETH for gas",
-    "when_to_use": "UserOperations via bundlers, custom validation",
-    "benefits": "Programmable wallets, better UX, no protocol changes",
-    "drawbacks": "Higher gas, alt-mempool, infrastructure complexity",
-    "use_cases": "Gasless UX, social recovery, session keys, sponsored gas",
     "complexity": "High",
+    "when_to_use": [
+      "UserOperations via bundlers, custom validation",
+      "UserOperations via bundlers",
+      "custom validation"
+    ],
+    "benefits": [
+      "Programmable wallets, better UX, no protocol changes",
+      "Programmable wallets",
+      "better UX",
+      "no protocol changes"
+    ],
+    "drawbacks": [
+      "Higher gas, alt-mempool, infrastructure complexity",
+      "Higher gas",
+      "alt-mempool",
+      "infrastructure complexity"
+    ],
+    "use_cases": [
+      "Gasless UX, social recovery, session keys, sponsored gas",
+      "Gasless UX",
+      "social recovery",
+      "session keys",
+      "sponsored gas"
+    ],
     "tags": [
       "account-abstraction",
       "erc4337",

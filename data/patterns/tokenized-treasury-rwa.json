@@ -4,11 +4,31 @@
     "name": "Tokenized Treasury (RWA)",
     "category": "Real World Assets",
     "description": "On-chain exposure to government bonds via tokenization. SPV holds Treasuries, issues tokens.",
-    "when_to_use": "Stablecoin collateral, institutional DeFi, stable yield",
-    "benefits": "Stable yield (4-5%), regulatory clarity, $12.8B market",
-    "drawbacks": "KYC required, jurisdiction limits, traditional finance dependency",
-    "use_cases": "Ondo Finance, Franklin Templeton, institutional stablecoins",
     "complexity": "Very High",
+    "when_to_use": [
+      "Stablecoin collateral, institutional DeFi, stable yield",
+      "Stablecoin collateral",
+      "institutional DeFi",
+      "stable yield"
+    ],
+    "benefits": [
+      "Stable yield (4-5%), regulatory clarity, $12.8B market",
+      "Stable yield (4-5%)",
+      "regulatory clarity",
+      "$12.8B market"
+    ],
+    "drawbacks": [
+      "KYC required, jurisdiction limits, traditional finance dependency",
+      "KYC required",
+      "jurisdiction limits",
+      "traditional finance dependency"
+    ],
+    "use_cases": [
+      "Ondo Finance, Franklin Templeton, institutional stablecoins",
+      "Ondo Finance",
+      "Franklin Templeton",
+      "institutional stablecoins"
+    ],
     "tags": [
       "rwa",
       "tokenization",

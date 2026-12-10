@@ -4,11 +4,28 @@
     "name": "Domain-Driven Design",
     "category": "Architectural",
     "description": "Focuses on modeling complex business domains through ubiquitous language",
-    "when_to_use": "Complex business domains\nLarge teams\nLong-term projects",
-    "benefits": "Business alignment\nMaintainable code\nTeam communication\nDomain focus",
-    "drawbacks": "High learning curve\nInitial overhead\nRequires domain expertise",
-    "use_cases": "Enterprise software\nFinancial systems\nHealthcare applications",
     "complexity": "High",
+    "when_to_use": [
+      "Complex business domains",
+      "Large teams",
+      "Long-term projects"
+    ],
+    "benefits": [
+      "Business alignment",
+      "Maintainable code",
+      "Team communication",
+      "Domain focus"
+    ],
+    "drawbacks": [
+      "High learning curve",
+      "Initial overhead",
+      "Requires domain expertise"
+    ],
+    "use_cases": [
+      "Enterprise software",
+      "Financial systems",
+      "Healthcare applications"
+    ],
     "tags": [
       "domain-modeling",
       "ubiquitous-language",

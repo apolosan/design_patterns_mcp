@@ -4,11 +4,28 @@
     "name": "Reflection Pattern",
     "category": "AI/ML",
     "description": "AI agent reflects on its own outputs to improve reasoning and catch errors",
-    "when_to_use": "Complex reasoning tasks\nError detection needed\nMulti-step problems",
-    "benefits": "Self-correction\nImproved accuracy\nBetter reasoning\nError detection",
-    "drawbacks": "Increased compute cost\nHigher latency\nComplexity",
-    "use_cases": "Code generation\nMathematical reasoning\nComplex analysis",
     "complexity": "High",
+    "when_to_use": [
+      "Complex reasoning tasks",
+      "Error detection needed",
+      "Multi-step problems"
+    ],
+    "benefits": [
+      "Self-correction",
+      "Improved accuracy",
+      "Better reasoning",
+      "Error detection"
+    ],
+    "drawbacks": [
+      "Increased compute cost",
+      "Higher latency",
+      "Complexity"
+    ],
+    "use_cases": [
+      "Code generation",
+      "Mathematical reasoning",
+      "Complex analysis"
+    ],
     "tags": [
       "reflection",
       "self-correction",

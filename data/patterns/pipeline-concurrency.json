@@ -4,11 +4,28 @@
     "name": "Pipeline (Concurrency)",
     "category": "Concurrency",
     "description": "Processes data through sequence of concurrent stages",
-    "when_to_use": "Stream processing\nAssembly line processing\nData transformation",
-    "benefits": "Throughput\nParallelism\nModularity\nScalability",
-    "drawbacks": "Latency\nSynchronization\nBuffer management",
-    "use_cases": "Data processing\nImage processing\nNetwork protocols",
     "complexity": "Medium",
+    "when_to_use": [
+      "Stream processing",
+      "Assembly line processing",
+      "Data transformation"
+    ],
+    "benefits": [
+      "Throughput",
+      "Parallelism",
+      "Modularity",
+      "Scalability"
+    ],
+    "drawbacks": [
+      "Latency",
+      "Synchronization",
+      "Buffer management"
+    ],
+    "use_cases": [
+      "Data processing",
+      "Image processing",
+      "Network protocols"
+    ],
     "tags": [
       "concurrency",
       "pipeline",

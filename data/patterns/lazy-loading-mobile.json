@@ -4,11 +4,27 @@
     "name": "Lazy Loading (Mobile)",
     "category": "Mobile",
     "description": "Load content only when needed to optimize mobile performance and data usage",
-    "when_to_use": "Large datasets\nLimited bandwidth\nPerformance optimization",
-    "benefits": "Reduced data usage\nFaster initial load\nBetter performance",
-    "drawbacks": "Loading delays\nComplex implementation\nUser experience impact",
-    "use_cases": "Image galleries\nSocial feeds\nLarge lists",
     "complexity": "Medium",
+    "when_to_use": [
+      "Large datasets",
+      "Limited bandwidth",
+      "Performance optimization"
+    ],
+    "benefits": [
+      "Reduced data usage",
+      "Faster initial load",
+      "Better performance"
+    ],
+    "drawbacks": [
+      "Loading delays",
+      "Complex implementation",
+      "User experience impact"
+    ],
+    "use_cases": [
+      "Image galleries",
+      "Social feeds",
+      "Large lists"
+    ],
     "tags": [
       "mobile",
       "performance",

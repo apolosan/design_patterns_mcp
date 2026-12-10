@@ -4,11 +4,27 @@
     "name": "Database Replication",
     "category": "Data Access",
     "description": "Maintains copies of data across multiple database instances",
-    "when_to_use": "High availability\nRead scaling\nDisaster recovery",
-    "benefits": "High availability\nRead performance\nFault tolerance",
-    "drawbacks": "Consistency challenges\nReplication lag\nStorage overhead",
-    "use_cases": "High-availability systems\nRead-heavy applications\nGeographic distribution",
     "complexity": "High",
+    "when_to_use": [
+      "High availability",
+      "Read scaling",
+      "Disaster recovery"
+    ],
+    "benefits": [
+      "High availability",
+      "Read performance",
+      "Fault tolerance"
+    ],
+    "drawbacks": [
+      "Consistency challenges",
+      "Replication lag",
+      "Storage overhead"
+    ],
+    "use_cases": [
+      "High-availability systems",
+      "Read-heavy applications",
+      "Geographic distribution"
+    ],
     "tags": [
       "data-access",
       "replication",

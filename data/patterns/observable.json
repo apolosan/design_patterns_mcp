@@ -4,11 +4,28 @@
     "name": "Observable Pattern",
     "category": "Reactive",
     "description": "Represents a stream of data that can be observed and reacted to",
-    "when_to_use": "Asynchronous data streams\nEvent handling\nReactive programming",
-    "benefits": "Composable\nAsync handling\nEvent streams\nFunctional",
-    "drawbacks": "Learning curve\nMemory leaks\nDebugging complexity",
-    "use_cases": "User events\nAPI responses\nReal-time data",
     "complexity": "Medium",
+    "when_to_use": [
+      "Asynchronous data streams",
+      "Event handling",
+      "Reactive programming"
+    ],
+    "benefits": [
+      "Composable",
+      "Async handling",
+      "Event streams",
+      "Functional"
+    ],
+    "drawbacks": [
+      "Learning curve",
+      "Memory leaks",
+      "Debugging complexity"
+    ],
+    "use_cases": [
+      "User events",
+      "API responses",
+      "Real-time data"
+    ],
     "tags": [
       "reactive",
       "streams",

@@ -4,11 +4,31 @@
     "name": "Versioning Pattern",
     "category": "API",
     "description": "Defines strategies for API evolution without breaking existing clients",
-    "when_to_use": "Public APIs\nFrequent evolution\nMultiple clients\nBackward compatibility",
-    "benefits": "Backward compatibility\nClient flexibility\nSmooth upgrades\nDeprecation handling",
-    "drawbacks": "Multiple versions to maintain\nClient confusion\nTesting complexity\nDeprecation overhead",
-    "use_cases": "Public APIs\nSaaS platforms\nMicroservices evolution\nThird-party integrations",
     "complexity": "Medium",
+    "when_to_use": [
+      "Public APIs",
+      "Frequent evolution",
+      "Multiple clients",
+      "Backward compatibility"
+    ],
+    "benefits": [
+      "Backward compatibility",
+      "Client flexibility",
+      "Smooth upgrades",
+      "Deprecation handling"
+    ],
+    "drawbacks": [
+      "Multiple versions to maintain",
+      "Client confusion",
+      "Testing complexity",
+      "Deprecation overhead"
+    ],
+    "use_cases": [
+      "Public APIs",
+      "SaaS platforms",
+      "Microservices evolution",
+      "Third-party integrations"
+    ],
     "tags": [
       "api",
       "versioning",

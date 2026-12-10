@@ -4,11 +4,36 @@
     "name": "Watchdog Timer",
     "category": "Embedded Systems",
     "description": "Hardware timer that resets the system if not periodically serviced, ensuring system reliability and preventing hangs in embedded applications",
-    "when_to_use": "Mission-critical embedded systems\nSystems with real-time requirements\nApplications running without supervision\nSystems exposed to harsh environments\nWhen software reliability is paramount",
-    "benefits": "Automatic recovery from software faults\nIncreased system reliability\nPrevents infinite loops and deadlocks\nLow overhead implementation\nHardware-based reliability",
-    "drawbacks": "Can cause unnecessary resets\nRequires careful timeout selection\nDebugging can be challenging\nMay mask underlying issues\nPower consumption considerations",
-    "use_cases": "Industrial control systems\nMedical devices\nAutomotive electronics\nAerospace systems\nIoT devices\nRemote monitoring systems",
     "complexity": "Low",
+    "when_to_use": [
+      "Mission-critical embedded systems",
+      "Systems with real-time requirements",
+      "Applications running without supervision",
+      "Systems exposed to harsh environments",
+      "When software reliability is paramount"
+    ],
+    "benefits": [
+      "Automatic recovery from software faults",
+      "Increased system reliability",
+      "Prevents infinite loops and deadlocks",
+      "Low overhead implementation",
+      "Hardware-based reliability"
+    ],
+    "drawbacks": [
+      "Can cause unnecessary resets",
+      "Requires careful timeout selection",
+      "Debugging can be challenging",
+      "May mask underlying issues",
+      "Power consumption considerations"
+    ],
+    "use_cases": [
+      "Industrial control systems",
+      "Medical devices",
+      "Automotive electronics",
+      "Aerospace systems",
+      "IoT devices",
+      "Remote monitoring systems"
+    ],
     "tags": [
       "embedded",
       "reliability",

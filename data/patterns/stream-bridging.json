@@ -4,11 +4,31 @@
     "name": "Stream Bridging Pattern",
     "category": "Edge Computing",
     "description": "Connects edge device data streams to cloud services with buffering and reconnection handling",
-    "when_to_use": "Rural IoT\nMobile devices\nSatellite connectivity\nCost-sensitive deployments",
-    "benefits": "Efficient bandwidth usage\nResilient connections\nCost optimization\nData prioritization",
-    "drawbacks": "Buffer management complexity\nLatency\nData loss risk\nConfiguration complexity",
-    "use_cases": "Rural IoT\nMobile data collection\nSatellite telemetry\nCost-optimized streaming",
     "complexity": "Medium",
+    "when_to_use": [
+      "Rural IoT",
+      "Mobile devices",
+      "Satellite connectivity",
+      "Cost-sensitive deployments"
+    ],
+    "benefits": [
+      "Efficient bandwidth usage",
+      "Resilient connections",
+      "Cost optimization",
+      "Data prioritization"
+    ],
+    "drawbacks": [
+      "Buffer management complexity",
+      "Latency",
+      "Data loss risk",
+      "Configuration complexity"
+    ],
+    "use_cases": [
+      "Rural IoT",
+      "Mobile data collection",
+      "Satellite telemetry",
+      "Cost-optimized streaming"
+    ],
     "tags": [
       "edge",
       "stream-bridging",

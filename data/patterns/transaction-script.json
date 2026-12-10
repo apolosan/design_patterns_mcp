@@ -4,11 +4,27 @@
     "name": "Transaction Script",
     "category": "Enterprise",
     "description": "Organizes business logic by procedures where each procedure handles a single request",
-    "when_to_use": "Simple business logic\nProcedural approach\nRapid development",
-    "benefits": "Simple to understand\nEasy to implement\nFast development",
-    "drawbacks": "Code duplication\nHard to maintain\nNo object modeling",
-    "use_cases": "Simple CRUD operations\nData processing scripts\nQuick prototypes",
     "complexity": "Low",
+    "when_to_use": [
+      "Simple business logic",
+      "Procedural approach",
+      "Rapid development"
+    ],
+    "benefits": [
+      "Simple to understand",
+      "Easy to implement",
+      "Fast development"
+    ],
+    "drawbacks": [
+      "Code duplication",
+      "Hard to maintain",
+      "No object modeling"
+    ],
+    "use_cases": [
+      "Simple CRUD operations",
+      "Data processing scripts",
+      "Quick prototypes"
+    ],
     "tags": [
       "enterprise",
       "domain-logic",

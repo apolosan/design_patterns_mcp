@@ -1,0 +1,50 @@
+[
+  {
+    "id": "node-postprocessing",
+    "name": "Node Postprocessing",
+    "category": "AI/ML",
+    "complexity": "Medium",
+    "description": "Inserts steps between retrieval and generation in a RAG pipeline: merge results from several retrievers, rerank, filter by recency or relevance, disambiguate or decompose the query, so the model receives better context.",
+    "when_to_use": [
+      "Raw retrieved chunks are noisy, stale or redundant",
+      "Several retrieval mechanisms feed one answer",
+      "Retrieved chunks refer to different concepts and must be separated"
+    ],
+    "benefits": [
+      "Higher answer quality from better context",
+      "Steps are modular and testable",
+      "Many steps can be done with small LLM calls or rerankers"
+    ],
+    "drawbacks": [
+      "Adds latency and cost between retrieval and generation",
+      "More components to tune",
+      "Bad filtering can drop the one relevant chunk"
+    ],
+    "use_cases": [
+      "Reranking with a cross-encoder",
+      "Preferring the newest of several article versions",
+      "Splitting a compound question into sub-queries"
+    ],
+    "tags": [
+      "rag",
+      "reranking",
+      "retrieval",
+      "postprocessing"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 4, Pattern 10: Node Postprocessing",
+    "relationships": [
+      {
+        "targetPatternId": "rag-pattern",
+        "type": "extends",
+        "strength": 0.7,
+        "description": "Adds a postprocessing stage to basic RAG"
+      },
+      {
+        "targetPatternId": "index-aware-retrieval",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Index-aware retrieval improves what is fetched; postprocessing improves what is passed on"
+      }
+    ]
+  }
+]

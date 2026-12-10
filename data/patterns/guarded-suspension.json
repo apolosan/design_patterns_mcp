@@ -4,11 +4,27 @@
     "name": "Guarded Suspension",
     "category": "Concurrency",
     "description": "Suspends threads until condition becomes true",
-    "when_to_use": "Condition waiting\nResource availability\nState changes",
-    "benefits": "Condition waiting\nResource efficiency\nState synchronization",
-    "drawbacks": "Blocking behavior\nComplex conditions\nPerformance impact",
-    "use_cases": "Resource pools\nCondition variables\nState machines",
     "complexity": "Medium",
+    "when_to_use": [
+      "Condition waiting",
+      "Resource availability",
+      "State changes"
+    ],
+    "benefits": [
+      "Condition waiting",
+      "Resource efficiency",
+      "State synchronization"
+    ],
+    "drawbacks": [
+      "Blocking behavior",
+      "Complex conditions",
+      "Performance impact"
+    ],
+    "use_cases": [
+      "Resource pools",
+      "Condition variables",
+      "State machines"
+    ],
     "tags": [
       "concurrency",
       "waiting",

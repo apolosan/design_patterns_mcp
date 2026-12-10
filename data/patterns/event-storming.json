@@ -4,11 +4,27 @@
     "name": "Event Storming",
     "category": "Domain-Driven Design",
     "description": "Workshop technique for exploring complex business domains",
-    "when_to_use": "Domain exploration\nTeam collaboration\nProcess understanding",
-    "benefits": "Shared understanding\nProcess clarity\nTeam alignment",
-    "drawbacks": "Time intensive\nFacilitation skills required\nFollow-up needed",
-    "use_cases": "Domain modeling\nProcess mapping\nTeam workshops",
     "complexity": "Medium",
+    "when_to_use": [
+      "Domain exploration",
+      "Team collaboration",
+      "Process understanding"
+    ],
+    "benefits": [
+      "Shared understanding",
+      "Process clarity",
+      "Team alignment"
+    ],
+    "drawbacks": [
+      "Time intensive",
+      "Facilitation skills required",
+      "Follow-up needed"
+    ],
+    "use_cases": [
+      "Domain modeling",
+      "Process mapping",
+      "Team workshops"
+    ],
     "tags": [
       "ddd",
       "tactical",

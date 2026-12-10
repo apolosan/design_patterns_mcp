@@ -4,11 +4,31 @@
     "name": "Watermark Pattern",
     "category": "Stream Processing",
     "description": "Tracks progress in event time to handle delayed events and trigger window completion",
-    "when_to_use": "Event time processing\nOut-of-order event handling\nWindow completion triggers\nLate event management",
-    "benefits": "Progress tracking\nLate event handling\nWindow completion\nCorrectness guarantees",
-    "drawbacks": "Watermark computation complexity\nLate data management\nTuning difficulty\nProgress stall detection",
-    "use_cases": "Real-time analytics\nEvent-driven systems\nTemporal aggregations\nCompliance reporting",
     "complexity": "High",
+    "when_to_use": [
+      "Event time processing",
+      "Out-of-order event handling",
+      "Window completion triggers",
+      "Late event management"
+    ],
+    "benefits": [
+      "Progress tracking",
+      "Late event handling",
+      "Window completion",
+      "Correctness guarantees"
+    ],
+    "drawbacks": [
+      "Watermark computation complexity",
+      "Late data management",
+      "Tuning difficulty",
+      "Progress stall detection"
+    ],
+    "use_cases": [
+      "Real-time analytics",
+      "Event-driven systems",
+      "Temporal aggregations",
+      "Compliance reporting"
+    ],
     "tags": [
       "stream-processing",
       "watermark",

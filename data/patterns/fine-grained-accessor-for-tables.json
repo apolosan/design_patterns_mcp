@@ -4,6 +4,7 @@
     "name": "Fine-Grained Accessor for Tables",
     "category": "Data Engineering",
     "description": "Provides row- and column-level access control for tabular datasets through a query rewrite layer that injects tenant predicates and column masks based on the caller's identity and policies.",
+    "complexity": "High",
     "when_to_use": [
       "Database or warehouse lacks native row-level security",
       "Multiple personas share a table with different visibility",
@@ -24,7 +25,6 @@
       "PII column masking in BI tools",
       "Partner-scoped product catalogs"
     ],
-    "complexity": "High",
     "tags": [
       "data-engineering",
       "access-control",

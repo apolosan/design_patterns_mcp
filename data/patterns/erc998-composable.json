@@ -4,11 +4,31 @@
     "name": "ERC-998 Composable NFTs",
     "category": "NFT",
     "description": "NFTs that own other tokens (NFTs or fungibles). Parent-child hierarchy.",
-    "when_to_use": "Gaming characters with equipment, bundled assets, NFT portfolios",
-    "benefits": "Composable hierarchies, transfer bundles atomically, rich metadata",
-    "drawbacks": "High complexity, limited adoption, gas costs",
-    "use_cases": "Game characters owning items, crypto kitties with accessories, asset bundles",
     "complexity": "Very High",
+    "when_to_use": [
+      "Gaming characters with equipment, bundled assets, NFT portfolios",
+      "Gaming characters with equipment",
+      "bundled assets",
+      "NFT portfolios"
+    ],
+    "benefits": [
+      "Composable hierarchies, transfer bundles atomically, rich metadata",
+      "Composable hierarchies",
+      "transfer bundles atomically",
+      "rich metadata"
+    ],
+    "drawbacks": [
+      "High complexity, limited adoption, gas costs",
+      "High complexity",
+      "limited adoption",
+      "gas costs"
+    ],
+    "use_cases": [
+      "Game characters owning items, crypto kitties with accessories, asset bundles",
+      "Game characters owning items",
+      "crypto kitties with accessories",
+      "asset bundles"
+    ],
     "tags": [
       "nft",
       "erc998",

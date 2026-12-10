@@ -4,11 +4,31 @@
     "name": "Code Quality Patterns",
     "category": "React Fundamentals",
     "description": "Tools and practices for clean React code: Prettier, ESLint, functional programming principles.",
-    "when_to_use": "All React projects, team development, code consistency",
-    "benefits": "Consistent code style, catch errors early, better maintainability",
-    "drawbacks": "Initial setup time, potential conflicts between tools",
-    "use_cases": "Code formatting, linting, immutability, pure functions",
     "complexity": "Low",
+    "when_to_use": [
+      "All React projects, team development, code consistency",
+      "All React projects",
+      "team development",
+      "code consistency"
+    ],
+    "benefits": [
+      "Consistent code style, catch errors early, better maintainability",
+      "Consistent code style",
+      "catch errors early",
+      "better maintainability"
+    ],
+    "drawbacks": [
+      "Initial setup time, potential conflicts between tools",
+      "Initial setup time",
+      "potential conflicts between tools"
+    ],
+    "use_cases": [
+      "Code formatting, linting, immutability, pure functions",
+      "Code formatting",
+      "linting",
+      "immutability",
+      "pure functions"
+    ],
     "tags": [
       "react",
       "code-quality",

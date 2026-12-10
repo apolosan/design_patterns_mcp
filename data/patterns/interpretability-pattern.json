@@ -1,0 +1,38 @@
+[
+  {
+    "id": "interpretability-pattern",
+    "name": "Interpretability Pattern",
+    "category": "AI Governance",
+    "description": "Makes AI model decisions transparent and understandable",
+    "complexity": "Medium",
+    "when_to_use": [
+      "High-stakes decision-making systems"
+    ],
+    "benefits": [
+      "Increased transparency",
+      "Easier debugging"
+    ],
+    "drawbacks": [
+      "Computational overhead"
+    ],
+    "use_cases": [
+      "Financial risk assessment",
+      "Medical diagnosis"
+    ],
+    "tags": [
+      "ai-governance",
+      "interpretability"
+    ],
+    "problem": "Complex AI models act as black boxes",
+    "solution": "Implement interpretability techniques like SHAP values",
+    "related_patterns": [
+      "bias-mitigation"
+    ],
+    "code_examples": [
+      {
+        "language": "python",
+        "code": "import shap\nfrom sklearn.ensemble import RandomForestClassifier\n\nclass InterpretableModel:\n    def __init__(self):\n        self.model = RandomForestClassifier(random_state=42)\n        self.explainer = None\n\n    def fit(self, X_train, y_train):\n        self.model.fit(X_train, y_train)\n        self.explainer = shap.TreeExplainer(self.model)\n        return self\n\n    def explain_prediction(self, X_instance):\n        shap_values = self.explainer.shap_values(X_instance)\n        return dict(zip(X_instance.columns, shap_values[1][0]))\n\nmodel = InterpretableModel()\nmodel.fit(X_train, y_train)\nexplanation = model.explain_prediction(X_test.iloc[[0]])\nprint('Feature contributions:', explanation)"
+      }
+    ]
+  }
+]

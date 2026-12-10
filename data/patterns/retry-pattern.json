@@ -4,11 +4,27 @@
     "name": "Retry Pattern",
     "category": "Cloud-Native",
     "description": "Automatically retries failed operations with backoff strategies",
-    "when_to_use": "Transient failures\nNetwork unreliability\nExternal services",
-    "benefits": "Improved reliability\nHandles transient errors\nBetter user experience",
-    "drawbacks": "Increased latency\nResource consumption\nCascading delays",
-    "use_cases": "API calls\nDatabase operations\nMessage processing",
     "complexity": "Low",
+    "when_to_use": [
+      "Transient failures",
+      "Network unreliability",
+      "External services"
+    ],
+    "benefits": [
+      "Improved reliability",
+      "Handles transient errors",
+      "Better user experience"
+    ],
+    "drawbacks": [
+      "Increased latency",
+      "Resource consumption",
+      "Cascading delays"
+    ],
+    "use_cases": [
+      "API calls",
+      "Database operations",
+      "Message processing"
+    ],
     "tags": [
       "resilience",
       "error-handling",

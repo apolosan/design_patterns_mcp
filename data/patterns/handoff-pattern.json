@@ -4,11 +4,31 @@
     "name": "Handoff Pattern",
     "category": "Agentic AI",
     "description": "Manages smooth transitions between agents or between agent and human modes with full context transfer",
-    "when_to_use": "Escalation systems\nMulti-competence assistants\nHuman-computer transitions\nSpecialized routing",
-    "benefits": "Seamless transitions\nContext preservation\nClear responsibility boundaries\nFlexibility in agent routing",
-    "drawbacks": "Context transfer complexity\nPotential information loss\nHandoff latency\nCoordination overhead",
-    "use_cases": "Customer support escalation\nTechnical support routing\nHuman-in-the-loop scenarios\nSpecialized domain transfer",
     "complexity": "Medium",
+    "when_to_use": [
+      "Escalation systems",
+      "Multi-competence assistants",
+      "Human-computer transitions",
+      "Specialized routing"
+    ],
+    "benefits": [
+      "Seamless transitions",
+      "Context preservation",
+      "Clear responsibility boundaries",
+      "Flexibility in agent routing"
+    ],
+    "drawbacks": [
+      "Context transfer complexity",
+      "Potential information loss",
+      "Handoff latency",
+      "Coordination overhead"
+    ],
+    "use_cases": [
+      "Customer support escalation",
+      "Technical support routing",
+      "Human-in-the-loop scenarios",
+      "Specialized domain transfer"
+    ],
     "tags": [
       "agentic-ai",
       "handoff",
@@ -24,12 +44,12 @@
     },
     "relationships": [
       {
-        "target_pattern_id": "human-in-the-loop",
+        "target_pattern_id": "human-in-the-loop-pattern",
         "type": "related-to",
         "description": "Handoff is a key component of human-in-the-loop systems"
       },
       {
-        "target_pattern_id": "context-management",
+        "target_pattern_id": "memory-context-management-pattern",
         "type": "requires",
         "description": "Handoff requires robust context and state management"
       }

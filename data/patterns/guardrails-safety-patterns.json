@@ -4,18 +4,34 @@
     "name": "Guardrails/Safety Patterns",
     "category": "AI/ML",
     "description": "Implements safety measures, constraints, and guardrails to prevent harmful outputs, ensure ethical behavior, and maintain system security.",
-    "when_to_use": "[\"Safety-critical applications\",\"Ethical concerns\",\"Harm prevention\"]",
-    "benefits": "[\"Enhanced safety\",\"Ethical compliance\",\"Risk reduction\"]",
-    "drawbacks": "[\"Implementation overhead\",\"Potential creativity limits\",\"False positives\"]",
-    "use_cases": "[\"Content moderation\",\"Autonomous systems\",\"Public-facing AI\"]",
     "complexity": "Medium",
+    "when_to_use": [
+      "Safety-critical applications",
+      "Ethical concerns",
+      "Harm prevention"
+    ],
+    "benefits": [
+      "Enhanced safety",
+      "Ethical compliance",
+      "Risk reduction"
+    ],
+    "drawbacks": [
+      "Implementation overhead",
+      "Potential creativity limits",
+      "False positives"
+    ],
+    "use_cases": [
+      "Content moderation",
+      "Autonomous systems",
+      "Public-facing AI"
+    ],
     "tags": [
-      "[\"safety\"",
-      "\"guardrails\"",
-      "\"ethics\"",
-      "\"security\"",
-      "\"agentic\"",
-      "\"ai-ml\"]"
+      "safety",
+      "guardrails",
+      "ethics",
+      "security",
+      "agentic",
+      "ai-ml"
     ]
   }
 ]

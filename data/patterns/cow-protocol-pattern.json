@@ -4,11 +4,31 @@
     "name": "CoW Protocol Pattern",
     "category": "Intent-Based Architecture",
     "description": "Batch auctions with Coincidence of Wants. Orders matched peer-to-peer before hitting AMM.",
-    "when_to_use": "MEV-protected trading, batch settlements, peer-to-peer matching",
-    "benefits": "MEV protection, better prices via CoWs, no front-running",
-    "drawbacks": "Batch delay (few seconds), may not fill, solver dependency",
-    "use_cases": "DEX trading, MEV protection, batch execution",
     "complexity": "Very High",
+    "when_to_use": [
+      "MEV-protected trading, batch settlements, peer-to-peer matching",
+      "MEV-protected trading",
+      "batch settlements",
+      "peer-to-peer matching"
+    ],
+    "benefits": [
+      "MEV protection, better prices via CoWs, no front-running",
+      "MEV protection",
+      "better prices via CoWs",
+      "no front-running"
+    ],
+    "drawbacks": [
+      "Batch delay (few seconds), may not fill, solver dependency",
+      "Batch delay (few seconds)",
+      "may not fill",
+      "solver dependency"
+    ],
+    "use_cases": [
+      "DEX trading, MEV protection, batch execution",
+      "DEX trading",
+      "MEV protection",
+      "batch execution"
+    ],
     "tags": [
       "intent",
       "cow",

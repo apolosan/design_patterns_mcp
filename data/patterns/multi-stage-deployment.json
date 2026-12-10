@@ -4,11 +4,30 @@
     "name": "Multi-Stage Deployment Pattern",
     "category": "Development & Deployment",
     "description": "Deploy complex systems in ordered stages with dependencies. Organized, repeatable, auditable.",
-    "when_to_use": "Complex protocols with dependencies, multi-contract systems",
-    "benefits": "Organized, repeatable, auditable, handles dependencies",
-    "drawbacks": "Complex coordination, rollback challenges",
-    "use_cases": "DeFi protocols, DAO deployments, protocol upgrades",
     "complexity": "High",
+    "when_to_use": [
+      "Complex protocols with dependencies, multi-contract systems",
+      "Complex protocols with dependencies",
+      "multi-contract systems"
+    ],
+    "benefits": [
+      "Organized, repeatable, auditable, handles dependencies",
+      "Organized",
+      "repeatable",
+      "auditable",
+      "handles dependencies"
+    ],
+    "drawbacks": [
+      "Complex coordination, rollback challenges",
+      "Complex coordination",
+      "rollback challenges"
+    ],
+    "use_cases": [
+      "DeFi protocols, DAO deployments, protocol upgrades",
+      "DeFi protocols",
+      "DAO deployments",
+      "protocol upgrades"
+    ],
     "tags": [
       "deployment",
       "hardhat",

@@ -4,11 +4,32 @@
     "name": "Carbon Credit Tokenization",
     "category": "Sustainable Blockchain",
     "description": "Transparent carbon offset trading via tokenized credits. Blockchain-verified carbon retirement.",
-    "when_to_use": "Corporate sustainability, carbon markets, offset verification",
-    "benefits": "Transparent tracking, global access, automated retirement, fraud prevention",
-    "drawbacks": "Carbon credit quality verification challenges, additionality concerns",
-    "use_cases": "KlimaDAO, Toucan Protocol, Moss.Earth, carbon markets",
     "complexity": "High",
+    "when_to_use": [
+      "Corporate sustainability, carbon markets, offset verification",
+      "Corporate sustainability",
+      "carbon markets",
+      "offset verification"
+    ],
+    "benefits": [
+      "Transparent tracking, global access, automated retirement, fraud prevention",
+      "Transparent tracking",
+      "global access",
+      "automated retirement",
+      "fraud prevention"
+    ],
+    "drawbacks": [
+      "Carbon credit quality verification challenges, additionality concerns",
+      "Carbon credit quality verification challenges",
+      "additionality concerns"
+    ],
+    "use_cases": [
+      "KlimaDAO, Toucan Protocol, Moss.Earth, carbon markets",
+      "KlimaDAO",
+      "Toucan Protocol",
+      "Moss.Earth",
+      "carbon markets"
+    ],
     "tags": [
       "sustainable",
       "carbon",

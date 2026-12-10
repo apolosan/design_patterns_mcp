@@ -4,11 +4,31 @@
     "name": "Multi-Signature Pattern",
     "category": "Blockchain",
     "description": "Requires multiple parties to authorize transactions providing distributed control and security",
-    "when_to_use": "Corporate wallets\nTreasury management\nDAO governance\nInheritance mechanisms",
-    "benefits": "Distributed control\nReduced single point of failure\nEnhanced security\nGovernance participation",
-    "drawbacks": "Coordination complexity\nTransaction delays\nKey management\nSigner availability",
-    "use_cases": "Corporate treasuries\nDAO operations\nEscrow services\nJoint accounts",
     "complexity": "Medium",
+    "when_to_use": [
+      "Corporate wallets",
+      "Treasury management",
+      "DAO governance",
+      "Inheritance mechanisms"
+    ],
+    "benefits": [
+      "Distributed control",
+      "Reduced single point of failure",
+      "Enhanced security",
+      "Governance participation"
+    ],
+    "drawbacks": [
+      "Coordination complexity",
+      "Transaction delays",
+      "Key management",
+      "Signer availability"
+    ],
+    "use_cases": [
+      "Corporate treasuries",
+      "DAO operations",
+      "Escrow services",
+      "Joint accounts"
+    ],
     "tags": [
       "blockchain",
       "multi-signature",
@@ -23,7 +43,7 @@
     },
     "relationships": [
       {
-        "target_pattern_id": "dao-governance",
+        "target_pattern_id": "on-chain-governance",
         "type": "uses",
         "description": "Multi-sig is often used for DAO treasury management"
       },

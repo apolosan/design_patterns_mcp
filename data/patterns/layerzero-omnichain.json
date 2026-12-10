@@ -4,11 +4,31 @@
     "name": "LayerZero Omnichain",
     "category": "Cross-Chain",
     "description": "Ultra-light node protocol for omnichain applications. Uses oracles + relayers for verification.",
-    "when_to_use": "Native omnichain tokens, cross-chain dApps, unified liquidity",
-    "benefits": "True omnichain apps, low latency, flexible security",
-    "drawbacks": "Oracle + relayer trust, fees, potential congestion",
-    "use_cases": "Stargate Finance, omnichain NFTs, unified DEXs",
     "complexity": "Medium",
+    "when_to_use": [
+      "Native omnichain tokens, cross-chain dApps, unified liquidity",
+      "Native omnichain tokens",
+      "cross-chain dApps",
+      "unified liquidity"
+    ],
+    "benefits": [
+      "True omnichain apps, low latency, flexible security",
+      "True omnichain apps",
+      "low latency",
+      "flexible security"
+    ],
+    "drawbacks": [
+      "Oracle + relayer trust, fees, potential congestion",
+      "Oracle + relayer trust",
+      "fees",
+      "potential congestion"
+    ],
+    "use_cases": [
+      "Stargate Finance, omnichain NFTs, unified DEXs",
+      "Stargate Finance",
+      "omnichain NFTs",
+      "unified DEXs"
+    ],
     "tags": [
       "cross-chain",
       "layerzero",

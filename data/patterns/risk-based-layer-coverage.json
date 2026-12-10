@@ -1,0 +1,51 @@
+[
+  {
+    "id": "risk-based-layer-coverage",
+    "name": "Risk-Based Layer Coverage",
+    "category": "Testing",
+    "complexity": "Medium",
+    "description": "Allocates testing effort across the application layers in proportion to risk, scoring each layer by business impact, usage frequency, code complexity and defect history, so the most dangerous areas get the deepest tests.",
+    "when_to_use": [
+      "Testing time is limited and cannot cover every layer equally",
+      "Some components (payments, personal data) have severe failure impact",
+      "Defect history shows where bugs concentrate"
+    ],
+    "benefits": [
+      "Test effort goes where failures hurt most",
+      "Makes coverage decisions explicit and reviewable",
+      "Adapts as risk changes"
+    ],
+    "drawbacks": [
+      "Risk scores are judgments and can be wrong",
+      "Needs periodic reassessment",
+      "Low-risk layers may be neglected until they fail"
+    ],
+    "use_cases": [
+      "Financial software with transaction and privacy layers",
+      "Release planning with a fixed test budget",
+      "Prioritizing regression suites"
+    ],
+    "tags": [
+      "testing",
+      "risk",
+      "coverage",
+      "layers",
+      "prioritization"
+    ],
+    "source": "Saini, Mastering Design Patterns for Layered Testing (Orange Education), Chapter 2, Risk-Based Layer Coverage",
+    "relationships": [
+      {
+        "targetPatternId": "balanced-layer-distribution",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Balanced distribution spreads tests evenly; risk-based coverage skews them toward risky layers"
+      },
+      {
+        "targetPatternId": "layered-testing",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "Applies risk weighting to the layers of layered testing"
+      }
+    ]
+  }
+]

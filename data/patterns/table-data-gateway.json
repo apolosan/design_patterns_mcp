@@ -4,11 +4,27 @@
     "name": "Table Data Gateway",
     "category": "Enterprise",
     "description": "Object that acts as gateway to database table with one instance handling all rows",
-    "when_to_use": "Table-based operations\nCentralized access\nSimple queries",
-    "benefits": "Centralized access\nSimple implementation\nClear responsibility",
-    "drawbacks": "Limited flexibility\nScaling issues\nTight coupling",
-    "use_cases": "Table operations\nData access objects\nSimple databases",
     "complexity": "Low",
+    "when_to_use": [
+      "Table-based operations",
+      "Centralized access",
+      "Simple queries"
+    ],
+    "benefits": [
+      "Centralized access",
+      "Simple implementation",
+      "Clear responsibility"
+    ],
+    "drawbacks": [
+      "Limited flexibility",
+      "Scaling issues",
+      "Tight coupling"
+    ],
+    "use_cases": [
+      "Table operations",
+      "Data access objects",
+      "Simple databases"
+    ],
     "tags": [
       "enterprise",
       "data-source",

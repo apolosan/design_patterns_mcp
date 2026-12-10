@@ -4,11 +4,31 @@
     "name": "Auto-Compounding",
     "category": "DeFi Yield",
     "description": "Automated harvest and reinvestment of yields",
-    "when_to_use": "Yield aggregators, vault strategies, gas optimization",
-    "benefits": "Gas-efficient, higher APY, automated",
-    "drawbacks": "Smart contract risk, keeper dependency, fees",
-    "use_cases": "Yearn auto-compound, Beefy vaults, yield optimization",
     "complexity": "Medium",
+    "when_to_use": [
+      "Yield aggregators, vault strategies, gas optimization",
+      "Yield aggregators",
+      "vault strategies",
+      "gas optimization"
+    ],
+    "benefits": [
+      "Gas-efficient, higher APY, automated",
+      "Gas-efficient",
+      "higher APY",
+      "automated"
+    ],
+    "drawbacks": [
+      "Smart contract risk, keeper dependency, fees",
+      "Smart contract risk",
+      "keeper dependency",
+      "fees"
+    ],
+    "use_cases": [
+      "Yearn auto-compound, Beefy vaults, yield optimization",
+      "Yearn auto-compound",
+      "Beefy vaults",
+      "yield optimization"
+    ],
     "tags": [
       "defi",
       "yield",

@@ -4,11 +4,28 @@
     "name": "Higher-Order Function",
     "category": "Functional",
     "description": "Functions that take other functions as arguments or return functions",
-    "when_to_use": "Code reuse\nAbstraction\nFunctional composition",
-    "benefits": "Reusable\nComposable\nAbstract\nFlexible",
-    "drawbacks": "Complexity\nPerformance overhead\nDebugging difficulty",
-    "use_cases": "Array methods\nEvent handlers\nMiddleware",
     "complexity": "Medium",
+    "when_to_use": [
+      "Code reuse",
+      "Abstraction",
+      "Functional composition"
+    ],
+    "benefits": [
+      "Reusable",
+      "Composable",
+      "Abstract",
+      "Flexible"
+    ],
+    "drawbacks": [
+      "Complexity",
+      "Performance overhead",
+      "Debugging difficulty"
+    ],
+    "use_cases": [
+      "Array methods",
+      "Event handlers",
+      "Middleware"
+    ],
     "tags": [
       "higher-order",
       "composition",

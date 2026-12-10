@@ -4,11 +4,27 @@
     "name": "Pagination Pattern",
     "category": "Performance",
     "description": "Divides large datasets into smaller chunks for better performance and user experience",
-    "when_to_use": "Large datasets\nMemory constraints\nUser experience",
-    "benefits": "Memory efficiency\nFaster loading\nBetter user experience",
-    "drawbacks": "Implementation complexity\nState management\nNavigation overhead",
-    "use_cases": "Search results\nData tables\nContent feeds",
     "complexity": "Medium",
+    "when_to_use": [
+      "Large datasets",
+      "Memory constraints",
+      "User experience"
+    ],
+    "benefits": [
+      "Memory efficiency",
+      "Faster loading",
+      "Better user experience"
+    ],
+    "drawbacks": [
+      "Implementation complexity",
+      "State management",
+      "Navigation overhead"
+    ],
+    "use_cases": [
+      "Search results",
+      "Data tables",
+      "Content feeds"
+    ],
     "tags": [
       "performance",
       "pagination",

@@ -4,11 +4,31 @@
     "name": "Data Mesh Pattern",
     "category": "Database",
     "description": "Organizes data in large organizations as decentralized domains with federated governance and self-serve infrastructure",
-    "when_to_use": "Large organizations with multiple data teams\nDistributed data governance\nDemocratization of data\nDomain-driven data ownership",
-    "benefits": "Domain ownership\nScalable governance\nSelf-serve platform\nData product thinking",
-    "drawbacks": "Organizational change complexity\nTechnical standardization\nData discovery challenges\nCross-domain dependencies",
-    "use_cases": "Enterprise data platforms\nMulti-team data organizations\nData governance at scale\nData product marketplaces",
     "complexity": "Very High",
+    "when_to_use": [
+      "Large organizations with multiple data teams",
+      "Distributed data governance",
+      "Democratization of data",
+      "Domain-driven data ownership"
+    ],
+    "benefits": [
+      "Domain ownership",
+      "Scalable governance",
+      "Self-serve platform",
+      "Data product thinking"
+    ],
+    "drawbacks": [
+      "Organizational change complexity",
+      "Technical standardization",
+      "Data discovery challenges",
+      "Cross-domain dependencies"
+    ],
+    "use_cases": [
+      "Enterprise data platforms",
+      "Multi-team data organizations",
+      "Data governance at scale",
+      "Data product marketplaces"
+    ],
     "tags": [
       "database",
       "data-mesh",

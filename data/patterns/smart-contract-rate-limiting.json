@@ -1,0 +1,50 @@
+[
+  {
+    "id": "smart-contract-rate-limiting",
+    "name": "Smart Contract Rate Limiting",
+    "category": "Smart Contract Security",
+    "description": "Limits how often an address can perform an action on-chain by tracking its last-action timestamp and enforcing a cooldown, to prevent spam and abuse of faucets, mints and withdrawals.",
+    "complexity": "Low",
+    "when_to_use": [
+      "Faucets and claim functions",
+      "Minting and withdrawal caps",
+      "Anti-spam for permissionless functions"
+    ],
+    "benefits": [
+      "Abuse prevention",
+      "Controlled resource usage"
+    ],
+    "drawbacks": [
+      "UX friction",
+      "Extra storage cost",
+      "Timestamp manipulation by validators within bounds"
+    ],
+    "use_cases": [
+      "Faucets",
+      "Minting limits",
+      "Withdrawal caps",
+      "Anti-spam"
+    ],
+    "tags": [
+      "security",
+      "rate-limit",
+      "spam-prevention",
+      "throttling",
+      "smart-contract"
+    ],
+    "examples": {
+      "solidity": {
+        "language": "solidity",
+        "code": "mapping(address => uint256) public lastAction;\nuint256 constant COOLDOWN = 1 hours;\n\nfunction action() public {\n    require(block.timestamp >= lastAction[msg.sender] + COOLDOWN);\n    lastAction[msg.sender] = block.timestamp;\n}"
+      }
+    },
+    "relationships": [
+      {
+        "targetPatternId": "rate-limiting",
+        "type": "relates-to",
+        "strength": 0.8,
+        "description": "On-chain counterpart of the generic rate limiting pattern"
+      }
+    ]
+  }
+]

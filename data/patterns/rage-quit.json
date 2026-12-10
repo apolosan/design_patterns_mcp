@@ -4,11 +4,30 @@
     "name": "Rage Quit",
     "category": "DAO Governance",
     "description": "Exit with proportional treasury share during grace period",
-    "when_to_use": "Moloch DAOs, investment DAOs, minority protection",
-    "benefits": "Exit option, prevents tyranny, minority rights",
-    "drawbacks": "Treasury drain risk, coordination overhead",
-    "use_cases": "Moloch, LAO, investment club DAOs",
     "complexity": "High",
+    "when_to_use": [
+      "Moloch DAOs, investment DAOs, minority protection",
+      "Moloch DAOs",
+      "investment DAOs",
+      "minority protection"
+    ],
+    "benefits": [
+      "Exit option, prevents tyranny, minority rights",
+      "Exit option",
+      "prevents tyranny",
+      "minority rights"
+    ],
+    "drawbacks": [
+      "Treasury drain risk, coordination overhead",
+      "Treasury drain risk",
+      "coordination overhead"
+    ],
+    "use_cases": [
+      "Moloch, LAO, investment club DAOs",
+      "Moloch",
+      "LAO",
+      "investment club DAOs"
+    ],
     "tags": [
       "governance",
       "dao",

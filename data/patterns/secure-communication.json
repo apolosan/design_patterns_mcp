@@ -4,11 +4,27 @@
     "name": "Secure Communication Pattern",
     "category": "Security",
     "description": "Encrypts data in transit to protect against eavesdropping and tampering",
-    "when_to_use": "Network communication\nAPI calls\nSensitive data",
-    "benefits": "Data protection\nPrivacy\nIntegrity",
-    "drawbacks": "Performance overhead\nCertificate management\nConfiguration complexity",
-    "use_cases": "HTTPS connections\nAPI security\nDatabase connections",
     "complexity": "Medium",
+    "when_to_use": [
+      "Network communication",
+      "API calls",
+      "Sensitive data"
+    ],
+    "benefits": [
+      "Data protection",
+      "Privacy",
+      "Integrity"
+    ],
+    "drawbacks": [
+      "Performance overhead",
+      "Certificate management",
+      "Configuration complexity"
+    ],
+    "use_cases": [
+      "HTTPS connections",
+      "API security",
+      "Database connections"
+    ],
     "tags": [
       "security",
       "encryption",

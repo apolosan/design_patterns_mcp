@@ -4,11 +4,31 @@
     "name": "Bonding Curve Pattern",
     "category": "Token Economics",
     "description": "Continuous price discovery via mathematical curve. Price = f(supply). Always liquid.",
-    "when_to_use": "Token launches, continuous offerings, automated market making",
-    "benefits": "Always liquid, algorithmic pricing, fair price discovery",
-    "drawbacks": "Complex mathematics, front-running risk, slippage",
-    "use_cases": "Token sales, continuous funding, automated pricing",
     "complexity": "High",
+    "when_to_use": [
+      "Token launches, continuous offerings, automated market making",
+      "Token launches",
+      "continuous offerings",
+      "automated market making"
+    ],
+    "benefits": [
+      "Always liquid, algorithmic pricing, fair price discovery",
+      "Always liquid",
+      "algorithmic pricing",
+      "fair price discovery"
+    ],
+    "drawbacks": [
+      "Complex mathematics, front-running risk, slippage",
+      "Complex mathematics",
+      "front-running risk",
+      "slippage"
+    ],
+    "use_cases": [
+      "Token sales, continuous funding, automated pricing",
+      "Token sales",
+      "continuous funding",
+      "automated pricing"
+    ],
     "tags": [
       "tokenomics",
       "bonding-curve",

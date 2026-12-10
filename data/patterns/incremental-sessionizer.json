@@ -1,0 +1,51 @@
+[
+  {
+    "id": "incremental-sessionizer",
+    "name": "Incremental Sessionizer",
+    "category": "Data Engineering",
+    "complexity": "High",
+    "description": "Builds user sessions in a batch pipeline when one session can span several time partitions, by keeping unfinished sessions in a private pending store and merging them with the next partition on every run until they close.",
+    "when_to_use": [
+      "Sessions can cross hourly or daily partition boundaries",
+      "Sessionization runs as batch, not as a streaming job",
+      "Analysts should receive only completed sessions"
+    ],
+    "benefits": [
+      "Correct sessions without reprocessing the full history",
+      "Bounded work per run: new partition plus pending sessions",
+      "Completed sessions are final and easy to consume"
+    ],
+    "drawbacks": [
+      "Needs a private pending-sessions store with its own lifecycle",
+      "Late or out-of-order events complicate closing rules",
+      "Failures can leave pending state inconsistent unless runs are idempotent"
+    ],
+    "use_cases": [
+      "Web visit sessions from hourly partitions",
+      "Game or app usage sessions",
+      "Order or support-ticket journeys across days"
+    ],
+    "tags": [
+      "sessionization",
+      "batch",
+      "incremental",
+      "partitions",
+      "state"
+    ],
+    "source": "Konieczny, Data Engineering Design Patterns (O'Reilly), Chapter 6, Pattern: Incremental Sessionizer",
+    "relationships": [
+      {
+        "targetPatternId": "stateful-sessionizer",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Stateful Sessionizer does the same job on streams with a state store; this variant targets batch"
+      },
+      {
+        "targetPatternId": "keyed-idempotency",
+        "type": "requires",
+        "strength": 0.7,
+        "description": "Re-running a partition must not duplicate completed sessions"
+      }
+    ]
+  }
+]

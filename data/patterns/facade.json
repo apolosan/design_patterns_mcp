@@ -4,11 +4,26 @@
     "name": "Facade",
     "category": "Structural",
     "description": "Provides a simplified interface to a complex subsystem",
-    "when_to_use": "Complex subsystems\nDecoupling\nAPI simplification",
-    "benefits": "Simplified interface\nReduced dependencies\nLayering",
-    "drawbacks": "Can become god object\nLimits functionality",
-    "use_cases": "API gateways\nService layers\nLibrary wrappers",
     "complexity": "Low",
+    "when_to_use": [
+      "Complex subsystems",
+      "Decoupling",
+      "API simplification"
+    ],
+    "benefits": [
+      "Simplified interface",
+      "Reduced dependencies",
+      "Layering"
+    ],
+    "drawbacks": [
+      "Can become god object",
+      "Limits functionality"
+    ],
+    "use_cases": [
+      "API gateways",
+      "Service layers",
+      "Library wrappers"
+    ],
     "tags": [
       "structural",
       "simplification",

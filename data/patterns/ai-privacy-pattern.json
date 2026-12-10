@@ -1,0 +1,40 @@
+[
+  {
+    "id": "ai-privacy-pattern",
+    "name": "AI Privacy Pattern",
+    "category": "AI Governance",
+    "description": "Implements privacy-preserving techniques in AI systems",
+    "complexity": "High",
+    "when_to_use": [
+      "Processing sensitive data",
+      "Multi-party AI"
+    ],
+    "benefits": [
+      "Enhanced privacy",
+      "Regulatory compliance"
+    ],
+    "drawbacks": [
+      "Increased complexity"
+    ],
+    "use_cases": [
+      "Healthcare models",
+      "Financial risk assessment"
+    ],
+    "tags": [
+      "ai-governance",
+      "privacy",
+      "security"
+    ],
+    "problem": "AI systems require access to sensitive personal data",
+    "solution": "Apply federated learning and differential privacy",
+    "related_patterns": [
+      "bias-mitigation"
+    ],
+    "code_examples": [
+      {
+        "language": "python",
+        "code": "import numpy as np\nfrom sklearn.linear_model import LogisticRegression\n\nclass DifferentialPrivacy:\n    def __init__(self, epsilon=1.0):\n        self.epsilon = epsilon\n\n    def add_noise(self, data, sensitivity=1.0):\n        scale = sensitivity / self.epsilon\n        noise = np.random.laplace(0, scale, data.shape)\n        return data + noise\n\n    def train_private_model(self, X_train, y_train):\n        model = LogisticRegression(random_state=42)\n        model.fit(X_train, y_train)\n        return model\n\ndp = DifferentialPrivacy(epsilon=0.5)\nnoisy_data = dp.add_noise(X_train.values)\nprivate_model = dp.train_private_model(noisy_data, y_train)"
+      }
+    ]
+  }
+]

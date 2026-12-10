@@ -4,11 +4,27 @@
     "name": "Game Loop Pattern",
     "category": "Game Development",
     "description": "Central loop that continuously updates game state and renders graphics",
-    "when_to_use": "Real-time games\nInteractive applications\nSimulation systems",
-    "benefits": "Consistent timing\nFrame rate control\nInput responsiveness",
-    "drawbacks": "CPU intensive\nTiming complexity\nPlatform dependencies",
-    "use_cases": "Video games\nSimulations\nInteractive applications",
     "complexity": "Medium",
+    "when_to_use": [
+      "Real-time games",
+      "Interactive applications",
+      "Simulation systems"
+    ],
+    "benefits": [
+      "Consistent timing",
+      "Frame rate control",
+      "Input responsiveness"
+    ],
+    "drawbacks": [
+      "CPU intensive",
+      "Timing complexity",
+      "Platform dependencies"
+    ],
+    "use_cases": [
+      "Video games",
+      "Simulations",
+      "Interactive applications"
+    ],
     "tags": [
       "game",
       "loop",

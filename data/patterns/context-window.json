@@ -1,0 +1,43 @@
+[
+  {
+    "id": "context-window",
+    "name": "Context Window Management",
+    "category": "Agentic AI",
+    "description": "Treats the model context window as a bounded resource: decides what to keep, summarise, retrieve or drop so the most relevant information fits within the token limit on every call.",
+    "complexity": "Medium",
+    "when_to_use": [
+      "Conversations or tasks longer than the model context limit",
+      "Agents accumulating tool outputs",
+      "Cost and latency control for long prompts"
+    ],
+    "benefits": [
+      "Keeps prompts within limits",
+      "Preserves salient information",
+      "Reduces token cost"
+    ],
+    "drawbacks": [
+      "Summaries lose detail",
+      "Eviction heuristics can drop needed facts",
+      "Extra moving parts to tune"
+    ],
+    "use_cases": [
+      "Long-running chat assistants",
+      "Coding agents with large tool outputs",
+      "Document question answering"
+    ],
+    "tags": [
+      "llm",
+      "context",
+      "tokens",
+      "memory"
+    ],
+    "relationships": [
+      {
+        "targetPatternId": "memory-context-management-pattern",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Memory extends beyond the context window"
+      }
+    ]
+  }
+]

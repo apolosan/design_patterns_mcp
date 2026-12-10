@@ -4,11 +4,30 @@
     "name": "CI/CD Pipeline",
     "category": "DevOps",
     "description": "Continuous Integration and Continuous Delivery pipeline for automating software build, test, and deployment processes",
-    "when_to_use": "Frequent code changes\nNeed for automated testing\nRapid deployment requirements\nTeam collaboration on code",
-    "benefits": "Faster release cycles\nReduced manual errors\nAutomated quality checks\nEarly bug detection",
-    "drawbacks": "Initial setup complexity\nRequires infrastructure\nLearning curve for teams",
-    "use_cases": "Web application deployment\nMicroservices architecture\nMobile app releases\nCloud-native applications",
     "complexity": "Medium",
+    "when_to_use": [
+      "Frequent code changes",
+      "Need for automated testing",
+      "Rapid deployment requirements",
+      "Team collaboration on code"
+    ],
+    "benefits": [
+      "Faster release cycles",
+      "Reduced manual errors",
+      "Automated quality checks",
+      "Early bug detection"
+    ],
+    "drawbacks": [
+      "Initial setup complexity",
+      "Requires infrastructure",
+      "Learning curve for teams"
+    ],
+    "use_cases": [
+      "Web application deployment",
+      "Microservices architecture",
+      "Mobile app releases",
+      "Cloud-native applications"
+    ],
     "tags": [
       "devops",
       "automation",

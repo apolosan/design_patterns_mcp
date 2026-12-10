@@ -4,11 +4,27 @@
     "name": "Authorization Pattern",
     "category": "Security",
     "description": "Controls what authenticated users can access and what actions they can perform",
-    "when_to_use": "Access control\nPermission management\nResource protection",
-    "benefits": "Access control\nPermission granularity\nResource protection",
-    "drawbacks": "Complex permission models\nPerformance overhead\nManagement complexity",
-    "use_cases": "Role-based access\nResource permissions\nAction authorization",
     "complexity": "High",
+    "when_to_use": [
+      "Access control",
+      "Permission management",
+      "Resource protection"
+    ],
+    "benefits": [
+      "Access control",
+      "Permission granularity",
+      "Resource protection"
+    ],
+    "drawbacks": [
+      "Complex permission models",
+      "Performance overhead",
+      "Management complexity"
+    ],
+    "use_cases": [
+      "Role-based access",
+      "Resource permissions",
+      "Action authorization"
+    ],
     "tags": [
       "security",
       "authorization",

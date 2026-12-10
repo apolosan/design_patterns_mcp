@@ -4,16 +4,28 @@
     "name": "Parallel Split",
     "category": "Data Flow",
     "description": "The Parallel Split sends one input to multiple parallel outputs.",
-    "when_to_use": "[\"One-to-many distribution\",\"Parallel processing\"]",
-    "benefits": "[\"Enables parallelism\",\"Scales processing\"]",
-    "drawbacks": "[\"Coordination overhead\",\"Resource management\"]",
-    "use_cases": "[\"Data distribution\",\"Parallel analytics\"]",
     "complexity": "Medium",
+    "when_to_use": [
+      "One-to-many distribution",
+      "Parallel processing"
+    ],
+    "benefits": [
+      "Enables parallelism",
+      "Scales processing"
+    ],
+    "drawbacks": [
+      "Coordination overhead",
+      "Resource management"
+    ],
+    "use_cases": [
+      "Data distribution",
+      "Parallel analytics"
+    ],
     "tags": [
-      "[\"data-flow\"",
-      "\"split\"",
-      "\"parallel\"",
-      "\"data-engineering\"]"
+      "data-flow",
+      "split",
+      "parallel",
+      "data-engineering"
     ]
   }
 ]

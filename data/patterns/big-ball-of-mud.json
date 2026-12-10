@@ -4,10 +4,23 @@
     "name": "Big Ball of Mud Anti-Pattern",
     "category": "Anti-Pattern",
     "description": "A system lacking a perceivable architecture with expedient hacking predominating",
-    "when_to_use": "No clear architectural patterns\nHaphazard code organization\nExpedient solutions dominate",
-    "drawbacks": "No clear structure\nUnpredictable behavior\nExtremely hard to maintain\nHigh technical debt",
-    "use_cases": "Legacy systems grown organically\nRapid prototypes turned production\nSystems built under extreme time pressure",
     "complexity": "High",
+    "when_to_use": [
+      "No clear architectural patterns",
+      "Haphazard code organization",
+      "Expedient solutions dominate"
+    ],
+    "drawbacks": [
+      "No clear structure",
+      "Unpredictable behavior",
+      "Extremely hard to maintain",
+      "High technical debt"
+    ],
+    "use_cases": [
+      "Legacy systems grown organically",
+      "Rapid prototypes turned production",
+      "Systems built under extreme time pressure"
+    ],
     "tags": [
       "anti-pattern",
       "architecture",

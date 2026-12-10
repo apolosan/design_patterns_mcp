@@ -4,11 +4,28 @@
     "name": "Embeddings Pattern",
     "category": "AI/ML",
     "description": "Converts text/data into high-dimensional vectors for similarity and search",
-    "when_to_use": "Semantic search\nSimilarity matching\nClustering",
-    "benefits": "Semantic understanding\nEfficient search\nSimilarity computation\nClustering capability",
-    "drawbacks": "Storage requirements\nDimensionality choice\nQuality dependence",
-    "use_cases": "Search engines\nRecommendation systems\nDocument clustering",
     "complexity": "Medium",
+    "when_to_use": [
+      "Semantic search",
+      "Similarity matching",
+      "Clustering"
+    ],
+    "benefits": [
+      "Semantic understanding",
+      "Efficient search",
+      "Similarity computation",
+      "Clustering capability"
+    ],
+    "drawbacks": [
+      "Storage requirements",
+      "Dimensionality choice",
+      "Quality dependence"
+    ],
+    "use_cases": [
+      "Search engines",
+      "Recommendation systems",
+      "Document clustering"
+    ],
     "tags": [
       "embeddings",
       "vectors",

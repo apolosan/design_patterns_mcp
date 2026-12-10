@@ -2,13 +2,33 @@
   {
     "id": "container-pattern",
     "name": "Container Pattern",
-    "category": "Cloud Native",
+    "category": "Cloud-Native",
     "description": "Collection of patterns for building secure, efficient, and reusable container images",
-    "when_to_use": "CI/CD pipelines\nResource optimization\nSecurity hardening\nApplication bootstrapping",
-    "benefits": "Reduced image size\nImproved security\nFaster builds\nBetter resource utilization",
-    "drawbacks": "Build complexity\nLayer management\nRegistry requirements\nSecurity scanning needs",
-    "use_cases": "Microservices deployment\nCI/CD pipelines\nDevelopment environments\nProduction workloads",
     "complexity": "Medium",
+    "when_to_use": [
+      "CI/CD pipelines",
+      "Resource optimization",
+      "Security hardening",
+      "Application bootstrapping"
+    ],
+    "benefits": [
+      "Reduced image size",
+      "Improved security",
+      "Faster builds",
+      "Better resource utilization"
+    ],
+    "drawbacks": [
+      "Build complexity",
+      "Layer management",
+      "Registry requirements",
+      "Security scanning needs"
+    ],
+    "use_cases": [
+      "Microservices deployment",
+      "CI/CD pipelines",
+      "Development environments",
+      "Production workloads"
+    ],
     "tags": [
       "cloud-native",
       "container",

@@ -4,11 +4,27 @@
     "name": "ConcatMap Pattern",
     "category": "Reactive",
     "description": "Projects emissions to inner observables and concatenates results in order",
-    "when_to_use": "Sequential processing\nOrder preservation\nDependent operations",
-    "benefits": "Order preservation\nSequential processing\nPredictable results",
-    "drawbacks": "Slower execution\nHead-of-line blocking\nResource queueing",
-    "use_cases": "Sequential API calls\nFile uploads\nOrdered processing",
     "complexity": "Medium",
+    "when_to_use": [
+      "Sequential processing",
+      "Order preservation",
+      "Dependent operations"
+    ],
+    "benefits": [
+      "Order preservation",
+      "Sequential processing",
+      "Predictable results"
+    ],
+    "drawbacks": [
+      "Slower execution",
+      "Head-of-line blocking",
+      "Resource queueing"
+    ],
+    "use_cases": [
+      "Sequential API calls",
+      "File uploads",
+      "Ordered processing"
+    ],
     "tags": [
       "reactive",
       "concat",

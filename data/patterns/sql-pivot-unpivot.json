@@ -4,11 +4,37 @@
     "name": "PIVOT and UNPIVOT Pattern",
     "category": "Data Query",
     "description": "Transforms data between row-based and column-based formats. PIVOT rotates rows into columns for cross-tab reports, while UNPIVOT normalizes column data into rows. Essential for data warehousing, reporting, and transforming data between normalized and denormalized forms.",
-    "when_to_use": "[\"Create cross-tabulation reports\",\"Transform time-series data to columnar format\",\"Generate matrix-style reports\",\"Normalize wide tables into long format\",\"Prepare data for specific visualization needs\",\"Convert between OLTP and OLAP formats\"]",
-    "benefits": "[\"Simplifies cross-tab reporting\",\"Reduces need for complex CASE statements\",\"Improves report readability\",\"Enables dynamic column generation\",\"Essential for data transformation pipelines\"]",
-    "drawbacks": "[\"Can be memory-intensive\",\"Static PIVOT requires known column values\",\"Complex syntax for beginners\",\"May require dynamic SQL for flexibility\",\"Not all databases support PIVOT/UNPIVOT\"]",
-    "use_cases": "[\"Sales by month/quarter reports\",\"Product comparison matrices\",\"Demographic cross-tabulations\",\"Survey response analysis\",\"Normalizing spreadsheet imports\",\"ETL data transformations\"]",
     "complexity": "Medium",
+    "when_to_use": [
+      "Create cross-tabulation reports",
+      "Transform time-series data to columnar format",
+      "Generate matrix-style reports",
+      "Normalize wide tables into long format",
+      "Prepare data for specific visualization needs",
+      "Convert between OLTP and OLAP formats"
+    ],
+    "benefits": [
+      "Simplifies cross-tab reporting",
+      "Reduces need for complex CASE statements",
+      "Improves report readability",
+      "Enables dynamic column generation",
+      "Essential for data transformation pipelines"
+    ],
+    "drawbacks": [
+      "Can be memory-intensive",
+      "Static PIVOT requires known column values",
+      "Complex syntax for beginners",
+      "May require dynamic SQL for flexibility",
+      "Not all databases support PIVOT/UNPIVOT"
+    ],
+    "use_cases": [
+      "Sales by month/quarter reports",
+      "Product comparison matrices",
+      "Demographic cross-tabulations",
+      "Survey response analysis",
+      "Normalizing spreadsheet imports",
+      "ETL data transformations"
+    ],
     "tags": [
       "sql",
       "pivot",

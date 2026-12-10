@@ -4,11 +4,28 @@
     "name": "Saga (Orchestration)",
     "category": "Microservices",
     "description": "Distributed transaction managed by central orchestrator",
-    "when_to_use": "Complex workflows\nCentralized control\nError handling",
-    "benefits": "Centralized control\nClear workflow\nError handling\nMonitoring",
-    "drawbacks": "Single point of failure\nComplex orchestrator\nCoupling",
-    "use_cases": "Complex business processes\nMulti-step transactions\nWorkflow management",
     "complexity": "High",
+    "when_to_use": [
+      "Complex workflows",
+      "Centralized control",
+      "Error handling"
+    ],
+    "benefits": [
+      "Centralized control",
+      "Clear workflow",
+      "Error handling",
+      "Monitoring"
+    ],
+    "drawbacks": [
+      "Single point of failure",
+      "Complex orchestrator",
+      "Coupling"
+    ],
+    "use_cases": [
+      "Complex business processes",
+      "Multi-step transactions",
+      "Workflow management"
+    ],
     "tags": [
       "microservices",
       "transaction",

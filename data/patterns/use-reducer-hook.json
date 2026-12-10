@@ -4,11 +4,34 @@
     "name": "useReducer Hook Pattern",
     "category": "React Hooks",
     "description": "Complex state management with reducer pattern. Alternative to useState for complex state logic.",
-    "when_to_use": "Complex state logic, multiple sub-values, state transitions, Redux-like patterns",
-    "benefits": "Predictable state updates, easier testing, cleaner complex logic, TypeScript-friendly",
-    "drawbacks": "More boilerplate than useState, overkill for simple state",
-    "use_cases": "Form state, shopping cart, multi-step wizards, undo/redo, complex UI state",
     "complexity": "Medium",
+    "when_to_use": [
+      "Complex state logic, multiple sub-values, state transitions, Redux-like patterns",
+      "Complex state logic",
+      "multiple sub-values",
+      "state transitions",
+      "Redux-like patterns"
+    ],
+    "benefits": [
+      "Predictable state updates, easier testing, cleaner complex logic, TypeScript-friendly",
+      "Predictable state updates",
+      "easier testing",
+      "cleaner complex logic",
+      "TypeScript-friendly"
+    ],
+    "drawbacks": [
+      "More boilerplate than useState, overkill for simple state",
+      "More boilerplate than useState",
+      "overkill for simple state"
+    ],
+    "use_cases": [
+      "Form state, shopping cart, multi-step wizards, undo/redo, complex UI state",
+      "Form state",
+      "shopping cart",
+      "multi-step wizards",
+      "undo/redo",
+      "complex UI state"
+    ],
     "tags": [
       "react",
       "hooks",

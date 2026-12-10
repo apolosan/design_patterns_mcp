@@ -4,11 +4,30 @@
     "name": "Servant",
     "category": "Behavioral",
     "description": "Define common functionality for a group of classes",
-    "when_to_use": "Common operations\nGroup behavior\nAvoid code duplication\nExtensibility",
-    "benefits": "Code reuse\nConsistent behavior\nEasy maintenance\nExtensibility",
-    "drawbacks": "Tight coupling\nInterface complexity\nTesting challenges",
-    "use_cases": "Shape operations\nFile processing\nData validation\nBusiness rules",
     "complexity": "Medium",
+    "when_to_use": [
+      "Common operations",
+      "Group behavior",
+      "Avoid code duplication",
+      "Extensibility"
+    ],
+    "benefits": [
+      "Code reuse",
+      "Consistent behavior",
+      "Easy maintenance",
+      "Extensibility"
+    ],
+    "drawbacks": [
+      "Tight coupling",
+      "Interface complexity",
+      "Testing challenges"
+    ],
+    "use_cases": [
+      "Shape operations",
+      "File processing",
+      "Data validation",
+      "Business rules"
+    ],
     "tags": [
       "behavioral",
       "servant",

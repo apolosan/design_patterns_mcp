@@ -4,11 +4,27 @@
     "name": "Batch Processing Pattern",
     "category": "Performance",
     "description": "Groups multiple operations together to reduce overhead and improve throughput",
-    "when_to_use": "High-volume operations\nI/O optimization\nNetwork efficiency",
-    "benefits": "Improved throughput\nReduced overhead\nResource efficiency",
-    "drawbacks": "Increased latency\nComplexity\nError handling",
-    "use_cases": "Database operations\nFile processing\nNetwork requests",
     "complexity": "Medium",
+    "when_to_use": [
+      "High-volume operations",
+      "I/O optimization",
+      "Network efficiency"
+    ],
+    "benefits": [
+      "Improved throughput",
+      "Reduced overhead",
+      "Resource efficiency"
+    ],
+    "drawbacks": [
+      "Increased latency",
+      "Complexity",
+      "Error handling"
+    ],
+    "use_cases": [
+      "Database operations",
+      "File processing",
+      "Network requests"
+    ],
     "tags": [
       "performance",
       "batch",

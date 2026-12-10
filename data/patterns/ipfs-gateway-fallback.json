@@ -4,11 +4,31 @@
     "name": "IPFS Gateway Fallback Pattern",
     "category": "Web3 Frontend",
     "description": "Multiple IPFS gateways with automatic fallback. Ensures content availability despite gateway downtime.",
-    "when_to_use": "All IPFS integrations, NFT metadata, decentralized storage",
-    "benefits": "Resilience, no single point of failure, improved uptime",
-    "drawbacks": "Slower on fallback, multiple requests, complexity",
-    "use_cases": "NFT marketplaces, dApp assets, metadata retrieval",
     "complexity": "Low",
+    "when_to_use": [
+      "All IPFS integrations, NFT metadata, decentralized storage",
+      "All IPFS integrations",
+      "NFT metadata",
+      "decentralized storage"
+    ],
+    "benefits": [
+      "Resilience, no single point of failure, improved uptime",
+      "Resilience",
+      "no single point of failure",
+      "improved uptime"
+    ],
+    "drawbacks": [
+      "Slower on fallback, multiple requests, complexity",
+      "Slower on fallback",
+      "multiple requests",
+      "complexity"
+    ],
+    "use_cases": [
+      "NFT marketplaces, dApp assets, metadata retrieval",
+      "NFT marketplaces",
+      "dApp assets",
+      "metadata retrieval"
+    ],
     "tags": [
       "web3",
       "ipfs",

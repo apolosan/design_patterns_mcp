@@ -4,11 +4,30 @@
     "name": "Liquidation Mechanism",
     "category": "DeFi Lending",
     "description": "Automated liquidation to maintain protocol solvency with liquidator incentives",
-    "when_to_use": "All collateralized lending, maintain solvency",
-    "benefits": "Protects lenders, incentivizes liquidators, automatic",
-    "drawbacks": "Can cascade, user loss, gas wars",
-    "use_cases": "Aave liquidations, Compound liquidations, MEV",
     "complexity": "High",
+    "when_to_use": [
+      "All collateralized lending, maintain solvency",
+      "All collateralized lending",
+      "maintain solvency"
+    ],
+    "benefits": [
+      "Protects lenders, incentivizes liquidators, automatic",
+      "Protects lenders",
+      "incentivizes liquidators",
+      "automatic"
+    ],
+    "drawbacks": [
+      "Can cascade, user loss, gas wars",
+      "Can cascade",
+      "user loss",
+      "gas wars"
+    ],
+    "use_cases": [
+      "Aave liquidations, Compound liquidations, MEV",
+      "Aave liquidations",
+      "Compound liquidations",
+      "MEV"
+    ],
     "tags": [
       "defi",
       "lending",

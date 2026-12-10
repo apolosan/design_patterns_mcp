@@ -4,11 +4,28 @@
     "name": "Read-Write Lock",
     "category": "Concurrency",
     "description": "Allows concurrent read access while ensuring exclusive write access",
-    "when_to_use": "Read-heavy workloads\nShared data\nPerformance optimization",
-    "benefits": "Concurrent reads\nData consistency\nPerformance\nScalability",
-    "drawbacks": "Complex implementation\nWriter starvation\nOverhead",
-    "use_cases": "Caching systems\nConfiguration data\nShared databases",
     "complexity": "Medium",
+    "when_to_use": [
+      "Read-heavy workloads",
+      "Shared data",
+      "Performance optimization"
+    ],
+    "benefits": [
+      "Concurrent reads",
+      "Data consistency",
+      "Performance",
+      "Scalability"
+    ],
+    "drawbacks": [
+      "Complex implementation",
+      "Writer starvation",
+      "Overhead"
+    ],
+    "use_cases": [
+      "Caching systems",
+      "Configuration data",
+      "Shared databases"
+    ],
     "tags": [
       "concurrency",
       "locking",

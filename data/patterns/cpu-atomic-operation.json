@@ -4,11 +4,31 @@
     "name": "CPU Atomic Operation",
     "category": "Concurrency",
     "description": "CPU architectures support atomic instructions for memory safety",
-    "when_to_use": "Lock-free programming\nHigh performance\nMemory consistency\nThread synchronization",
-    "benefits": "No locks needed\nBetter performance\nMemory safety\nHardware support",
-    "drawbacks": "Platform dependent\nLimited operations\nComplex implementation\nDebugging difficulty",
-    "use_cases": "Counters\nFlags\nPointers\nReference counting",
     "complexity": "High",
+    "when_to_use": [
+      "Lock-free programming",
+      "High performance",
+      "Memory consistency",
+      "Thread synchronization"
+    ],
+    "benefits": [
+      "No locks needed",
+      "Better performance",
+      "Memory safety",
+      "Hardware support"
+    ],
+    "drawbacks": [
+      "Platform dependent",
+      "Limited operations",
+      "Complex implementation",
+      "Debugging difficulty"
+    ],
+    "use_cases": [
+      "Counters",
+      "Flags",
+      "Pointers",
+      "Reference counting"
+    ],
     "tags": [
       "concurrency",
       "atomic",

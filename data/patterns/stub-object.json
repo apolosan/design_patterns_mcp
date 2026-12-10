@@ -4,11 +4,27 @@
     "name": "Stub Object",
     "category": "Testing",
     "description": "Provides predetermined responses to method calls during testing",
-    "when_to_use": "State-based testing\nData provision\nSimple responses",
-    "benefits": "Simple implementation\nPredictable data\nFast execution",
-    "drawbacks": "Limited behavior\nMaintenance overhead\nStatic responses",
-    "use_cases": "Data providers\nConfiguration objects\nSimple services",
     "complexity": "Low",
+    "when_to_use": [
+      "State-based testing",
+      "Data provision",
+      "Simple responses"
+    ],
+    "benefits": [
+      "Simple implementation",
+      "Predictable data",
+      "Fast execution"
+    ],
+    "drawbacks": [
+      "Limited behavior",
+      "Maintenance overhead",
+      "Static responses"
+    ],
+    "use_cases": [
+      "Data providers",
+      "Configuration objects",
+      "Simple services"
+    ],
     "tags": [
       "testing",
       "stub",

@@ -4,6 +4,7 @@
     "name": "Multi-Agent Collaboration",
     "category": "Agentic AI",
     "description": "Multiple specialized agents coordinate through defined communication structures (hierarchical, peer-to-peer, hybrid) to solve problems beyond the capability of any single agent. Each agent owns a role and shares state, plans, or results via message passing or shared memory.",
+    "complexity": "High",
     "when_to_use": [
       "Tasks span multiple domains requiring specialized expertise",
       "Single-agent context windows or capability ceilings are exceeded",
@@ -28,7 +29,6 @@
       "Customer support routing across specialized bots",
       "Multi-step data pipelines orchestrated by autonomous agents"
     ],
-    "complexity": "High",
     "tags": [
       "agentic",
       "multi-agent",

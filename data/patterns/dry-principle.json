@@ -1,0 +1,60 @@
+[
+  {
+    "id": "dry-principle",
+    "name": "DRY (Don't Repeat Yourself)",
+    "category": "Development Principles",
+    "description": "Avoid code duplication to make maintenance easier. When business logic is repeated, consolidate it into reusable components. Focus on eliminating duplication at the business logic level rather than superficial similarities.",
+    "complexity": "Low",
+    "when_to_use": [
+      "Business logic is repeated across multiple locations",
+      "Similar functionality exists in different parts of codebase",
+      "Maintenance becomes difficult due to scattered changes",
+      "Code reviews identify repeated patterns"
+    ],
+    "benefits": [
+      "Easier maintenance and updates",
+      "Reduced bug introduction risk",
+      "Improved code consistency",
+      "Better separation of concerns",
+      "Enhanced readability through abstraction"
+    ],
+    "drawbacks": [
+      "Over-abstraction can reduce clarity",
+      "Premature consolidation may lock in wrong abstractions",
+      "Requires careful judgment on what constitutes duplication",
+      "May introduce unnecessary complexity for simple cases"
+    ],
+    "use_cases": [
+      "Data validation logic",
+      "Error handling patterns",
+      "Business rule calculations",
+      "API response formatting",
+      "Authentication and authorization checks"
+    ],
+    "tags": [
+      "principle",
+      "maintainability",
+      "abstraction",
+      "refactoring",
+      "code-quality"
+    ],
+    "examples": {
+      "typescript": {
+        "description": "DRY principle applied to user validation logic",
+        "code": "// BEFORE: Repeated validation logic\nconst createUser = (userData) => {\n  if (!userData.name || userData.name.length < 2) {\n    throw new Error('Name must be at least 2 characters');\n  }\n  if (!userData.email || !userData.email.includes('@')) {\n    throw new Error('Valid email required');\n  }\n  // Create user logic...\n};\n\nconst updateUser = (userId, userData) => {\n  if (!userData.name || userData.name.length < 2) {\n    throw new Error('Name must be at least 2 characters');\n  }\n  if (!userData.email || !userData.email.includes('@')) {\n    throw new Error('Valid email required');\n  }\n  // Update user logic...\n};\n\n// AFTER: DRY - Extracted validation\nconst validateUserData = (userData) => {\n  if (!userData.name || userData.name.length < 2) {\n    throw new Error('Name must be at least 2 characters');\n  }\n  if (!userData.email || !userData.email.includes('@')) {\n    throw new Error('Valid email required');\n  }\n};\n\nconst createUser = (userData) => {\n  validateUserData(userData);\n  // Create user logic...\n};\n\nconst updateUser = (userId, userData) => {\n  validateUserData(userData);\n  // Update user logic...\n};"
+      },
+      "python": {
+        "description": "DRY principle with database query abstraction",
+        "code": "# BEFORE: Repeated database query patterns\ndef get_user_by_id(user_id):\n    conn = get_db_connection()\n    cursor = conn.cursor()\n    cursor.execute(\"SELECT * FROM users WHERE id = ?\", (user_id,))\n    result = cursor.fetchone()\n    conn.close()\n    return result\n\ndef get_product_by_id(product_id):\n    conn = get_db_connection()\n    cursor = conn.cursor()\n    cursor.execute(\"SELECT * FROM products WHERE id = ?\", (product_id,))\n    result = cursor.fetchone()\n    conn.close()\n    return result\n\n# AFTER: DRY - Generic query function\ndef query_by_id(table_name, record_id):\n    conn = get_db_connection()\n    try:\n        cursor = conn.cursor()\n        cursor.execute(f\"SELECT * FROM {table_name} WHERE id = ?\", (record_id,))\n        return cursor.fetchone()\n    finally:\n        conn.close()\n\ndef get_user_by_id(user_id):\n    return query_by_id('users', user_id)\n\ndef get_product_by_id(product_id):\n    return query_by_id('products', product_id)"
+      },
+      "java": {
+        "description": "DRY principle in Java with validation framework",
+        "code": "// BEFORE: Repeated validation logic\npublic User createUser(UserData userData) {\n    if (userData.getName() == null || userData.getName().length() < 2) {\n        throw new ValidationException(\"Name must be at least 2 characters\");\n    }\n    if (userData.getEmail() == null || !userData.getEmail().contains(\"@\")) {\n        throw new ValidationException(\"Valid email required\");\n    }\n    // Create user logic...\n}\n\npublic User updateUser(Long userId, UserData userData) {\n    if (userData.getName() == null || userData.getName().length() < 2) {\n        throw new ValidationException(\"Name must be at least 2 characters\");\n    }\n    if (userData.getEmail() == null || !userData.getEmail().contains(\"@\")) {\n        throw new ValidationException(\"Valid email required\");\n    }\n    // Update user logic...\n}\n\n// AFTER: DRY - Extracted validation\n@FunctionalInterface\ninterface Validator<T> {\n    void validate(T data);\n}\n\npublic class UserValidator {\n    public static void validateUserData(UserData userData) {\n        if (userData.getName() == null || userData.getName().length() < 2) {\n            throw new ValidationException(\"Name must be at least 2 characters\");\n        }\n        if (userData.getEmail() == null || !userData.getEmail().contains(\"@\")) {\n            throw new ValidationException(\"Valid email required\");\n        }\n    }\n}\n\npublic User createUser(UserData userData) {\n    UserValidator.validateUserData(userData);\n    // Create user logic...\n}\n\npublic User updateUser(Long userId, UserData userData) {\n    UserValidator.validateUserData(userData);\n    // Update user logic...\n}"
+      },
+      "csharp": {
+        "description": "DRY principle with LINQ and extension methods",
+        "code": "// BEFORE: Repeated validation logic\npublic User CreateUser(UserData userData)\n{\n    if (string.IsNullOrEmpty(userData.Name) || userData.Name.Length < 2)\n        throw new ValidationException(\"Name must be at least 2 characters\");\n    if (string.IsNullOrEmpty(userData.Email) || !userData.Email.Contains(\"@\"))\n        throw new ValidationException(\"Valid email required\");\n    // Create user logic...\n}\n\npublic User UpdateUser(int userId, UserData userData)\n{\n    if (string.IsNullOrEmpty(userData.Name) || userData.Name.Length < 2)\n        throw new ValidationException(\"Name must be at least 2 characters\");\n    if (string.IsNullOrEmpty(userData.Email) || !userData.Email.Contains(\"@\"))\n        throw new ValidationException(\"Valid email required\");\n    // Update user logic...\n}\n\n// AFTER: DRY - Extension method for validation\npublic static class UserValidationExtensions\n{\n    public static void Validate(this UserData userData)\n    {\n        if (string.IsNullOrEmpty(userData.Name) || userData.Name.Length < 2)\n            throw new ValidationException(\"Name must be at least 2 characters\");\n        if (string.IsNullOrEmpty(userData.Email) || !userData.Email.Contains(\"@\"))\n            throw new ValidationException(\"Valid email required\");\n    }\n}\n\npublic User CreateUser(UserData userData)\n{\n    userData.Validate(); // DRY validation\n    // Create user logic...\n}\n\npublic User UpdateUser(int userId, UserData userData)\n{\n    userData.Validate(); // DRY validation\n    // Update user logic...\n}"
+      }
+    }
+  }
+]

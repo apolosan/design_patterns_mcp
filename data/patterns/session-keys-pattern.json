@@ -4,11 +4,30 @@
     "name": "Session Keys Pattern",
     "category": "Account Abstraction",
     "description": "Temporary delegated permissions with time/scope limits. Reduces signature prompts for gaming/trading.",
-    "when_to_use": "Gaming sessions, trading bots, scoped authorizations",
-    "benefits": "Reduced signature requests, better UX, scoped permissions",
-    "drawbacks": "Security risks if poorly implemented, key management",
-    "use_cases": "Game sessions, temporary delegates, automated trading",
     "complexity": "High",
+    "when_to_use": [
+      "Gaming sessions, trading bots, scoped authorizations",
+      "Gaming sessions",
+      "trading bots",
+      "scoped authorizations"
+    ],
+    "benefits": [
+      "Reduced signature requests, better UX, scoped permissions",
+      "Reduced signature requests",
+      "better UX",
+      "scoped permissions"
+    ],
+    "drawbacks": [
+      "Security risks if poorly implemented, key management",
+      "Security risks if poorly implemented",
+      "key management"
+    ],
+    "use_cases": [
+      "Game sessions, temporary delegates, automated trading",
+      "Game sessions",
+      "temporary delegates",
+      "automated trading"
+    ],
     "tags": [
       "account-abstraction",
       "session-keys",

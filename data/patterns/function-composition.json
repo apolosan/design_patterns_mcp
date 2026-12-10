@@ -4,11 +4,28 @@
     "name": "Function Composition Pattern",
     "category": "Functional",
     "description": "Combines simple functions to build complex operations",
-    "when_to_use": "Pipeline processing\nCode reuse\nFunctional programming",
-    "benefits": "Modularity\nReusability\nTestability\nReadability",
-    "drawbacks": "Debugging complexity\nPerformance overhead\nLearning curve",
-    "use_cases": "Data pipelines\nValidation chains\nTransformation sequences",
     "complexity": "Medium",
+    "when_to_use": [
+      "Pipeline processing",
+      "Code reuse",
+      "Functional programming"
+    ],
+    "benefits": [
+      "Modularity",
+      "Reusability",
+      "Testability",
+      "Readability"
+    ],
+    "drawbacks": [
+      "Debugging complexity",
+      "Performance overhead",
+      "Learning curve"
+    ],
+    "use_cases": [
+      "Data pipelines",
+      "Validation chains",
+      "Transformation sequences"
+    ],
     "tags": [
       "functional",
       "composition",

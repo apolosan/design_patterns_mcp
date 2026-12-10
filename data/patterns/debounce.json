@@ -4,11 +4,27 @@
     "name": "Debounce Pattern",
     "category": "Reactive",
     "description": "Delays emission until a specified time has passed without another emission",
-    "when_to_use": "User input\nSearch queries\nAPI rate limiting",
-    "benefits": "Reduces noise\nPerformance optimization\nResource saving",
-    "drawbacks": "Delayed responses\nTiming complexity\nLost events",
-    "use_cases": "Search inputs\nButton clicks\nWindow resize",
     "complexity": "Medium",
+    "when_to_use": [
+      "User input",
+      "Search queries",
+      "API rate limiting"
+    ],
+    "benefits": [
+      "Reduces noise",
+      "Performance optimization",
+      "Resource saving"
+    ],
+    "drawbacks": [
+      "Delayed responses",
+      "Timing complexity",
+      "Lost events"
+    ],
+    "use_cases": [
+      "Search inputs",
+      "Button clicks",
+      "Window resize"
+    ],
     "tags": [
       "reactive",
       "debounce",

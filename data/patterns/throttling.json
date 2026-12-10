@@ -4,11 +4,28 @@
     "name": "Throttling Pattern",
     "category": "Cloud-Native",
     "description": "Controls resource consumption by limiting request rates",
-    "when_to_use": "Rate limiting\nResource protection\nFair usage",
-    "benefits": "Resource protection\nFair usage\nCost control\nStability",
-    "drawbacks": "User experience impact\nConfiguration complexity\nBypass attempts",
-    "use_cases": "API rate limiting\nResource quotas\nCost control",
     "complexity": "Medium",
+    "when_to_use": [
+      "Rate limiting",
+      "Resource protection",
+      "Fair usage"
+    ],
+    "benefits": [
+      "Resource protection",
+      "Fair usage",
+      "Cost control",
+      "Stability"
+    ],
+    "drawbacks": [
+      "User experience impact",
+      "Configuration complexity",
+      "Bypass attempts"
+    ],
+    "use_cases": [
+      "API rate limiting",
+      "Resource quotas",
+      "Cost control"
+    ],
     "tags": [
       "rate-limiting",
       "resource-protection",

@@ -4,11 +4,19 @@
     "name": "Parallel Asynchronous Operation Patterns",
     "category": "Async/Event-Driven",
     "description": "Patterns for executing multiple asynchronous operations concurrently to improve performance",
-    "when_to_use": "Multiple independent async operations, data fetching, API calls, I/O operations",
-    "benefits": "Improved performance, reduced total execution time, better resource utilization",
-    "drawbacks": "Error handling complexity, resource contention, potential race conditions",
-    "use_cases": "Batch API calls, parallel data fetching, concurrent file operations",
     "complexity": "Medium",
+    "when_to_use": [
+      "Multiple independent async operations, data fetching, API calls, I/O operations"
+    ],
+    "benefits": [
+      "Improved performance, reduced total execution time, better resource utilization"
+    ],
+    "drawbacks": [
+      "Error handling complexity, resource contention, potential race conditions"
+    ],
+    "use_cases": [
+      "Batch API calls, parallel data fetching, concurrent file operations"
+    ],
     "tags": [
       "async",
       "parallel",

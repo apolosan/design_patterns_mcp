@@ -4,11 +4,19 @@
     "name": "Request Batch",
     "category": "Distributed Systems",
     "description": "A pattern for grouping multiple requests together to reduce network overhead and improve efficiency",
-    "when_to_use": "High-frequency requests, network optimization, bulk operations",
-    "benefits": "Reduced network overhead, improved throughput, better resource utilization",
-    "drawbacks": "Increased latency for individual requests, complexity in request ordering",
-    "use_cases": "API calls, database operations, message queues, logging",
     "complexity": "Medium",
+    "when_to_use": [
+      "High-frequency requests, network optimization, bulk operations"
+    ],
+    "benefits": [
+      "Reduced network overhead, improved throughput, better resource utilization"
+    ],
+    "drawbacks": [
+      "Increased latency for individual requests, complexity in request ordering"
+    ],
+    "use_cases": [
+      "API calls, database operations, message queues, logging"
+    ],
     "tags": [
       "distributed-systems",
       "performance",

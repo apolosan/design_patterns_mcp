@@ -4,11 +4,28 @@
     "name": "Serverless Architecture",
     "category": "Architectural",
     "description": "Executes code in stateless compute containers managed by cloud providers",
-    "when_to_use": "Event-driven applications\nVariable workloads\nRapid scaling",
-    "benefits": "No server management\nAuto-scaling\nPay-per-use\nFast deployment",
-    "drawbacks": "Vendor lock-in\nCold start latency\nLimited control",
-    "use_cases": "API backends\nData processing\nWeb applications",
     "complexity": "Medium",
+    "when_to_use": [
+      "Event-driven applications",
+      "Variable workloads",
+      "Rapid scaling"
+    ],
+    "benefits": [
+      "No server management",
+      "Auto-scaling",
+      "Pay-per-use",
+      "Fast deployment"
+    ],
+    "drawbacks": [
+      "Vendor lock-in",
+      "Cold start latency",
+      "Limited control"
+    ],
+    "use_cases": [
+      "API backends",
+      "Data processing",
+      "Web applications"
+    ],
     "tags": [
       "serverless",
       "cloud",

@@ -4,11 +4,31 @@
     "name": "Write-Ahead Log Pattern",
     "category": "Database",
     "description": "Persists changes to log before applying them to database for durability and recovery",
-    "when_to_use": "Database transactions\nRecovery requirements\nLog-based replication\nACID compliance",
-    "benefits": "Durability guarantee\nRecovery capability\nReplication support\nCrash recovery",
-    "drawbacks": "Write amplification\nStorage overhead\nRecovery complexity\nCheckpoint management",
-    "use_cases": "Database systems\nTransaction logs\nReplication streams\nAudit trails",
     "complexity": "High",
+    "when_to_use": [
+      "Database transactions",
+      "Recovery requirements",
+      "Log-based replication",
+      "ACID compliance"
+    ],
+    "benefits": [
+      "Durability guarantee",
+      "Recovery capability",
+      "Replication support",
+      "Crash recovery"
+    ],
+    "drawbacks": [
+      "Write amplification",
+      "Storage overhead",
+      "Recovery complexity",
+      "Checkpoint management"
+    ],
+    "use_cases": [
+      "Database systems",
+      "Transaction logs",
+      "Replication streams",
+      "Audit trails"
+    ],
     "tags": [
       "database",
       "write-ahead-log",
@@ -23,12 +43,12 @@
     },
     "relationships": [
       {
-        "target_pattern_id": "transaction",
+        "target_pattern_id": "database-transaction",
         "type": "uses",
         "description": "WAL is fundamental for transaction durability"
       },
       {
-        "target_pattern_id": "replication",
+        "target_pattern_id": "database-replication",
         "type": "enables",
         "description": "WAL enables log-based replication"
       }

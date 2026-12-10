@@ -1,0 +1,51 @@
+[
+  {
+    "id": "layered-testing",
+    "name": "Layered Testing",
+    "category": "Testing",
+    "complexity": "Medium",
+    "description": "Tests an application as layers (UI, API, service, data, infrastructure) like an iceberg, giving each layer tests suited to it so most checks run below the visible UI where they are faster and more stable.",
+    "when_to_use": [
+      "A UI-heavy test suite is slow and flaky",
+      "The system has distinct API, service and data layers",
+      "You want defects found at the lowest layer that can reveal them"
+    ],
+    "benefits": [
+      "Faster feedback and more stable suites",
+      "Failures point to the layer at fault",
+      "Clear ownership of test types per layer"
+    ],
+    "drawbacks": [
+      "Needs agreement on what each layer covers",
+      "Gaps appear between layers without integration tests",
+      "More test tooling to maintain"
+    ],
+    "use_cases": [
+      "Microservice systems with API contracts",
+      "Replacing a brittle end-to-end suite",
+      "CI pipelines with per-layer stages"
+    ],
+    "tags": [
+      "testing",
+      "test-pyramid",
+      "layers",
+      "api-testing",
+      "automation"
+    ],
+    "source": "Saini, Mastering Design Patterns for Layered Testing (Orange Education), Chapter 1, Layered Testing (Iceberg model)",
+    "relationships": [
+      {
+        "targetPatternId": "foundation-first-testing",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Foundation-first testing starts at the lowest layers of this model"
+      },
+      {
+        "targetPatternId": "balanced-layer-distribution",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Distributes tests across the layers"
+      }
+    ]
+  }
+]

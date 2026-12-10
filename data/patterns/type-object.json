@@ -4,11 +4,27 @@
     "name": "Type Object Pattern",
     "category": "Game Development",
     "description": "Creates breed objects to define behavior and properties of game entities",
-    "when_to_use": "Data-driven design\nEntity types\nConfiguration systems",
-    "benefits": "Data-driven\nRuntime configuration\nEasy modifications",
-    "drawbacks": "Indirection overhead\nComplex relationships\nRuntime dependencies",
-    "use_cases": "Monster breeds\nWeapon types\nCharacter classes",
     "complexity": "High",
+    "when_to_use": [
+      "Data-driven design",
+      "Entity types",
+      "Configuration systems"
+    ],
+    "benefits": [
+      "Data-driven",
+      "Runtime configuration",
+      "Easy modifications"
+    ],
+    "drawbacks": [
+      "Indirection overhead",
+      "Complex relationships",
+      "Runtime dependencies"
+    ],
+    "use_cases": [
+      "Monster breeds",
+      "Weapon types",
+      "Character classes"
+    ],
     "tags": [
       "game",
       "data-driven",

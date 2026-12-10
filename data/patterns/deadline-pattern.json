@@ -4,11 +4,31 @@
     "name": "Deadline Pattern",
     "category": "Resilience",
     "description": "Propagates time constraints across service call chains allowing services to make early-exit decisions",
-    "when_to_use": "Multi-dependency systems\nLatency-critical services\nDistributed tracing with deadlines\nService orchestration",
-    "benefits": "Time-based coordination\nEarly failure detection\nResource optimization\nEnd-to-end latency control",
-    "drawbacks": "Deadline propagation complexity\nTime estimation difficulty\nCascading cancellations\nDebugging complexity",
-    "use_cases": "Distributed transactions\nService orchestration\nAPI gateways\nBatch processing pipelines",
     "complexity": "High",
+    "when_to_use": [
+      "Multi-dependency systems",
+      "Latency-critical services",
+      "Distributed tracing with deadlines",
+      "Service orchestration"
+    ],
+    "benefits": [
+      "Time-based coordination",
+      "Early failure detection",
+      "Resource optimization",
+      "End-to-end latency control"
+    ],
+    "drawbacks": [
+      "Deadline propagation complexity",
+      "Time estimation difficulty",
+      "Cascading cancellations",
+      "Debugging complexity"
+    ],
+    "use_cases": [
+      "Distributed transactions",
+      "Service orchestration",
+      "API gateways",
+      "Batch processing pipelines"
+    ],
     "tags": [
       "resilience",
       "deadline",

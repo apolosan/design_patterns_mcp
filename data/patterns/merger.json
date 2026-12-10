@@ -4,16 +4,28 @@
     "name": "Merger",
     "category": "Idempotency",
     "description": "The Merger pattern combines new data with existing data to handle updates and inserts idempotently when dataset identity is static.",
-    "when_to_use": "[\"Static dataset identity\",\"Updates and inserts only\"]",
-    "benefits": "[\"Handles updates efficiently\",\"Preserves existing data\"]",
-    "drawbacks": "[\"Complexity with identity changes\",\"Backfilling issues\"]",
-    "use_cases": "[\"Incremental updates\",\"Change data integration\"]",
     "complexity": "Medium",
+    "when_to_use": [
+      "Static dataset identity",
+      "Updates and inserts only"
+    ],
+    "benefits": [
+      "Handles updates efficiently",
+      "Preserves existing data"
+    ],
+    "drawbacks": [
+      "Complexity with identity changes",
+      "Backfilling issues"
+    ],
+    "use_cases": [
+      "Incremental updates",
+      "Change data integration"
+    ],
     "tags": [
-      "[\"idempotency\"",
-      "\"merger\"",
-      "\"updates\"",
-      "\"data-engineering\"]"
+      "idempotency",
+      "merger",
+      "updates",
+      "data-engineering"
     ]
   }
 ]

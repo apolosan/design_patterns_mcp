@@ -4,11 +4,30 @@
     "name": "zkSTARK Pattern",
     "category": "Zero-Knowledge",
     "description": "Transparent ZK without trusted setup. Post-quantum secure, larger proofs but no setup ceremony.",
-    "when_to_use": "Transparent setup, post-quantum security, StarkNet",
-    "benefits": "No trusted setup, quantum-resistant, scalable",
-    "drawbacks": "Larger proofs (40-100KB), higher verification cost",
-    "use_cases": "StarkNet, StarkEx, post-quantum privacy",
     "complexity": "Very High",
+    "when_to_use": [
+      "Transparent setup, post-quantum security, StarkNet",
+      "Transparent setup",
+      "post-quantum security",
+      "StarkNet"
+    ],
+    "benefits": [
+      "No trusted setup, quantum-resistant, scalable",
+      "No trusted setup",
+      "quantum-resistant",
+      "scalable"
+    ],
+    "drawbacks": [
+      "Larger proofs (40-100KB), higher verification cost",
+      "Larger proofs (40-100KB)",
+      "higher verification cost"
+    ],
+    "use_cases": [
+      "StarkNet, StarkEx, post-quantum privacy",
+      "StarkNet",
+      "StarkEx",
+      "post-quantum privacy"
+    ],
     "tags": [
       "zero-knowledge",
       "zkstark",

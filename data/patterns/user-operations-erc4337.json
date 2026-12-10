@@ -4,11 +4,30 @@
     "name": "UserOperations Pattern (ERC-4337)",
     "category": "Account Abstraction",
     "description": "Gasless transactions via bundlers without protocol changes. Users sign UserOps, bundlers submit on-chain.",
-    "when_to_use": "Onboarding, sponsored gas, smart contract wallets",
-    "benefits": "No protocol changes needed, backwards compatible, flexible gas payment",
-    "drawbacks": "Higher gas overhead (~42k extra), alt-mempool complexity",
-    "use_cases": "Gasless onboarding, sponsored transactions, wallet abstraction",
     "complexity": "Very High",
+    "when_to_use": [
+      "Onboarding, sponsored gas, smart contract wallets",
+      "Onboarding",
+      "sponsored gas",
+      "smart contract wallets"
+    ],
+    "benefits": [
+      "No protocol changes needed, backwards compatible, flexible gas payment",
+      "No protocol changes needed",
+      "backwards compatible",
+      "flexible gas payment"
+    ],
+    "drawbacks": [
+      "Higher gas overhead (~42k extra), alt-mempool complexity",
+      "Higher gas overhead (~42k extra)",
+      "alt-mempool complexity"
+    ],
+    "use_cases": [
+      "Gasless onboarding, sponsored transactions, wallet abstraction",
+      "Gasless onboarding",
+      "sponsored transactions",
+      "wallet abstraction"
+    ],
     "tags": [
       "account-abstraction",
       "erc-4337",

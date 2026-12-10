@@ -4,11 +4,29 @@
     "name": "Algorithmic Stablecoin Pattern",
     "category": "DeFi Stablecoin",
     "description": "Capital-efficient stablecoins using algorithmic supply adjustments. Dual token model (stable + volatile).",
-    "when_to_use": "Experimental stablecoins, capital efficiency prioritized over safety",
-    "benefits": "Capital efficient, no collateral needed, scalable",
-    "drawbacks": "Death spiral risk (UST/LUNA), complex mechanisms, stability challenges",
-    "use_cases": "Seigniorage shares, rebase tokens (high risk - see UST collapse)",
     "complexity": "Very High",
+    "when_to_use": [
+      "Experimental stablecoins, capital efficiency prioritized over safety",
+      "Experimental stablecoins",
+      "capital efficiency prioritized over safety"
+    ],
+    "benefits": [
+      "Capital efficient, no collateral needed, scalable",
+      "Capital efficient",
+      "no collateral needed",
+      "scalable"
+    ],
+    "drawbacks": [
+      "Death spiral risk (UST/LUNA), complex mechanisms, stability challenges",
+      "Death spiral risk (UST/LUNA)",
+      "complex mechanisms",
+      "stability challenges"
+    ],
+    "use_cases": [
+      "Seigniorage shares, rebase tokens (high risk - see UST collapse)",
+      "Seigniorage shares",
+      "rebase tokens (high risk - see UST collapse)"
+    ],
     "tags": [
       "defi",
       "stablecoin",

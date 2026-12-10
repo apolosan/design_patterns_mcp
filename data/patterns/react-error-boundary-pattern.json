@@ -4,11 +4,32 @@
     "name": "Error Boundary Pattern",
     "category": "React Error Handling",
     "description": "Catch and handle React component errors gracefully with error boundaries.",
-    "when_to_use": "Production apps, error handling, fallback UI, error logging",
-    "benefits": "Prevents app crashes, better UX, error tracking integration",
-    "drawbacks": "Class component required (until React 19), does not catch event handler errors",
-    "use_cases": "Component errors, async errors, API failures, graceful degradation",
     "complexity": "Low",
+    "when_to_use": [
+      "Production apps, error handling, fallback UI, error logging",
+      "Production apps",
+      "error handling",
+      "fallback UI",
+      "error logging"
+    ],
+    "benefits": [
+      "Prevents app crashes, better UX, error tracking integration",
+      "Prevents app crashes",
+      "better UX",
+      "error tracking integration"
+    ],
+    "drawbacks": [
+      "Class component required (until React 19), does not catch event handler errors",
+      "Class component required (until React 19)",
+      "does not catch event handler errors"
+    ],
+    "use_cases": [
+      "Component errors, async errors, API failures, graceful degradation",
+      "Component errors",
+      "async errors",
+      "API failures",
+      "graceful degradation"
+    ],
     "tags": [
       "react",
       "error-handling",

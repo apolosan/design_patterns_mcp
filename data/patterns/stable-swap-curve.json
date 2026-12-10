@@ -4,11 +4,30 @@
     "name": "Stable Swap (Curve)",
     "category": "DeFi AMM",
     "description": "Low-slippage AMM for pegged assets using hybrid formula",
-    "when_to_use": "Stablecoin swaps, wrapped asset exchanges, correlated pairs",
-    "benefits": "Minimal slippage, efficient for pegged assets, low IL",
-    "drawbacks": "Only for correlated assets, complex math",
-    "use_cases": "USDC/USDT, wBTC/renBTC, stablecoin pools",
     "complexity": "High",
+    "when_to_use": [
+      "Stablecoin swaps, wrapped asset exchanges, correlated pairs",
+      "Stablecoin swaps",
+      "wrapped asset exchanges",
+      "correlated pairs"
+    ],
+    "benefits": [
+      "Minimal slippage, efficient for pegged assets, low IL",
+      "Minimal slippage",
+      "efficient for pegged assets",
+      "low IL"
+    ],
+    "drawbacks": [
+      "Only for correlated assets, complex math",
+      "Only for correlated assets",
+      "complex math"
+    ],
+    "use_cases": [
+      "USDC/USDT, wBTC/renBTC, stablecoin pools",
+      "USDC/USDT",
+      "wBTC/renBTC",
+      "stablecoin pools"
+    ],
     "tags": [
       "defi",
       "amm",

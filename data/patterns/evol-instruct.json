@@ -1,0 +1,50 @@
+[
+  {
+    "id": "evol-instruct",
+    "name": "Evol-Instruct",
+    "category": "AI/ML",
+    "complexity": "High",
+    "description": "Builds a custom instruction-tuning dataset for a task by evolving a few seed instructions into harder and more varied ones with an LLM, generating answers, filtering by evaluation, then post-training the model on the result.",
+    "when_to_use": [
+      "A pretrained model cannot do an enterprise-specific task",
+      "You have few examples but need a large varied training set",
+      "Prompting alone does not reach the required quality"
+    ],
+    "benefits": [
+      "Creates training data without manual labeling at scale",
+      "Increases difficulty and diversity of examples",
+      "Produces a model specialized for your task"
+    ],
+    "drawbacks": [
+      "Synthetic data can inherit teacher-model errors",
+      "Needs evaluation and filtering to avoid junk",
+      "Training and hosting cost"
+    ],
+    "use_cases": [
+      "Domain-specific assistants",
+      "Teaching a model a proprietary DSL",
+      "Improving instruction following for niche tasks"
+    ],
+    "tags": [
+      "llm",
+      "synthetic-data",
+      "instruction-tuning",
+      "fine-tuning"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 5, Pattern 16: Evol-Instruct",
+    "relationships": [
+      {
+        "targetPatternId": "fine-tuning-pattern",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "The final step is instruction tuning"
+      },
+      {
+        "targetPatternId": "llm-as-judge",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "An LLM judge filters generated examples"
+      }
+    ]
+  }
+]

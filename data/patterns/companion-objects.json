@@ -4,11 +4,19 @@
     "name": "Companion Objects Pattern",
     "category": "Creational",
     "description": "Static-like functionality within classes for factory methods, constants, and utilities",
-    "when_to_use": "Factory methods, constants, utility functions, singleton behavior",
-    "benefits": "Encapsulation, type safety, inheritance support, access to private members",
-    "drawbacks": "Singleton behavior, testing complexity, potential memory leaks",
-    "use_cases": "Factory patterns, constants, caching, serialization",
     "complexity": "Low",
+    "when_to_use": [
+      "Factory methods, constants, utility functions, singleton behavior"
+    ],
+    "benefits": [
+      "Encapsulation, type safety, inheritance support, access to private members"
+    ],
+    "drawbacks": [
+      "Singleton behavior, testing complexity, potential memory leaks"
+    ],
+    "use_cases": [
+      "Factory patterns, constants, caching, serialization"
+    ],
     "tags": [
       "kotlin",
       "factory",

@@ -4,11 +4,27 @@
     "name": "Resource Pooling",
     "category": "Performance",
     "description": "Maintains pool of reusable resources to reduce allocation and initialization overhead",
-    "when_to_use": "Expensive resource creation\nResource reuse\nPerformance optimization",
-    "benefits": "Reduced overhead\nResource reuse\nPredictable performance",
-    "drawbacks": "Pool management\nResource leaks\nMemory overhead",
-    "use_cases": "Thread pools\nMemory pools\nSocket pools",
     "complexity": "Medium",
+    "when_to_use": [
+      "Expensive resource creation",
+      "Resource reuse",
+      "Performance optimization"
+    ],
+    "benefits": [
+      "Reduced overhead",
+      "Resource reuse",
+      "Predictable performance"
+    ],
+    "drawbacks": [
+      "Pool management",
+      "Resource leaks",
+      "Memory overhead"
+    ],
+    "use_cases": [
+      "Thread pools",
+      "Memory pools",
+      "Socket pools"
+    ],
     "tags": [
       "performance",
       "pooling",

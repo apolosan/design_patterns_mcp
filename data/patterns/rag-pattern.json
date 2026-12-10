@@ -4,11 +4,29 @@
     "name": "Retrieval-Augmented Generation (RAG)",
     "category": "AI/ML",
     "description": "Combines retrieval with generation for improved responses using external knowledge",
-    "when_to_use": "Need accurate factual responses\nReduce hallucinations\nDomain-specific knowledge",
-    "benefits": "Improved accuracy\nFactual responses\nUp-to-date information\nReduced hallucinations",
-    "drawbacks": "Complex implementation\nVector database required\nLatency overhead",
-    "use_cases": "Chatbots\nQ&A systems\nContent generation\nDocumentation assistance",
     "complexity": "High",
+    "when_to_use": [
+      "Need accurate factual responses",
+      "Reduce hallucinations",
+      "Domain-specific knowledge"
+    ],
+    "benefits": [
+      "Improved accuracy",
+      "Factual responses",
+      "Up-to-date information",
+      "Reduced hallucinations"
+    ],
+    "drawbacks": [
+      "Complex implementation",
+      "Vector database required",
+      "Latency overhead"
+    ],
+    "use_cases": [
+      "Chatbots",
+      "Q&A systems",
+      "Content generation",
+      "Documentation assistance"
+    ],
     "tags": [
       "rag",
       "retrieval",

@@ -4,11 +4,31 @@
     "name": "CCIP Cross-Chain Messaging",
     "category": "Cross-Chain",
     "description": "Chainlink CCIP for arbitrary cross-chain message passing and token transfers.",
-    "when_to_use": "Multi-chain dApps, cross-chain function calls, oracle-backed bridges",
-    "benefits": "Oracle security, programmable tokens, arbitrary messages",
-    "drawbacks": "Centralization (oracles), fees, limited chain support",
-    "use_cases": "Cross-chain lending, multi-chain NFTs, composable protocols",
     "complexity": "Medium",
+    "when_to_use": [
+      "Multi-chain dApps, cross-chain function calls, oracle-backed bridges",
+      "Multi-chain dApps",
+      "cross-chain function calls",
+      "oracle-backed bridges"
+    ],
+    "benefits": [
+      "Oracle security, programmable tokens, arbitrary messages",
+      "Oracle security",
+      "programmable tokens",
+      "arbitrary messages"
+    ],
+    "drawbacks": [
+      "Centralization (oracles), fees, limited chain support",
+      "Centralization (oracles)",
+      "fees",
+      "limited chain support"
+    ],
+    "use_cases": [
+      "Cross-chain lending, multi-chain NFTs, composable protocols",
+      "Cross-chain lending",
+      "multi-chain NFTs",
+      "composable protocols"
+    ],
     "tags": [
       "cross-chain",
       "ccip",

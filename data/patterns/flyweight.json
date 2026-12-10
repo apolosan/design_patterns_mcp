@@ -4,11 +4,26 @@
     "name": "Flyweight",
     "category": "Structural",
     "description": "Shares objects efficiently to support large numbers of fine-grained objects",
-    "when_to_use": "Large number of objects\nMemory constraints\nShared state",
-    "benefits": "Memory efficiency\nPerformance improvement\nShared state management",
-    "drawbacks": "Runtime costs\nComplexity",
-    "use_cases": "Text editors\nGame particle systems\nString interning",
     "complexity": "High",
+    "when_to_use": [
+      "Large number of objects",
+      "Memory constraints",
+      "Shared state"
+    ],
+    "benefits": [
+      "Memory efficiency",
+      "Performance improvement",
+      "Shared state management"
+    ],
+    "drawbacks": [
+      "Runtime costs",
+      "Complexity"
+    ],
+    "use_cases": [
+      "Text editors",
+      "Game particle systems",
+      "String interning"
+    ],
     "tags": [
       "structural",
       "optimization",

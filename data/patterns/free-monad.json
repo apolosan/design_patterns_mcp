@@ -4,11 +4,28 @@
     "name": "Free Monad Pattern",
     "category": "Functional",
     "description": "Separates program structure from interpretation for flexibility",
-    "when_to_use": "DSL creation\nTestability\nInterpreter patterns",
-    "benefits": "Separation of concerns\nTestability\nFlexibility\nComposability",
-    "drawbacks": "High complexity\nPerformance overhead\nAbstract concepts",
-    "use_cases": "DSL interpreters\nTesting frameworks\nCommand patterns",
     "complexity": "High",
+    "when_to_use": [
+      "DSL creation",
+      "Testability",
+      "Interpreter patterns"
+    ],
+    "benefits": [
+      "Separation of concerns",
+      "Testability",
+      "Flexibility",
+      "Composability"
+    ],
+    "drawbacks": [
+      "High complexity",
+      "Performance overhead",
+      "Abstract concepts"
+    ],
+    "use_cases": [
+      "DSL interpreters",
+      "Testing frameworks",
+      "Command patterns"
+    ],
     "tags": [
       "functional",
       "monad",

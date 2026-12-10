@@ -4,11 +4,31 @@
     "name": "OAuth 2.0 Authorization Patterns",
     "category": "Security",
     "description": "Implements secure delegated authorization using OAuth 2.0 flows for different client types",
-    "when_to_use": "Third-party access\nAPI authorization\nSingle sign-on\nMobile applications",
-    "benefits": "Delegated authorization\nUser consent\nScope-based access\nToken revocation",
-    "drawbacks": "Flow complexity\nToken management\nSecurity misconfigurations\nPKCE requirements",
-    "use_cases": "Social login\nAPI access delegation\nService-to-service auth\nMobile app authorization",
     "complexity": "Medium",
+    "when_to_use": [
+      "Third-party access",
+      "API authorization",
+      "Single sign-on",
+      "Mobile applications"
+    ],
+    "benefits": [
+      "Delegated authorization",
+      "User consent",
+      "Scope-based access",
+      "Token revocation"
+    ],
+    "drawbacks": [
+      "Flow complexity",
+      "Token management",
+      "Security misconfigurations",
+      "PKCE requirements"
+    ],
+    "use_cases": [
+      "Social login",
+      "API access delegation",
+      "Service-to-service auth",
+      "Mobile app authorization"
+    ],
     "tags": [
       "security",
       "oauth",

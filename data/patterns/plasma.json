@@ -4,11 +4,31 @@
     "name": "Plasma",
     "category": "Layer 2 Scaling",
     "description": "Hierarchical side-chains with fraud proofs and mass exit mechanisms.",
-    "when_to_use": "Payment channels, simple token transfers, predictable state transitions",
-    "benefits": "High throughput, low fees, Ethereum security fallback",
-    "drawbacks": "Mass exit challenges, limited smart contract support, data availability",
-    "use_cases": "OMG Network (legacy), Polygon Plasma, payment networks",
     "complexity": "High",
+    "when_to_use": [
+      "Payment channels, simple token transfers, predictable state transitions",
+      "Payment channels",
+      "simple token transfers",
+      "predictable state transitions"
+    ],
+    "benefits": [
+      "High throughput, low fees, Ethereum security fallback",
+      "High throughput",
+      "low fees",
+      "Ethereum security fallback"
+    ],
+    "drawbacks": [
+      "Mass exit challenges, limited smart contract support, data availability",
+      "Mass exit challenges",
+      "limited smart contract support",
+      "data availability"
+    ],
+    "use_cases": [
+      "OMG Network (legacy), Polygon Plasma, payment networks",
+      "OMG Network (legacy)",
+      "Polygon Plasma",
+      "payment networks"
+    ],
     "tags": [
       "layer2",
       "plasma",

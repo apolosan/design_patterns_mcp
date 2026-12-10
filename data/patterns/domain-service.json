@@ -4,11 +4,27 @@
     "name": "Domain Service",
     "category": "Domain-Driven Design",
     "description": "Operation that doesn't naturally belong to any entity or value object",
-    "when_to_use": "Cross-entity operations\nComplex calculations\nDomain logic",
-    "benefits": "Clear responsibility\nDomain logic encapsulation\nReusability",
-    "drawbacks": "Service proliferation\nAnemic domain risk\nDependency complexity",
-    "use_cases": "Complex calculations\nMulti-entity operations\nExternal integrations",
     "complexity": "Medium",
+    "when_to_use": [
+      "Cross-entity operations",
+      "Complex calculations",
+      "Domain logic"
+    ],
+    "benefits": [
+      "Clear responsibility",
+      "Domain logic encapsulation",
+      "Reusability"
+    ],
+    "drawbacks": [
+      "Service proliferation",
+      "Anemic domain risk",
+      "Dependency complexity"
+    ],
+    "use_cases": [
+      "Complex calculations",
+      "Multi-entity operations",
+      "External integrations"
+    ],
     "tags": [
       "ddd",
       "tactical",

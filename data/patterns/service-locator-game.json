@@ -4,11 +4,27 @@
     "name": "Service Locator (Game)",
     "category": "Game Development",
     "description": "Provides global access to services without coupling to their concrete classes",
-    "when_to_use": "Service access\nDependency management\nSystem communication",
-    "benefits": "Service abstraction\nGlobal access\nFlexible implementation",
-    "drawbacks": "Hidden dependencies\nTesting difficulties\nService management",
-    "use_cases": "Audio systems\nRendering services\nInput managers",
     "complexity": "Medium",
+    "when_to_use": [
+      "Service access",
+      "Dependency management",
+      "System communication"
+    ],
+    "benefits": [
+      "Service abstraction",
+      "Global access",
+      "Flexible implementation"
+    ],
+    "drawbacks": [
+      "Hidden dependencies",
+      "Testing difficulties",
+      "Service management"
+    ],
+    "use_cases": [
+      "Audio systems",
+      "Rendering services",
+      "Input managers"
+    ],
     "tags": [
       "game",
       "service",

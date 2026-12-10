@@ -1,0 +1,43 @@
+[
+  {
+    "id": "self-service-infrastructure",
+    "name": "Self-Service Infrastructure Platform",
+    "category": "Architectural",
+    "description": "A platform that lets domain teams provision and operate the infrastructure they need on demand through APIs and templates, without filing tickets to a central team.",
+    "complexity": "High",
+    "when_to_use": [
+      "Many autonomous teams need the same infrastructure building blocks",
+      "Central teams are a delivery bottleneck",
+      "Data mesh or platform-engineering initiatives"
+    ],
+    "benefits": [
+      "Faster team autonomy",
+      "Consistent, governed defaults",
+      "Less central toil"
+    ],
+    "drawbacks": [
+      "Significant platform investment",
+      "Needs product-minded platform team",
+      "Abstractions can leak or lag"
+    ],
+    "use_cases": [
+      "Data mesh platforms",
+      "Internal developer platforms",
+      "Standardised environment provisioning"
+    ],
+    "tags": [
+      "platform-engineering",
+      "self-service",
+      "data-mesh",
+      "automation"
+    ],
+    "relationships": [
+      {
+        "targetPatternId": "data-mesh",
+        "type": "enables",
+        "strength": 0.7,
+        "description": "Data mesh requires a self-serve infrastructure platform"
+      }
+    ]
+  }
+]

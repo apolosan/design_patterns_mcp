@@ -2,13 +2,33 @@
   {
     "id": "space-based-architecture",
     "name": "Space-Based Architecture",
-    "category": "Architecture",
+    "category": "Architectural",
     "description": "Uses shared memory grids for high performance and scalability by eliminating database bottlenecks",
-    "when_to_use": "High-performance requirements\nLow-latency systems\nAggressive caching needs\nScalable state management",
-    "benefits": "Extremely low latency\nHorizontal scalability\nNo database bottleneck\nIn-memory processing",
-    "drawbacks": "Cost of memory\nData volatility\nComplexity in persistence\nLimited data size",
-    "use_cases": "Real-time analytics\nGaming servers\nFinancial trading\nHigh-traffic web applications",
     "complexity": "High",
+    "when_to_use": [
+      "High-performance requirements",
+      "Low-latency systems",
+      "Aggressive caching needs",
+      "Scalable state management"
+    ],
+    "benefits": [
+      "Extremely low latency",
+      "Horizontal scalability",
+      "No database bottleneck",
+      "In-memory processing"
+    ],
+    "drawbacks": [
+      "Cost of memory",
+      "Data volatility",
+      "Complexity in persistence",
+      "Limited data size"
+    ],
+    "use_cases": [
+      "Real-time analytics",
+      "Gaming servers",
+      "Financial trading",
+      "High-traffic web applications"
+    ],
     "tags": [
       "architecture",
       "space-based",

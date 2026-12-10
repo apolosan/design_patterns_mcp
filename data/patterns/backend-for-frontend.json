@@ -4,11 +4,28 @@
     "name": "Backend for Frontend (BFF)",
     "category": "Microservices",
     "description": "Separate API gateway for each type of client application",
-    "when_to_use": "Different client needs\nClient optimization\nTeam ownership",
-    "benefits": "Client optimization\nTeam autonomy\nTailored APIs\nIndependent deployment",
-    "drawbacks": "Code duplication\nMultiple backends\nCoordination complexity",
-    "use_cases": "Mobile vs web apps\nPartner APIs\nClient-specific backends",
     "complexity": "Medium",
+    "when_to_use": [
+      "Different client needs",
+      "Client optimization",
+      "Team ownership"
+    ],
+    "benefits": [
+      "Client optimization",
+      "Team autonomy",
+      "Tailored APIs",
+      "Independent deployment"
+    ],
+    "drawbacks": [
+      "Code duplication",
+      "Multiple backends",
+      "Coordination complexity"
+    ],
+    "use_cases": [
+      "Mobile vs web apps",
+      "Partner APIs",
+      "Client-specific backends"
+    ],
     "tags": [
       "microservices",
       "frontend",

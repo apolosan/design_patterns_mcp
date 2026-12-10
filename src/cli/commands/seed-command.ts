@@ -13,7 +13,9 @@ export class SeedCommand extends BaseCLICommand {
   readonly name = 'seed';
   readonly description = 'Seeds the database with pattern data from JSON files';
 
-  protected async run(_args?: string[]): Promise<void> {
+  protected async run(args?: string[]): Promise<void> {
+    // --force reaplica os arquivos sobre patterns já existentes (INSERT OR REPLACE por id).
+    const force = (args ?? process.argv.slice(2)).includes('--force');
     const dbManager = getDatabaseManager();
     const patternStorage = getPatternStorageService();
 
@@ -21,7 +23,7 @@ export class SeedCommand extends BaseCLICommand {
     const seederConfig = {
       patternsPath: './data/patterns',
       batchSize: 50,
-      skipExisting: true,
+      skipExisting: !force,
     };
 
     const patternSeeder = new PatternSeeder(dbManager, seederConfig);

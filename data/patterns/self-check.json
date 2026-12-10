@@ -1,0 +1,50 @@
+[
+  {
+    "id": "self-check",
+    "name": "Self-Check",
+    "category": "AI/ML",
+    "complexity": "Medium",
+    "description": "Uses the token probabilities the model returns to estimate how confident each part of an answer is, and flags or rechecks low-confidence tokens or answers before they reach the user.",
+    "when_to_use": [
+      "The API exposes token log probabilities",
+      "You need a cheap signal of possible hallucination",
+      "Not every answer needs human review"
+    ],
+    "benefits": [
+      "No extra model call to get a confidence signal",
+      "Pinpoints uncertain spans",
+      "Can trigger fallback or review"
+    ],
+    "drawbacks": [
+      "Probabilities are not calibrated truth",
+      "Not available from every provider",
+      "Confident answers can still be wrong"
+    ],
+    "use_cases": [
+      "Flagging uncertain extracted values",
+      "Routing low-confidence answers to humans",
+      "Triggering a second retrieval"
+    ],
+    "tags": [
+      "llm",
+      "logprobs",
+      "confidence",
+      "hallucination"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 9, Pattern 31: Self-Check",
+    "relationships": [
+      {
+        "targetPatternId": "guardrails-safety-patterns",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Low confidence can trigger a guardrail response"
+      },
+      {
+        "targetPatternId": "reflection-pattern",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Reflection reviews content with a model; self-check uses probabilities"
+      }
+    ]
+  }
+]

@@ -4,11 +4,27 @@
     "name": "Spatial Partitioning",
     "category": "Game Development",
     "description": "Divides game world into regions to optimize collision detection and rendering",
-    "when_to_use": "Large game worlds\nCollision detection\nRendering optimization",
-    "benefits": "Performance improvement\nScalability\nEfficient queries",
-    "drawbacks": "Implementation complexity\nMemory overhead\nDynamic object handling",
-    "use_cases": "Collision detection\nCulling systems\nNeighbor finding",
     "complexity": "High",
+    "when_to_use": [
+      "Large game worlds",
+      "Collision detection",
+      "Rendering optimization"
+    ],
+    "benefits": [
+      "Performance improvement",
+      "Scalability",
+      "Efficient queries"
+    ],
+    "drawbacks": [
+      "Implementation complexity",
+      "Memory overhead",
+      "Dynamic object handling"
+    ],
+    "use_cases": [
+      "Collision detection",
+      "Culling systems",
+      "Neighbor finding"
+    ],
     "tags": [
       "game",
       "spatial",

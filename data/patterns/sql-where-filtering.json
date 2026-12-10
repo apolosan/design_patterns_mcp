@@ -4,11 +4,36 @@
     "name": "WHERE Clause Filtering Pattern",
     "category": "Data Query",
     "description": "Reduces dataset size by filtering rows using WHERE clause predicates. This fundamental SQL pattern improves query performance by eliminating unnecessary data early in query execution, reducing memory usage and processing time.",
-    "when_to_use": "[\"Need to reduce result set size\",\"Filter data based on specific conditions\",\"Improve query performance\",\"Retrieve only relevant records\",\"Combine multiple filter criteria with AND/OR\"]",
-    "benefits": "[\"Reduces data transfer and memory usage\",\"Improves query performance\",\"Decreases processing time\",\"Enables precise data retrieval\",\"Can leverage indexes for optimization\",\"Reduces network bandwidth\"]",
-    "drawbacks": "[\"Complex WHERE clauses can be hard to maintain\",\"Improper indexing leads to full table scans\",\"OR conditions may prevent index usage\",\"Function calls on columns prevent index usage\"]",
-    "use_cases": "[\"Filtering by date ranges\",\"Searching by specific attributes\",\"Excluding deleted or inactive records\",\"Filtering by user permissions\",\"Combining multiple search criteria\",\"Pagination queries\"]",
     "complexity": "Low",
+    "when_to_use": [
+      "Need to reduce result set size",
+      "Filter data based on specific conditions",
+      "Improve query performance",
+      "Retrieve only relevant records",
+      "Combine multiple filter criteria with AND/OR"
+    ],
+    "benefits": [
+      "Reduces data transfer and memory usage",
+      "Improves query performance",
+      "Decreases processing time",
+      "Enables precise data retrieval",
+      "Can leverage indexes for optimization",
+      "Reduces network bandwidth"
+    ],
+    "drawbacks": [
+      "Complex WHERE clauses can be hard to maintain",
+      "Improper indexing leads to full table scans",
+      "OR conditions may prevent index usage",
+      "Function calls on columns prevent index usage"
+    ],
+    "use_cases": [
+      "Filtering by date ranges",
+      "Searching by specific attributes",
+      "Excluding deleted or inactive records",
+      "Filtering by user permissions",
+      "Combining multiple search criteria",
+      "Pagination queries"
+    ],
     "tags": [
       "sql",
       "filtering",

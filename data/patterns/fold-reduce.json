@@ -4,11 +4,28 @@
     "name": "Fold/Reduce Pattern",
     "category": "Functional",
     "description": "Reduces collection to single value using accumulator function",
-    "when_to_use": "Collection processing\nAggregation\nTransformation",
-    "benefits": "Single pass processing\nMemory efficient\nFlexible\nComposable",
-    "drawbacks": "Sequential processing\nAccumulator management\nComplexity",
-    "use_cases": "Sum calculations\nString building\nObject transformation",
     "complexity": "Medium",
+    "when_to_use": [
+      "Collection processing",
+      "Aggregation",
+      "Transformation"
+    ],
+    "benefits": [
+      "Single pass processing",
+      "Memory efficient",
+      "Flexible",
+      "Composable"
+    ],
+    "drawbacks": [
+      "Sequential processing",
+      "Accumulator management",
+      "Complexity"
+    ],
+    "use_cases": [
+      "Sum calculations",
+      "String building",
+      "Object transformation"
+    ],
     "tags": [
       "functional",
       "reduction",

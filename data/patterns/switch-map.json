@@ -4,11 +4,27 @@
     "name": "SwitchMap Pattern",
     "category": "Reactive",
     "description": "Projects emissions to inner observables and switches to new ones",
-    "when_to_use": "Switching contexts\nCanceling previous\nLatest results",
-    "benefits": "Automatic cancellation\nLatest results\nMemory efficiency",
-    "drawbacks": "Lost emissions\nComplexity\nRace conditions",
-    "use_cases": "Search autocomplete\nNavigation\nData fetching",
     "complexity": "High",
+    "when_to_use": [
+      "Switching contexts",
+      "Canceling previous",
+      "Latest results"
+    ],
+    "benefits": [
+      "Automatic cancellation",
+      "Latest results",
+      "Memory efficiency"
+    ],
+    "drawbacks": [
+      "Lost emissions",
+      "Complexity",
+      "Race conditions"
+    ],
+    "use_cases": [
+      "Search autocomplete",
+      "Navigation",
+      "Data fetching"
+    ],
     "tags": [
       "reactive",
       "switch",

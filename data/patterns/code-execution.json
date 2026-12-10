@@ -1,0 +1,57 @@
+[
+  {
+    "id": "code-execution",
+    "name": "Code Execution",
+    "category": "AI/ML",
+    "complexity": "Medium",
+    "description": "Has the model write code in a domain-specific language (SQL, plotting code, config) and runs it in a sandbox against an existing system, returning the real result instead of asking the model to compute or format it.",
+    "when_to_use": [
+      "An existing system already performs the task and is driven by a DSL",
+      "The model is good at generating that language",
+      "Results must be exact, such as calculations or charts"
+    ],
+    "benefits": [
+      "Reuses reliable existing software",
+      "Exact results instead of model arithmetic",
+      "Output can be validated before execution"
+    ],
+    "drawbacks": [
+      "Executing generated code is a security risk without a sandbox",
+      "Generated code may be wrong or expensive",
+      "Needs error feedback loops"
+    ],
+    "use_cases": [
+      "Text-to-SQL analytics",
+      "Generating charts from data",
+      "Spreadsheet or config automation"
+    ],
+    "tags": [
+      "llm",
+      "code-generation",
+      "sandbox",
+      "dsl",
+      "agents"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 7, Pattern 22: Code Execution",
+    "relationships": [
+      {
+        "targetPatternId": "tool-use-pattern",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Code execution is a tool the model uses through generated code"
+      },
+      {
+        "targetPatternId": "grammar",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "A grammar can keep the generated DSL syntactically valid"
+      },
+      {
+        "targetPatternId": "subclass-sandbox",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Both isolate behavior; here the sandbox isolates untrusted generated code"
+      }
+    ]
+  }
+]

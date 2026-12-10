@@ -4,11 +4,29 @@
     "name": "ve-Tokenomics (Vote-Escrowed)",
     "category": "DeFi Tokenomics",
     "description": "Lock tokens for voting power that decays over time (Curve model)",
-    "when_to_use": "DeFi governance, long-term holder incentives",
-    "benefits": "Incentivizes locking, reduces sell pressure, long-term alignment",
-    "drawbacks": "Illiquid during lock, complex mechanisms",
-    "use_cases": "veCRV, veBAL, protocol governance with time commitment",
     "complexity": "High",
+    "when_to_use": [
+      "DeFi governance, long-term holder incentives",
+      "DeFi governance",
+      "long-term holder incentives"
+    ],
+    "benefits": [
+      "Incentivizes locking, reduces sell pressure, long-term alignment",
+      "Incentivizes locking",
+      "reduces sell pressure",
+      "long-term alignment"
+    ],
+    "drawbacks": [
+      "Illiquid during lock, complex mechanisms",
+      "Illiquid during lock",
+      "complex mechanisms"
+    ],
+    "use_cases": [
+      "veCRV, veBAL, protocol governance with time commitment",
+      "veCRV",
+      "veBAL",
+      "protocol governance with time commitment"
+    ],
     "tags": [
       "defi",
       "tokenomics",

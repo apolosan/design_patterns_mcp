@@ -4,11 +4,31 @@
     "name": "Witness Pattern",
     "category": "Functional",
     "description": "Uses types to represent and enforce business constraints at compile-time",
-    "when_to_use": "Compile-time validation\nDomain modeling\nBusiness rules enforcement\nType-level constraints",
-    "benefits": "Compile-time safety\nDomain correctness\nNo runtime errors\nSelf-documenting constraints",
-    "drawbacks": "Complexity\nLearning curve\nCompilation overhead\nType system limits",
-    "use_cases": "Validated domains\nBusiness rules\nAPI contracts\nState machines",
     "complexity": "High",
+    "when_to_use": [
+      "Compile-time validation",
+      "Domain modeling",
+      "Business rules enforcement",
+      "Type-level constraints"
+    ],
+    "benefits": [
+      "Compile-time safety",
+      "Domain correctness",
+      "No runtime errors",
+      "Self-documenting constraints"
+    ],
+    "drawbacks": [
+      "Complexity",
+      "Learning curve",
+      "Compilation overhead",
+      "Type system limits"
+    ],
+    "use_cases": [
+      "Validated domains",
+      "Business rules",
+      "API contracts",
+      "State machines"
+    ],
     "tags": [
       "functional",
       "type-system",
@@ -23,12 +43,12 @@
     },
     "relationships": [
       {
-        "target_pattern_id": "state-machine-pattern",
+        "target_pattern_id": "state-machine-pattern-typed",
         "type": "uses",
         "description": "Witness pattern often used to model state machine transitions"
       },
       {
-        "target_pattern_id": "result-type",
+        "target_pattern_id": "result-type-pattern",
         "type": "complements",
         "description": "Witness for valid values, Result for error handling"
       }

@@ -4,11 +4,28 @@
     "name": "On-Chain Royalty Enforcement",
     "category": "NFT",
     "description": "Enforceable royalties via transfer restrictions",
-    "when_to_use": "Creator-focused projects, marketplace control",
-    "benefits": "Cannot be bypassed, guaranteed creator revenue",
-    "drawbacks": "Restricts transferability, reduces liquidity, centralization",
-    "use_cases": "Royalty guarantees, approved marketplaces only",
     "complexity": "Medium",
+    "when_to_use": [
+      "Creator-focused projects, marketplace control",
+      "Creator-focused projects",
+      "marketplace control"
+    ],
+    "benefits": [
+      "Cannot be bypassed, guaranteed creator revenue",
+      "Cannot be bypassed",
+      "guaranteed creator revenue"
+    ],
+    "drawbacks": [
+      "Restricts transferability, reduces liquidity, centralization",
+      "Restricts transferability",
+      "reduces liquidity",
+      "centralization"
+    ],
+    "use_cases": [
+      "Royalty guarantees, approved marketplaces only",
+      "Royalty guarantees",
+      "approved marketplaces only"
+    ],
     "tags": [
       "nft",
       "royalty",

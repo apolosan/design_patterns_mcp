@@ -4,11 +4,28 @@
     "name": "Model-View-ViewModel",
     "category": "Architectural",
     "description": "Uses data binding to connect view with view model",
-    "when_to_use": "Data binding support\nRich UI applications\nDeclarative UI",
-    "benefits": "Data binding\nTestability\nView independence\nRich UI support",
-    "drawbacks": "Complex debugging\nMemory leaks risk\nFramework dependency",
-    "use_cases": "WPF applications\nAngular/Vue apps\nMobile applications",
     "complexity": "Medium",
+    "when_to_use": [
+      "Data binding support",
+      "Rich UI applications",
+      "Declarative UI"
+    ],
+    "benefits": [
+      "Data binding",
+      "Testability",
+      "View independence",
+      "Rich UI support"
+    ],
+    "drawbacks": [
+      "Complex debugging",
+      "Memory leaks risk",
+      "Framework dependency"
+    ],
+    "use_cases": [
+      "WPF applications",
+      "Angular/Vue apps",
+      "Mobile applications"
+    ],
     "tags": [
       "data-binding",
       "ui",

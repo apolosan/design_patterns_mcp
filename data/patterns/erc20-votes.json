@@ -4,11 +4,30 @@
     "name": "Token-Weighted Voting (ERC-20Votes)",
     "category": "DAO Governance",
     "description": "1 token = 1 vote with snapshot mechanism. Prevents double voting via delegation.",
-    "when_to_use": "Standard DAO governance, token-holder voting",
-    "benefits": "Simple, Sybil-resistant, economically aligned, battle-tested",
-    "drawbacks": "Plutocratic (whale dominance), can be bought, governance attacks possible",
-    "use_cases": "Most governance tokens, protocol voting",
     "complexity": "Low",
+    "when_to_use": [
+      "Standard DAO governance, token-holder voting",
+      "Standard DAO governance",
+      "token-holder voting"
+    ],
+    "benefits": [
+      "Simple, Sybil-resistant, economically aligned, battle-tested",
+      "Simple",
+      "Sybil-resistant",
+      "economically aligned",
+      "battle-tested"
+    ],
+    "drawbacks": [
+      "Plutocratic (whale dominance), can be bought, governance attacks possible",
+      "Plutocratic (whale dominance)",
+      "can be bought",
+      "governance attacks possible"
+    ],
+    "use_cases": [
+      "Most governance tokens, protocol voting",
+      "Most governance tokens",
+      "protocol voting"
+    ],
     "tags": [
       "dao",
       "governance",

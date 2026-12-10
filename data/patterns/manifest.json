@@ -1,0 +1,51 @@
+[
+  {
+    "id": "manifest",
+    "name": "Manifest",
+    "category": "Data Storage",
+    "complexity": "Medium",
+    "description": "Records the list of files that make up a dataset in a manifest or commit log written by the producer, so readers fetch the file list from one place instead of repeatedly listing a slow object store.",
+    "when_to_use": [
+      "Object-store listings are slow or expensive for datasets with many files",
+      "Many readers consume the same dataset",
+      "Readers must see a consistent snapshot of the data"
+    ],
+    "benefits": [
+      "Reads avoid repeated listing calls",
+      "Gives consistent snapshots and atomic commits",
+      "Table formats (Delta, Iceberg, Hudi) implement it for you"
+    ],
+    "drawbacks": [
+      "The manifest must be kept in sync with the files",
+      "Manual manifests need an extra step and can go stale",
+      "Adds a metadata component to maintain and garbage-collect"
+    ],
+    "use_cases": [
+      "Delta Lake, Iceberg and Hudi commit logs",
+      "Sharing a Parquet dataset with several readers",
+      "Fan-out consumers of one data lake table"
+    ],
+    "tags": [
+      "manifest",
+      "metadata",
+      "object-store",
+      "table-format",
+      "listing"
+    ],
+    "source": "Konieczny, Data Engineering Design Patterns (O'Reilly), Chapter 8, Pattern: Manifest",
+    "relationships": [
+      {
+        "targetPatternId": "dataset-materializer",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Materialized datasets benefit from a manifest of their files"
+      },
+      {
+        "targetPatternId": "schema-migrator",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Table formats that keep manifests also track schema versions"
+      }
+    ]
+  }
+]

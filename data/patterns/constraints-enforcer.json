@@ -4,16 +4,28 @@
     "name": "Constraints Enforcer",
     "category": "Data Quality",
     "description": "The Constraints Enforcer applies data constraints to ensure quality.",
-    "when_to_use": "[\"Data validation\",\"Constraint enforcement\"]",
-    "benefits": "[\"Data validation\",\"Quality enforcement\"]",
-    "drawbacks": "[\"Constraint management\",\"Error handling\"]",
-    "use_cases": "[\"Data validation\",\"Quality checks\"]",
     "complexity": "Medium",
+    "when_to_use": [
+      "Data validation",
+      "Constraint enforcement"
+    ],
+    "benefits": [
+      "Data validation",
+      "Quality enforcement"
+    ],
+    "drawbacks": [
+      "Constraint management",
+      "Error handling"
+    ],
+    "use_cases": [
+      "Data validation",
+      "Quality checks"
+    ],
     "tags": [
-      "[\"data-quality\"",
-      "\"constraints\"",
-      "\"enforcer\"",
-      "\"data-engineering\"]"
+      "data-quality",
+      "constraints",
+      "enforcer",
+      "data-engineering"
     ]
   }
 ]

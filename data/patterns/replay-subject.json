@@ -4,11 +4,27 @@
     "name": "ReplaySubject Pattern",
     "category": "Reactive",
     "description": "Subject that buffers and replays last N values to new subscribers",
-    "when_to_use": "Event replay\nHistory tracking\nLate subscribers",
-    "benefits": "Event history\nLate subscriber support\nBuffer control",
-    "drawbacks": "Memory usage\nBuffer management\nPerformance impact",
-    "use_cases": "Event sourcing\nUndo/redo\nActivity logs",
     "complexity": "Medium",
+    "when_to_use": [
+      "Event replay",
+      "History tracking",
+      "Late subscribers"
+    ],
+    "benefits": [
+      "Event history",
+      "Late subscriber support",
+      "Buffer control"
+    ],
+    "drawbacks": [
+      "Memory usage",
+      "Buffer management",
+      "Performance impact"
+    ],
+    "use_cases": [
+      "Event sourcing",
+      "Undo/redo",
+      "Activity logs"
+    ],
     "tags": [
       "reactive",
       "replay",

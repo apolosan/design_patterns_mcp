@@ -4,11 +4,28 @@
     "name": "Agent Loop Pattern",
     "category": "AI/ML",
     "description": "Continuous cycle of observation, reasoning, action, and feedback",
-    "when_to_use": "Interactive environments\nContinuous learning\nAdaptive behavior",
-    "benefits": "Continuous improvement\nAdaptive behavior\nReal-time response\nLearning capability",
-    "drawbacks": "Resource intensive\nPotential loops\nComplexity",
-    "use_cases": "Autonomous agents\nGame AI\nRobotic control",
     "complexity": "High",
+    "when_to_use": [
+      "Interactive environments",
+      "Continuous learning",
+      "Adaptive behavior"
+    ],
+    "benefits": [
+      "Continuous improvement",
+      "Adaptive behavior",
+      "Real-time response",
+      "Learning capability"
+    ],
+    "drawbacks": [
+      "Resource intensive",
+      "Potential loops",
+      "Complexity"
+    ],
+    "use_cases": [
+      "Autonomous agents",
+      "Game AI",
+      "Robotic control"
+    ],
     "tags": [
       "agent",
       "loop",

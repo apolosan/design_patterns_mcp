@@ -4,11 +4,28 @@
     "name": "Message Router",
     "category": "Integration",
     "description": "Routes messages to different destinations based on content or rules",
-    "when_to_use": "Message routing\nConditional processing\nDynamic destinations",
-    "benefits": "Flexible routing\nDecoupling\nDynamic behavior\nContent-based decisions",
-    "drawbacks": "Routing complexity\nPerformance overhead\nSingle point of failure",
-    "use_cases": "Message brokers\nWorkflow systems\nContent-based routing",
     "complexity": "Medium",
+    "when_to_use": [
+      "Message routing",
+      "Conditional processing",
+      "Dynamic destinations"
+    ],
+    "benefits": [
+      "Flexible routing",
+      "Decoupling",
+      "Dynamic behavior",
+      "Content-based decisions"
+    ],
+    "drawbacks": [
+      "Routing complexity",
+      "Performance overhead",
+      "Single point of failure"
+    ],
+    "use_cases": [
+      "Message brokers",
+      "Workflow systems",
+      "Content-based routing"
+    ],
     "tags": [
       "integration",
       "messaging",

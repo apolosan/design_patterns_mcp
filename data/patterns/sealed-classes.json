@@ -4,11 +4,19 @@
     "name": "Sealed Classes Pattern",
     "category": "Behavioral",
     "description": "Exhaustive type hierarchies that restrict inheritance to a fixed set of subclasses",
-    "when_to_use": "State machines, error handling, algebraic data types, exhaustive type checking",
-    "benefits": "Type safety, exhaustive when expressions, pattern matching, compiler guarantees",
-    "drawbacks": "Inheritance limitations, compilation overhead, sealed modifier required",
-    "use_cases": "State management, result types, event handling, parsing results",
     "complexity": "Low",
+    "when_to_use": [
+      "State machines, error handling, algebraic data types, exhaustive type checking"
+    ],
+    "benefits": [
+      "Type safety, exhaustive when expressions, pattern matching, compiler guarantees"
+    ],
+    "drawbacks": [
+      "Inheritance limitations, compilation overhead, sealed modifier required"
+    ],
+    "use_cases": [
+      "State management, result types, event handling, parsing results"
+    ],
     "tags": [
       "kotlin",
       "type-safety",

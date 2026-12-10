@@ -4,11 +4,28 @@
     "name": "Onion Architecture",
     "category": "Architectural",
     "description": "Organizes code in concentric layers with domain at the center",
-    "when_to_use": "Domain-driven design\nComplex business rules\nLong-term evolution",
-    "benefits": "Domain focus\nDependency inversion\nTestability\nFlexibility",
-    "drawbacks": "Learning curve\nInitial complexity\nOver-engineering risk",
-    "use_cases": "Domain-rich applications\nBusiness-critical systems\nComplex workflows",
     "complexity": "High",
+    "when_to_use": [
+      "Domain-driven design",
+      "Complex business rules",
+      "Long-term evolution"
+    ],
+    "benefits": [
+      "Domain focus",
+      "Dependency inversion",
+      "Testability",
+      "Flexibility"
+    ],
+    "drawbacks": [
+      "Learning curve",
+      "Initial complexity",
+      "Over-engineering risk"
+    ],
+    "use_cases": [
+      "Domain-rich applications",
+      "Business-critical systems",
+      "Complex workflows"
+    ],
     "tags": [
       "domain-centric",
       "layers",

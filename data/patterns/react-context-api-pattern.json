@@ -4,11 +4,34 @@
     "name": "Context API Pattern",
     "category": "React State Management",
     "description": "Global state management without prop drilling. Built-in React solution for sharing data.",
-    "when_to_use": "Theme, auth, language, user settings, avoiding prop drilling",
-    "benefits": "Built-in, no dependencies, simple API, works with hooks",
-    "drawbacks": "Re-renders all consumers, not optimized for frequent updates",
-    "use_cases": "Global UI state, user preferences, feature flags, shared data",
     "complexity": "Low",
+    "when_to_use": [
+      "Theme, auth, language, user settings, avoiding prop drilling",
+      "Theme",
+      "auth",
+      "language",
+      "user settings",
+      "avoiding prop drilling"
+    ],
+    "benefits": [
+      "Built-in, no dependencies, simple API, works with hooks",
+      "Built-in",
+      "no dependencies",
+      "simple API",
+      "works with hooks"
+    ],
+    "drawbacks": [
+      "Re-renders all consumers, not optimized for frequent updates",
+      "Re-renders all consumers",
+      "not optimized for frequent updates"
+    ],
+    "use_cases": [
+      "Global UI state, user preferences, feature flags, shared data",
+      "Global UI state",
+      "user preferences",
+      "feature flags",
+      "shared data"
+    ],
     "tags": [
       "react",
       "context",

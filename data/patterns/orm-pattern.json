@@ -4,11 +4,27 @@
     "name": "Object-Relational Mapping (ORM)",
     "category": "Data Access",
     "description": "Technique for converting data between incompatible type systems in OOP languages and relational databases",
-    "when_to_use": "Object-oriented applications\nComplex domain models\nDatabase abstraction",
-    "benefits": "Object-oriented data access\nDatabase independence\nAutomatic mapping",
-    "drawbacks": "Performance overhead\nComplex queries\nLearning curve",
-    "use_cases": "Enterprise applications\nDomain-driven design\nRapid development",
     "complexity": "High",
+    "when_to_use": [
+      "Object-oriented applications",
+      "Complex domain models",
+      "Database abstraction"
+    ],
+    "benefits": [
+      "Object-oriented data access",
+      "Database independence",
+      "Automatic mapping"
+    ],
+    "drawbacks": [
+      "Performance overhead",
+      "Complex queries",
+      "Learning curve"
+    ],
+    "use_cases": [
+      "Enterprise applications",
+      "Domain-driven design",
+      "Rapid development"
+    ],
     "tags": [
       "data-access",
       "mapping",

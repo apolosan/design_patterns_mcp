@@ -4,11 +4,31 @@
     "name": "Result Type Pattern",
     "category": "Functional",
     "description": "Represents operations that can fail using discriminated unions for composable error handling",
-    "when_to_use": "Error handling without exceptions\nOperations that may fail\nFunctional error composition\nExplicit error handling",
-    "benefits": "No exceptions\nCompositional\nType-safe\nExplicit error handling",
-    "drawbacks": "Verbosity\nPattern matching required\nError propagation complexity\nLearning curve",
-    "use_cases": "Validation\nIO operations\nAPI calls\nDomain operations",
     "complexity": "Medium",
+    "when_to_use": [
+      "Error handling without exceptions",
+      "Operations that may fail",
+      "Functional error composition",
+      "Explicit error handling"
+    ],
+    "benefits": [
+      "No exceptions",
+      "Compositional",
+      "Type-safe",
+      "Explicit error handling"
+    ],
+    "drawbacks": [
+      "Verbosity",
+      "Pattern matching required",
+      "Error propagation complexity",
+      "Learning curve"
+    ],
+    "use_cases": [
+      "Validation",
+      "IO operations",
+      "API calls",
+      "Domain operations"
+    ],
     "tags": [
       "functional",
       "error-handling",
@@ -28,7 +48,7 @@
         "description": "Result type is similar to Either pattern"
       },
       {
-        "target_pattern_id": "option-pattern",
+        "target_pattern_id": "option-maybe",
         "type": "complements",
         "description": "Result for errors, Option for optional values"
       }

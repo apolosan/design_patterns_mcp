@@ -4,11 +4,29 @@
     "name": "Money Pattern",
     "category": "Enterprise",
     "description": "Represents monetary value with amount and currency",
-    "when_to_use": "Financial calculations\nCurrency handling\nPrecision requirements",
-    "benefits": "Precision\nCurrency handling\nType safety\nDomain clarity",
-    "drawbacks": "Complex operations\nConversion complexity\nPerformance overhead",
-    "use_cases": "Financial systems\nE-commerce\nAccounting\nBanking",
     "complexity": "Medium",
+    "when_to_use": [
+      "Financial calculations",
+      "Currency handling",
+      "Precision requirements"
+    ],
+    "benefits": [
+      "Precision",
+      "Currency handling",
+      "Type safety",
+      "Domain clarity"
+    ],
+    "drawbacks": [
+      "Complex operations",
+      "Conversion complexity",
+      "Performance overhead"
+    ],
+    "use_cases": [
+      "Financial systems",
+      "E-commerce",
+      "Accounting",
+      "Banking"
+    ],
     "tags": [
       "enterprise",
       "money",

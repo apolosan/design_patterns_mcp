@@ -1,0 +1,62 @@
+[
+  {
+    "id": "correctness-testing",
+    "name": "Correctness and Testing",
+    "category": "Development Principles",
+    "description": "Ensure code works as intended through comprehensive testing. Tests verify behavior but don't prove absence of bugs. Prioritize working, correct code over untested clever solutions.",
+    "complexity": "Medium",
+    "when_to_use": [
+      "Writing new features",
+      "Refactoring existing code",
+      "Fixing bugs",
+      "Integrating with external systems",
+      "Preparing for deployment"
+    ],
+    "benefits": [
+      "Confidence in code behavior",
+      "Early bug detection",
+      "Regression prevention",
+      "Documentation of expected behavior",
+      "Safer refactoring"
+    ],
+    "drawbacks": [
+      "Time investment in writing tests",
+      "False sense of security",
+      "Tests don't catch all bugs",
+      "Maintenance overhead",
+      "Can be skipped under time pressure"
+    ],
+    "use_cases": [
+      "Unit testing",
+      "Integration testing",
+      "End-to-end testing",
+      "Property-based testing",
+      "Test-driven development"
+    ],
+    "tags": [
+      "principle",
+      "testing",
+      "quality-assurance",
+      "correctness",
+      "reliability"
+    ],
+    "examples": {
+      "typescript": {
+        "description": "Comprehensive testing strategy",
+        "code": "// Unit tests for business logic\nimport { describe, it, expect, beforeEach } from 'vitest';\n\nclass Calculator {\n  add(a: number, b: number): number {\n    return a + b;\n  }\n  \n  divide(a: number, b: number): number {\n    if (b === 0) throw new Error('Division by zero');\n    return a / b;\n  }\n}\n\ndescribe('Calculator', () => {\n  let calculator: Calculator;\n  \n  beforeEach(() => {\n    calculator = new Calculator();\n  });\n  \n  describe('add', () => {\n    it('should add two positive numbers', () => {\n      expect(calculator.add(2, 3)).toBe(5);\n    });\n    \n    it('should handle negative numbers', () => {\n      expect(calculator.add(-2, 3)).toBe(1);\n    });\n    \n    it('should handle zero', () => {\n      expect(calculator.add(0, 5)).toBe(5);\n    });\n  });\n  \n  describe('divide', () => {\n    it('should divide two numbers', () => {\n      expect(calculator.divide(10, 2)).toBe(5);\n    });\n    \n    it('should throw error for division by zero', () => {\n      expect(() => calculator.divide(10, 0)).toThrow('Division by zero');\n    });\n  });\n});\n\n// Integration test for API endpoint\nimport request from 'supertest';\nimport app from './app';\n\ndescribe('POST /api/users', () => {\n  it('should create a user successfully', async () => {\n    const userData = {\n      name: 'John Doe',\n      email: 'john@example.com'\n    };\n    \n    const response = await request(app)\n      .post('/api/users')\n      .send(userData)\n      .expect(201);\n    \n    expect(response.body).toHaveProperty('id');\n    expect(response.body.name).toBe(userData.name);\n    expect(response.body.email).toBe(userData.email);\n  });\n  \n  it('should validate required fields', async () => {\n    const response = await request(app)\n      .post('/api/users')\n      .send({})\n      .expect(400);\n    \n    expect(response.body.errors).toContain('name is required');\n    expect(response.body.errors).toContain('email is required');\n  });\n});"
+      },
+      "python": {
+        "description": "Testing with pytest and property-based testing",
+        "code": "import pytest\nfrom hypothesis import given, strategies as st\n\nclass ShoppingCart:\n    def __init__(self):\n        self.items = []\n    \n    def add_item(self, name, price, quantity=1):\n        if price < 0:\n            raise ValueError(\"Price cannot be negative\")\n        if quantity < 1:\n            raise ValueError(\"Quantity must be positive\")\n        \n        self.items.append({\n            'name': name,\n            'price': price,\n            'quantity': quantity\n        })\n    \n    def get_total(self):\n        return sum(item['price'] * item['quantity'] for item in self.items)\n\n# Unit tests\nclass TestShoppingCart:\n    def setup_method(self):\n        self.cart = ShoppingCart()\n    \n    def test_add_valid_item(self):\n        self.cart.add_item('Apple', 1.50, 3)\n        assert len(self.cart.items) == 1\n        assert self.cart.get_total() == 4.50\n    \n    def test_add_item_negative_price_raises_error(self):\n        with pytest.raises(ValueError, match=\"Price cannot be negative\"):\n            self.cart.add_item('Apple', -1.50)\n    \n    def test_add_item_zero_quantity_raises_error(self):\n        with pytest.raises(ValueError, match=\"Quantity must be positive\"):\n            self.cart.add_item('Apple', 1.50, 0)\n    \n    def test_empty_cart_total_is_zero(self):\n        assert self.cart.get_total() == 0\n    \n    def test_multiple_items_total(self):\n        self.cart.add_item('Apple', 1.50, 2)\n        self.cart.add_item('Banana', 0.75, 4)\n        assert self.cart.get_total() == 4.50\n\n# Property-based tests (hypothesis)\nclass TestShoppingCartProperties:\n    @given(\n        st.lists(\n            st.tuples(\n                st.text(min_size=1),\n                st.floats(min_value=0, max_value=1000),\n                st.integers(min_value=1, max_value=100)\n            ),\n            min_size=0,\n            max_size=10\n        )\n    )\n    def test_total_is_always_non_negative(self, items):\n        cart = ShoppingCart()\n        for name, price, quantity in items:\n            cart.add_item(name, price, quantity)\n        \n        assert cart.get_total() >= 0\n    \n    @given(\n        st.text(min_size=1),\n        st.floats(min_value=0, max_value=1000),\n        st.integers(min_value=1, max_value=100),\n        st.integers(min_value=1, max_value=100)\n    )\n    def test_quantity_multiplication(self, name, price, quantity1, quantity2):\n        cart = ShoppingCart()\n        cart.add_item(name, price, quantity1)\n        cart.add_item(name, price, quantity2)\n        \n        expected_total = price * (quantity1 + quantity2)\n        assert abs(cart.get_total() - expected_total) < 0.01"
+      },
+      "java": {
+        "description": "Testing with JUnit and Mockito",
+        "code": "import org.junit.jupiter.api.*;\nimport org.mockito.*;\nimport static org.junit.jupiter.api.Assertions.*;\n\npublic class UserServiceTest {\n    @Mock\n    private UserRepository userRepository;\n    \n    @Mock\n    private EmailService emailService;\n    \n    private UserService userService;\n    \n    @BeforeEach\n    void setUp() {\n        MockitoAnnotations.openMocks(this);\n        userService = new UserService(userRepository, emailService);\n    }\n    \n    @Test\n    void shouldCreateUserSuccessfully() {\n        // Arrange\n        User user = new User(\"John\", \"john@example.com\");\n        when(userRepository.save(any(User.class))).thenReturn(user);\n        \n        // Act\n        User createdUser = userService.createUser(user);\n        \n        // Assert\n        assertNotNull(createdUser);\n        assertEquals(\"John\", createdUser.getName());\n        verify(emailService).sendWelcomeEmail(user);\n    }\n    \n    @Test\n    void shouldThrowExceptionForInvalidEmail() {\n        // Arrange\n        User invalidUser = new User(\"John\", \"invalid-email\");\n        \n        // Act & Assert\n        assertThrows(ValidationException.class, () -> \n            userService.createUser(invalidUser));\n        \n        verify(userRepository, never()).save(any(User.class));\n        verify(emailService, never()).sendWelcomeEmail(any(User.class));\n    }\n    \n    @ParameterizedTest\n    @ValueSource(strings = {\"\", \"a\", \"invalid\"})\n    void shouldValidateNameLength(String invalidName) {\n        User user = new User(invalidName, \"john@example.com\");\n        \n        assertThrows(ValidationException.class, () -> \n            userService.createUser(user));\n    }\n}\n\n// Integration test with TestContainers\n@Testcontainers\n@SpringBootTest\npublic class UserApiIntegrationTest {\n    \n    @Container\n    static PostgreSQLContainer<?> postgres = new PostgreSQLContainer<>(\"postgres:13\");\n    \n    @Autowired\n    private TestRestTemplate restTemplate;\n    \n    @Test\n    void shouldCreateUserViaApi() {\n        UserDto userDto = new UserDto(\"Jane\", \"jane@example.com\");\n        \n        ResponseEntity<UserDto> response = restTemplate.postForEntity(\n            \"/api/users\", userDto, UserDto.class);\n        \n        assertEquals(HttpStatus.CREATED, response.getStatusCode());\n        assertNotNull(response.getBody().getId());\n        assertEquals(\"Jane\", response.getBody().getName());\n    }\n}"
+      },
+      "csharp": {
+        "description": "Testing with xUnit and Moq",
+        "code": "using Xunit;\nusing Moq;\nusing FluentAssertions;\n\npublic class OrderServiceTests\n{\n    private readonly Mock<IOrderRepository> _orderRepositoryMock;\n    private readonly Mock<IPaymentService> _paymentServiceMock;\n    private readonly OrderService _orderService;\n    \n    public OrderServiceTests()\n    {\n        _orderRepositoryMock = new Mock<IOrderRepository>();\n        _paymentServiceMock = new Mock<IPaymentService>();\n        _orderService = new OrderService(\n            _orderRepositoryMock.Object, \n            _paymentServiceMock.Object);\n    }\n    \n    [Fact]\n    public async Task ProcessOrder_ShouldSucceed_WhenValidOrder()\n    {\n        // Arrange\n        var order = new Order { Total = 100m, Items = new List<OrderItem> { new OrderItem() } };\n        _paymentServiceMock.Setup(p => p.ProcessPaymentAsync(order.Total))\n            .ReturnsAsync(PaymentResult.Success(\"txn_123\"));\n        \n        // Act\n        var result = await _orderService.ProcessOrderAsync(order);\n        \n        // Assert\n        result.Should().BeEquivalentTo(OrderProcessingResult.Success);\n        _orderRepositoryMock.Verify(r => r.SaveAsync(order), Times.Once);\n        _paymentServiceMock.Verify(p => p.ProcessPaymentAsync(order.Total), Times.Once);\n    }\n    \n    [Theory]\n    [InlineData(0)]\n    [InlineData(-10)]\n    public async Task ProcessOrder_ShouldFail_WhenInvalidAmount(decimal invalidAmount)\n    {\n        // Arrange\n        var order = new Order { Total = invalidAmount };\n        \n        // Act\n        var result = await _orderService.ProcessOrderAsync(order);\n        \n        // Assert\n        result.Should().BeEquivalentTo(OrderProcessingResult.InvalidAmount);\n        _orderRepositoryMock.Verify(r => r.SaveAsync(It.IsAny<Order>()), Times.Never);\n        _paymentServiceMock.Verify(p => p.ProcessPaymentAsync(It.IsAny<decimal>()), Times.Never);\n    }\n    \n    [Fact]\n    public async Task ProcessOrder_ShouldHandlePaymentFailure()\n    {\n        // Arrange\n        var order = new Order { Total = 100m };\n        _paymentServiceMock.Setup(p => p.ProcessPaymentAsync(order.Total))\n            .ReturnsAsync(PaymentResult.Failure(\"Insufficient funds\"));\n        \n        // Act\n        var result = await _orderService.ProcessOrderAsync(order);\n        \n        // Assert\n        result.Should().BeEquivalentTo(OrderProcessingResult.PaymentFailed);\n        _orderRepositoryMock.Verify(r => r.SaveAsync(order), Times.Never);\n    }\n}\n\n// Integration tests\n[Collection(\"Database collection\")]\npublic class OrderRepositoryIntegrationTests : IAsyncLifetime\n{\n    private readonly SqlServerTestContainer _container;\n    private readonly OrderRepository _repository;\n    \n    public OrderRepositoryIntegrationTests()\n    {\n        _container = new SqlServerTestContainer();\n        _repository = new OrderRepository(_container.ConnectionString);\n    }\n    \n    public async Task InitializeAsync() => await _container.StartAsync();\n    public async Task DisposeAsync() => await _container.StopAsync();\n    \n    [Fact]\n    public async Task SaveAsync_ShouldPersistOrder()\n    {\n        var order = new Order { Total = 50m, CustomerId = 1 };\n        \n        await _repository.SaveAsync(order);\n        \n        var savedOrder = await _repository.GetByIdAsync(order.Id);\n        savedOrder.Should().NotBeNull();\n        savedOrder.Total.Should().Be(50m);\n    }\n}"
+      }
+    }
+  }
+]

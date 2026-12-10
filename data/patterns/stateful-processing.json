@@ -4,11 +4,31 @@
     "name": "Stateful Processing Pattern",
     "category": "Stream Processing",
     "description": "Maintains and manages state across event processing for aggregations and windowed operations",
-    "when_to_use": "Aggregations\nJoins between streams\nMachine learning features\nPattern matching",
-    "benefits": "Context preservation\nCorrect aggregations\nComplex event processing\nFeature computation",
-    "drawbacks": "State management complexity\nCheckpoint overhead\nScaling challenges\nState reconstruction",
-    "use_cases": "Rolling counts\nStream joins\nSession tracking\nReal-time analytics",
     "complexity": "High",
+    "when_to_use": [
+      "Aggregations",
+      "Joins between streams",
+      "Machine learning features",
+      "Pattern matching"
+    ],
+    "benefits": [
+      "Context preservation",
+      "Correct aggregations",
+      "Complex event processing",
+      "Feature computation"
+    ],
+    "drawbacks": [
+      "State management complexity",
+      "Checkpoint overhead",
+      "Scaling challenges",
+      "State reconstruction"
+    ],
+    "use_cases": [
+      "Rolling counts",
+      "Stream joins",
+      "Session tracking",
+      "Real-time analytics"
+    ],
     "tags": [
       "stream-processing",
       "stateful",
@@ -23,7 +43,7 @@
     },
     "relationships": [
       {
-        "target_pattern_id": "checkpoint",
+        "target_pattern_id": "checkpointer",
         "type": "uses",
         "description": "Stateful processing uses checkpoints for fault tolerance"
       },

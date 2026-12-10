@@ -4,11 +4,28 @@
     "name": "Domain Model",
     "category": "Enterprise",
     "description": "Object model of the domain that incorporates both behavior and data",
-    "when_to_use": "Complex business logic\nRich domain models\nObject-oriented design",
-    "benefits": "Rich behavior\nEncapsulation\nMaintainability\nTestability",
-    "drawbacks": "Complex setup\nLearning curve\nOver-engineering risk",
-    "use_cases": "Complex business rules\nFinancial systems\nEnterprise applications",
     "complexity": "High",
+    "when_to_use": [
+      "Complex business logic",
+      "Rich domain models",
+      "Object-oriented design"
+    ],
+    "benefits": [
+      "Rich behavior",
+      "Encapsulation",
+      "Maintainability",
+      "Testability"
+    ],
+    "drawbacks": [
+      "Complex setup",
+      "Learning curve",
+      "Over-engineering risk"
+    ],
+    "use_cases": [
+      "Complex business rules",
+      "Financial systems",
+      "Enterprise applications"
+    ],
     "tags": [
       "enterprise",
       "domain-logic",

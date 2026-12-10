@@ -1,0 +1,51 @@
+[
+  {
+    "id": "inference-optimization",
+    "name": "Inference Optimization",
+    "category": "Performance",
+    "complexity": "High",
+    "description": "Improves throughput and latency of self-hosted LLM serving with continuous batching, speculative decoding and prompt compression, which can be combined.",
+    "when_to_use": [
+      "You host models yourself and serving cost is high",
+      "Request lengths vary so static batching wastes GPU time",
+      "Latency targets are tight"
+    ],
+    "benefits": [
+      "Higher GPU utilization and throughput",
+      "Lower latency per request",
+      "Techniques are complementary"
+    ],
+    "drawbacks": [
+      "Needs serving frameworks and tuning expertise",
+      "Speculative decoding needs a compatible draft model",
+      "Prompt compression can lose information"
+    ],
+    "use_cases": [
+      "High-traffic LLM APIs",
+      "Self-hosted chat services",
+      "Cost reduction for batch generation"
+    ],
+    "tags": [
+      "llm",
+      "serving",
+      "batching",
+      "speculative-decoding",
+      "gpu"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 8, Pattern 26: Inference Optimization",
+    "relationships": [
+      {
+        "targetPatternId": "small-language-model",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Smaller models and faster serving both lower cost"
+      },
+      {
+        "targetPatternId": "prompt-caching",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Caching avoids work; optimization speeds the work that remains"
+      }
+    ]
+  }
+]

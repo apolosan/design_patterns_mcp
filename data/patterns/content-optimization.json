@@ -1,0 +1,51 @@
+[
+  {
+    "id": "content-optimization",
+    "name": "Content Optimization",
+    "category": "AI/ML",
+    "complexity": "High",
+    "description": "Optimizes generated content for an outcome by comparing pairs of content, using the winner and loser to preference-tune the model so it produces content the evaluation method scores highly, instead of guessing which style factors matter.",
+    "when_to_use": [
+      "You cannot tell in advance which style factors drive results",
+      "Classic A/B tests would need too many hypotheses or samples",
+      "You have a reliable way to judge which of two pieces of content is better"
+    ],
+    "benefits": [
+      "Finds what works without a style hypothesis",
+      "Pairwise comparison is easier to get than absolute scores",
+      "Improves the model itself, not just one prompt"
+    ],
+    "drawbacks": [
+      "Optimizes the evaluator, so a weak evaluator gets gamed",
+      "Needs preference data and training infrastructure",
+      "Risk of drifting into repetitive or manipulative content"
+    ],
+    "use_cases": [
+      "Product descriptions that convert better",
+      "Educational content tuned on learner outcomes",
+      "Headline and email subject optimization"
+    ],
+    "tags": [
+      "llm",
+      "preference-tuning",
+      "dpo",
+      "ab-testing",
+      "optimization"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 2, Pattern 5: Content Optimization",
+    "relationships": [
+      {
+        "targetPatternId": "llm-as-judge",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "An LLM judge can supply the pairwise preferences"
+      },
+      {
+        "targetPatternId": "fine-tuning-pattern",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "Preference tuning is a form of fine-tuning"
+      }
+    ]
+  }
+]

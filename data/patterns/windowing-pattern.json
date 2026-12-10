@@ -4,11 +4,31 @@
     "name": "Windowing Pattern",
     "category": "Stream Processing",
     "description": "Defines strategies for grouping events into temporal windows for aggregation",
-    "when_to_use": "Temporal aggregations\nMonitoring and alerting\nReal-time analytics\nTime-series analysis",
-    "benefits": "Temporal grouping\nFlexible window types\nIncremental processing\nEfficient aggregation",
-    "drawbacks": "Window management complexity\nLate data handling\nMemory requirements\nTrigger complexity",
-    "use_cases": "Rolling averages\nCounting metrics\nSession analysis\nTime-based alerts",
     "complexity": "Medium",
+    "when_to_use": [
+      "Temporal aggregations",
+      "Monitoring and alerting",
+      "Real-time analytics",
+      "Time-series analysis"
+    ],
+    "benefits": [
+      "Temporal grouping",
+      "Flexible window types",
+      "Incremental processing",
+      "Efficient aggregation"
+    ],
+    "drawbacks": [
+      "Window management complexity",
+      "Late data handling",
+      "Memory requirements",
+      "Trigger complexity"
+    ],
+    "use_cases": [
+      "Rolling averages",
+      "Counting metrics",
+      "Session analysis",
+      "Time-based alerts"
+    ],
     "tags": [
       "stream-processing",
       "windowing",

@@ -4,11 +4,31 @@
     "name": "Invariant Testing Pattern",
     "category": "Development & Testing",
     "description": "Verify system properties always hold regardless of action sequence. High-confidence correctness.",
-    "when_to_use": "DeFi protocols, critical contracts, mathematical invariants",
-    "benefits": "High-confidence correctness, catches complex bugs, mathematical proofs",
-    "drawbacks": "Requires clear invariants, complex setup, slow execution",
-    "use_cases": "AMM invariants, lending protocol solvency, supply conservation",
     "complexity": "Very High",
+    "when_to_use": [
+      "DeFi protocols, critical contracts, mathematical invariants",
+      "DeFi protocols",
+      "critical contracts",
+      "mathematical invariants"
+    ],
+    "benefits": [
+      "High-confidence correctness, catches complex bugs, mathematical proofs",
+      "High-confidence correctness",
+      "catches complex bugs",
+      "mathematical proofs"
+    ],
+    "drawbacks": [
+      "Requires clear invariants, complex setup, slow execution",
+      "Requires clear invariants",
+      "complex setup",
+      "slow execution"
+    ],
+    "use_cases": [
+      "AMM invariants, lending protocol solvency, supply conservation",
+      "AMM invariants",
+      "lending protocol solvency",
+      "supply conservation"
+    ],
     "tags": [
       "testing",
       "invariant",

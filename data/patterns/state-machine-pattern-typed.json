@@ -4,11 +4,31 @@
     "name": "State Machine Pattern (Typed)",
     "category": "Functional",
     "description": "Models state transitions explicitly using types ensuring only valid transitions are possible",
-    "when_to_use": "Workflows with defined states\nProtocols\nDocument processing\nBusiness workflows",
-    "benefits": "Type-safe transitions\nImpossible invalid states\nClear state model\nCompile-time safety",
-    "drawbacks": "Complexity\nVerbosity\nLearning curve\nState explosion",
-    "use_cases": "Order processing\nDocument workflows\nProtocols\nGame states",
     "complexity": "High",
+    "when_to_use": [
+      "Workflows with defined states",
+      "Protocols",
+      "Document processing",
+      "Business workflows"
+    ],
+    "benefits": [
+      "Type-safe transitions",
+      "Impossible invalid states",
+      "Clear state model",
+      "Compile-time safety"
+    ],
+    "drawbacks": [
+      "Complexity",
+      "Verbosity",
+      "Learning curve",
+      "State explosion"
+    ],
+    "use_cases": [
+      "Order processing",
+      "Document workflows",
+      "Protocols",
+      "Game states"
+    ],
     "tags": [
       "functional",
       "state-machine",
@@ -28,7 +48,7 @@
         "description": "State machines often use witnesses for state validity"
       },
       {
-        "target_pattern_id": "result-type",
+        "target_pattern_id": "result-type-pattern",
         "type": "uses",
         "description": "State transitions return Result for error handling"
       }

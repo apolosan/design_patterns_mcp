@@ -1,0 +1,60 @@
+[
+  {
+    "id": "data-streaming",
+    "name": "Data Streaming Pattern",
+    "category": "Data Engineering",
+    "description": "Processes data in continuous chunks or streams rather than loading entire datasets into memory, enabling handling of data larger than available RAM",
+    "complexity": "Medium",
+    "when_to_use": [
+      "Dataset larger than available RAM",
+      "Real-time data ingestion needed",
+      "Continuous data processing pipelines",
+      "Log file processing and monitoring"
+    ],
+    "benefits": [
+      "Unbounded dataset processing",
+      "Constant memory usage",
+      "Real-time processing capability",
+      "Scalable to infinite data streams",
+      "Reduced infrastructure costs"
+    ],
+    "drawbacks": [
+      "Limited lookback capability",
+      "Complex state management",
+      "Harder to debug",
+      "Requires streaming-aware algorithms",
+      "Potential data ordering issues"
+    ],
+    "use_cases": [
+      "Log analysis and monitoring",
+      "Real-time analytics on sensor data",
+      "Social media feed processing",
+      "Video frame-by-frame analysis",
+      "Financial tick data processing"
+    ],
+    "tags": [
+      "streaming",
+      "data-engineering",
+      "scalability",
+      "real-time",
+      "big-data"
+    ],
+    "problem": "Datasets exceed available memory, making traditional batch processing impossible or inefficient",
+    "solution": "Read and process data incrementally in manageable chunks, maintaining minimal state and performing transformations on-the-fly",
+    "related_patterns": [
+      "data-sampling",
+      "real-time-inference",
+      "load-balancing"
+    ],
+    "code_examples": [
+      {
+        "language": "python",
+        "code": "import pandas as pd\nfrom typing import Iterator, Callable\n\n# Basic Chunk Processing\ndef process_large_file_in_chunks(\n    file_path: str,\n    chunk_size: int = 10000,\n    process_func: Callable = None\n) -> Iterator:\n    \"\"\"Process large CSV file in chunks\"\"\"\n    for chunk in pd.read_csv(file_path, chunksize=chunk_size):\n        if process_func:\n            yield process_func(chunk)\n        else:\n            yield chunk\n\n# Streaming Aggregation\ndef streaming_aggregation(file_path: str, chunk_size: int = 10000):\n    \"\"\"Compute statistics without loading full dataset\"\"\"\n    total_count = 0\n    running_sum = 0\n    running_sum_sq = 0\n    \n    for chunk in pd.read_csv(file_path, chunksize=chunk_size):\n        total_count += len(chunk)\n        running_sum += chunk['value'].sum()\n        running_sum_sq += (chunk['value'] ** 2).sum()\n    \n    mean = running_sum / total_count\n    variance = (running_sum_sq / total_count) - (mean ** 2)\n    \n    return {'count': total_count, 'mean': mean, 'variance': variance}\n\n# Usage\nresults = []\nfor chunk in process_large_file_in_chunks('large_dataset.csv', chunk_size=5000):\n    # Process each chunk\n    filtered = chunk[chunk['value'] > 100]\n    results.append(filtered)\n\nfinal_result = pd.concat(results, ignore_index=True)"
+      },
+      {
+        "language": "python",
+        "code": "from collections import defaultdict\nimport json\n\nclass StreamProcessor:\n    \"\"\"Generic streaming data processor\"\"\"\n    \n    def __init__(self, window_size: int = 1000):\n        self.window_size = window_size\n        self.state = defaultdict(list)\n        \n    def process_stream(self, data_stream):\n        \"\"\"Process data stream with sliding window\"\"\"\n        for item in data_stream:\n            yield self._process_item(item)\n            self._update_window(item)\n    \n    def _process_item(self, item):\n        # Apply transformations\n        processed = item.copy()\n        processed['window_avg'] = self._compute_window_average()\n        return processed\n    \n    def _update_window(self, item):\n        self.state['window'].append(item['value'])\n        if len(self.state['window']) > self.window_size:\n            self.state['window'].pop(0)\n    \n    def _compute_window_average(self):\n        if not self.state['window']:\n            return 0\n        return sum(self.state['window']) / len(self.state['window'])\n\n# Real-Time Log Processing\ndef process_log_stream(log_file: str):\n    \"\"\"Tail-like log processing\"\"\"\n    with open(log_file, 'r') as f:\n        while True:\n            line = f.readline()\n            if not line:\n                break\n            \n            # Process line-by-line\n            log_entry = json.loads(line)\n            if log_entry.get('level') == 'ERROR':\n                yield log_entry\n\n# Usage\nprocessor = StreamProcessor(window_size=100)\n\ndef data_generator():\n    # Simulates streaming data\n    for i in range(1000000):\n        yield {'id': i, 'value': i * 2}\n\nfor processed_item in processor.process_stream(data_generator()):\n    if processed_item['id'] % 10000 == 0:\n        print(f\"Processed {processed_item['id']} items\")"
+      }
+    ]
+  }
+]

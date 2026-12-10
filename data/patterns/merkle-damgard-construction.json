@@ -4,11 +4,33 @@
     "name": "Merkle-Damgård Construction",
     "category": "Security",
     "description": "Method to construct collision-resistant hash functions from compression functions. Message is padded, divided into blocks, and processed iteratively with H_i = f(H_{i-1}, m_i). Provides collision resistance if compression function is collision-resistant.",
-    "when_to_use": "[\"Legacy hash functions\",\"Compatibility with existing systems\",\"Collision resistance requirements\",\"SHA-256/SHA-512 implementations\"]",
-    "benefits": "[\"Proven security properties\",\"Collision resistance\",\"Widely implemented and tested\",\"Foundation for hash standards\"]",
-    "drawbacks": "[\"Length extension attacks\",\"Multicollision attacks\",\"Second preimage attacks\",\"Not quantum-resistant\",\"Requires careful padding\"]",
-    "use_cases": "[\"SHA-256\",\"SHA-512\",\"MD5 (broken)\",\"SHA-1 (deprecated)\",\"Legacy cryptographic systems\"]",
     "complexity": "Medium",
+    "when_to_use": [
+      "Legacy hash functions",
+      "Compatibility with existing systems",
+      "Collision resistance requirements",
+      "SHA-256/SHA-512 implementations"
+    ],
+    "benefits": [
+      "Proven security properties",
+      "Collision resistance",
+      "Widely implemented and tested",
+      "Foundation for hash standards"
+    ],
+    "drawbacks": [
+      "Length extension attacks",
+      "Multicollision attacks",
+      "Second preimage attacks",
+      "Not quantum-resistant",
+      "Requires careful padding"
+    ],
+    "use_cases": [
+      "SHA-256",
+      "SHA-512",
+      "MD5 (broken)",
+      "SHA-1 (deprecated)",
+      "Legacy cryptographic systems"
+    ],
     "tags": [
       "cryptography",
       "hash-function",

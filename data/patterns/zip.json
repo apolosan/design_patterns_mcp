@@ -4,11 +4,27 @@
     "name": "Zip Pattern",
     "category": "Reactive",
     "description": "Combines emissions from multiple observables by pairing them",
-    "when_to_use": "Pairing data\nSynchronization\nParallel processing",
-    "benefits": "Data pairing\nSynchronization\nParallel combination",
-    "drawbacks": "Slowest source limitation\nMemory buffering\nTiming dependency",
-    "use_cases": "Coordinate pairing\nSynchronized updates\nData correlation",
     "complexity": "Medium",
+    "when_to_use": [
+      "Pairing data",
+      "Synchronization",
+      "Parallel processing"
+    ],
+    "benefits": [
+      "Data pairing",
+      "Synchronization",
+      "Parallel combination"
+    ],
+    "drawbacks": [
+      "Slowest source limitation",
+      "Memory buffering",
+      "Timing dependency"
+    ],
+    "use_cases": [
+      "Coordinate pairing",
+      "Synchronized updates",
+      "Data correlation"
+    ],
     "tags": [
       "reactive",
       "zip",

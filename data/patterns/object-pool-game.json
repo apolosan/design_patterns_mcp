@@ -4,11 +4,27 @@
     "name": "Object Pool (Game)",
     "category": "Game Development",
     "description": "Reuses objects to avoid expensive allocation/deallocation in games",
-    "when_to_use": "Frequent object creation\nPerformance optimization\nMemory management",
-    "benefits": "Performance improvement\nReduced garbage collection\nMemory efficiency",
-    "drawbacks": "Memory overhead\nPool management\nObject lifecycle",
-    "use_cases": "Bullets\nParticles\nEnemies",
     "complexity": "Medium",
+    "when_to_use": [
+      "Frequent object creation",
+      "Performance optimization",
+      "Memory management"
+    ],
+    "benefits": [
+      "Performance improvement",
+      "Reduced garbage collection",
+      "Memory efficiency"
+    ],
+    "drawbacks": [
+      "Memory overhead",
+      "Pool management",
+      "Object lifecycle"
+    ],
+    "use_cases": [
+      "Bullets",
+      "Particles",
+      "Enemies"
+    ],
     "tags": [
       "game",
       "pool",

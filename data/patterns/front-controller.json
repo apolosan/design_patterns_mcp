@@ -4,11 +4,28 @@
     "name": "Front Controller",
     "category": "Enterprise",
     "description": "Controller that handles all requests for a web site coming through a single handler object",
-    "when_to_use": "Web applications\nCentralized control\nSecurity enforcement",
-    "benefits": "Centralized control\nCommon behavior\nSecurity\nRouting",
-    "drawbacks": "Single point of failure\nPerformance bottleneck\nComplexity",
-    "use_cases": "Web frameworks\nSecurity enforcement\nRequest routing",
     "complexity": "Medium",
+    "when_to_use": [
+      "Web applications",
+      "Centralized control",
+      "Security enforcement"
+    ],
+    "benefits": [
+      "Centralized control",
+      "Common behavior",
+      "Security",
+      "Routing"
+    ],
+    "drawbacks": [
+      "Single point of failure",
+      "Performance bottleneck",
+      "Complexity"
+    ],
+    "use_cases": [
+      "Web frameworks",
+      "Security enforcement",
+      "Request routing"
+    ],
     "tags": [
       "enterprise",
       "web",

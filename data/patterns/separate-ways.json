@@ -4,11 +4,27 @@
     "name": "Separate Ways",
     "category": "Domain-Driven Design",
     "description": "Bounded contexts with no connection between them",
-    "when_to_use": "No integration needed\nIndependent development\nCost considerations",
-    "benefits": "Independence\nNo integration cost\nTeam autonomy",
-    "drawbacks": "Data duplication\nNo shared functionality\nPotential inconsistency",
-    "use_cases": "Independent modules\nLegacy isolation\nPrototype development",
     "complexity": "Low",
+    "when_to_use": [
+      "No integration needed",
+      "Independent development",
+      "Cost considerations"
+    ],
+    "benefits": [
+      "Independence",
+      "No integration cost",
+      "Team autonomy"
+    ],
+    "drawbacks": [
+      "Data duplication",
+      "No shared functionality",
+      "Potential inconsistency"
+    ],
+    "use_cases": [
+      "Independent modules",
+      "Legacy isolation",
+      "Prototype development"
+    ],
     "tags": [
       "ddd",
       "strategic",

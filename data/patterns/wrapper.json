@@ -1,0 +1,51 @@
+[
+  {
+    "id": "wrapper",
+    "name": "Wrapper",
+    "category": "Data Engineering",
+    "complexity": "Low",
+    "description": "Wraps each original record in an envelope that keeps the untouched source values next to the attributes computed from them, so consumers get one stable schema while the raw data stays available for audit and reprocessing.",
+    "when_to_use": [
+      "Records from several providers arrive with different schemas and must land in one structure",
+      "Computed fields must be clearly separated from the original values",
+      "You may need to reprocess or audit the raw input later"
+    ],
+    "benefits": [
+      "Original data is preserved untouched",
+      "Downstream consumers rely on a single envelope schema",
+      "Computed and source values are easy to tell apart"
+    ],
+    "drawbacks": [
+      "Storage grows because raw and derived values are both kept",
+      "Consumers must navigate one extra nesting level",
+      "The envelope schema must be versioned as computations evolve"
+    ],
+    "use_cases": [
+      "Normalizing events from multiple vendors",
+      "Enriching clickstream records without losing the raw payload",
+      "Audit-friendly ETL layers"
+    ],
+    "tags": [
+      "wrapper",
+      "envelope",
+      "data-engineering",
+      "schema",
+      "lineage"
+    ],
+    "source": "Konieczny, Data Engineering Design Patterns (O'Reilly), Chapter 7, Pattern: Wrapper",
+    "relationships": [
+      {
+        "targetPatternId": "metadata-enhancer",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Both add derived attributes to records; the wrapper keeps them apart from the original values"
+      },
+      {
+        "targetPatternId": "adapter",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Adapter converts an interface; the wrapper keeps the source record and adds a layer around it"
+      }
+    ]
+  }
+]

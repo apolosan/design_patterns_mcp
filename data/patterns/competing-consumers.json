@@ -4,11 +4,27 @@
     "name": "Competing Consumers Pattern",
     "category": "Messaging",
     "description": "Multiple consumers process messages from same queue concurrently",
-    "when_to_use": "High throughput\nParallel processing\nScalability",
-    "benefits": "High throughput\nAutomatic scaling\nFault tolerance",
-    "drawbacks": "Message ordering\nLoad balancing\nError handling",
-    "use_cases": "Order processing\nEmail sending\nData transformation",
     "complexity": "Medium",
+    "when_to_use": [
+      "High throughput",
+      "Parallel processing",
+      "Scalability"
+    ],
+    "benefits": [
+      "High throughput",
+      "Automatic scaling",
+      "Fault tolerance"
+    ],
+    "drawbacks": [
+      "Message ordering",
+      "Load balancing",
+      "Error handling"
+    ],
+    "use_cases": [
+      "Order processing",
+      "Email sending",
+      "Data transformation"
+    ],
     "tags": [
       "messaging",
       "concurrency",

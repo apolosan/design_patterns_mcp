@@ -4,11 +4,28 @@
     "name": "Service-Oriented Architecture",
     "category": "Architectural",
     "description": "Structures application as a collection of loosely coupled services",
-    "when_to_use": "Enterprise integration\nLegacy system integration\nService reusability",
-    "benefits": "Reusability\nInteroperability\nFlexibility\nService governance",
-    "drawbacks": "Performance overhead\nComplexity\nService management",
-    "use_cases": "Enterprise systems\nB2B integration\nLegacy modernization",
     "complexity": "High",
+    "when_to_use": [
+      "Enterprise integration",
+      "Legacy system integration",
+      "Service reusability"
+    ],
+    "benefits": [
+      "Reusability",
+      "Interoperability",
+      "Flexibility",
+      "Service governance"
+    ],
+    "drawbacks": [
+      "Performance overhead",
+      "Complexity",
+      "Service management"
+    ],
+    "use_cases": [
+      "Enterprise systems",
+      "B2B integration",
+      "Legacy modernization"
+    ],
     "tags": [
       "services",
       "enterprise",

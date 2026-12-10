@@ -4,11 +4,27 @@
     "name": "Offline-First (IoT)",
     "category": "IoT",
     "description": "Devices operate independently when disconnected and sync when connectivity returns",
-    "when_to_use": "Unreliable connectivity\nRemote locations\nCritical operations",
-    "benefits": "Connectivity independence\nReliability\nLocal operation",
-    "drawbacks": "Data synchronization\nConflict resolution\nStorage requirements",
-    "use_cases": "Remote sensors\nMobile devices\nField equipment",
     "complexity": "High",
+    "when_to_use": [
+      "Unreliable connectivity",
+      "Remote locations",
+      "Critical operations"
+    ],
+    "benefits": [
+      "Connectivity independence",
+      "Reliability",
+      "Local operation"
+    ],
+    "drawbacks": [
+      "Data synchronization",
+      "Conflict resolution",
+      "Storage requirements"
+    ],
+    "use_cases": [
+      "Remote sensors",
+      "Mobile devices",
+      "Field equipment"
+    ],
     "tags": [
       "iot",
       "offline",

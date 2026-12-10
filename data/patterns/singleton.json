@@ -4,11 +4,30 @@
     "name": "Singleton",
     "category": "Creational",
     "description": "Ensures a class has only one instance and provides global access to it",
-    "when_to_use": "Need single instance globally\nDatabase connections\nConfiguration managers\nResource pools",
-    "benefits": "Controlled access\nReduced namespace pollution\nPermits refinement of operations",
-    "drawbacks": "Testing difficulty\nTight coupling\nHidden dependencies\nThread safety concerns",
-    "use_cases": "Database connections\nLogger instances\nConfiguration objects\nThread pools",
     "complexity": "Low",
+    "when_to_use": [
+      "Need single instance globally",
+      "Database connections",
+      "Configuration managers",
+      "Resource pools"
+    ],
+    "benefits": [
+      "Controlled access",
+      "Reduced namespace pollution",
+      "Permits refinement of operations"
+    ],
+    "drawbacks": [
+      "Testing difficulty",
+      "Tight coupling",
+      "Hidden dependencies",
+      "Thread safety concerns"
+    ],
+    "use_cases": [
+      "Database connections",
+      "Logger instances",
+      "Configuration objects",
+      "Thread pools"
+    ],
     "tags": [
       "creational",
       "single-instance",

@@ -4,11 +4,27 @@
     "name": "Active Record",
     "category": "Enterprise",
     "description": "Object that wraps a row in database table, encapsulates database access and adds domain logic",
-    "when_to_use": "Simple domain logic\nDatabase-driven design\nRapid development",
-    "benefits": "Simple implementation\nDirect mapping\nEasy to understand",
-    "drawbacks": "Tight coupling\nTesting difficulties\nLimited flexibility",
-    "use_cases": "Simple CRUD applications\nPrototyping\nDatabase-centric apps",
     "complexity": "Low",
+    "when_to_use": [
+      "Simple domain logic",
+      "Database-driven design",
+      "Rapid development"
+    ],
+    "benefits": [
+      "Simple implementation",
+      "Direct mapping",
+      "Easy to understand"
+    ],
+    "drawbacks": [
+      "Tight coupling",
+      "Testing difficulties",
+      "Limited flexibility"
+    ],
+    "use_cases": [
+      "Simple CRUD applications",
+      "Prototyping",
+      "Database-centric apps"
+    ],
     "tags": [
       "enterprise",
       "data-source",

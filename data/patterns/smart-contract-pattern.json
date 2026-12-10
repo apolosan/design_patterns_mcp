@@ -4,11 +4,31 @@
     "name": "Smart Contract Pattern",
     "category": "Blockchain",
     "description": "Implements self-executing contracts on blockchain with predefined conditions and automatic enforcement",
-    "when_to_use": "Financial contracts\nSupply chain\nVoting systems\nTokenization of assets",
-    "benefits": "Transparency\nImmutability\nTrustlessness\nAutomation",
-    "drawbacks": "Immutability risks\nSecurity vulnerabilities\nLegal uncertainty\nScalability limits",
-    "use_cases": "DeFi protocols\nNFT marketplaces\nSupply chain tracking\nVoting systems",
     "complexity": "High",
+    "when_to_use": [
+      "Financial contracts",
+      "Supply chain",
+      "Voting systems",
+      "Tokenization of assets"
+    ],
+    "benefits": [
+      "Transparency",
+      "Immutability",
+      "Trustlessness",
+      "Automation"
+    ],
+    "drawbacks": [
+      "Immutability risks",
+      "Security vulnerabilities",
+      "Legal uncertainty",
+      "Scalability limits"
+    ],
+    "use_cases": [
+      "DeFi protocols",
+      "NFT marketplaces",
+      "Supply chain tracking",
+      "Voting systems"
+    ],
     "tags": [
       "blockchain",
       "smart-contract",

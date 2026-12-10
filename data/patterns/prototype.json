@@ -4,11 +4,26 @@
     "name": "Prototype",
     "category": "Creational",
     "description": "Creates new objects by cloning existing instances",
-    "when_to_use": "Object creation is expensive\nSimilar objects needed\nRuntime type determination",
-    "benefits": "Reduced subclassing\nDynamic object creation\nPerformance improvement",
-    "drawbacks": "Deep vs shallow copy issues\nCloning complexity",
-    "use_cases": "Game object spawning\nDocument templates\nCell division simulation",
     "complexity": "Low",
+    "when_to_use": [
+      "Object creation is expensive",
+      "Similar objects needed",
+      "Runtime type determination"
+    ],
+    "benefits": [
+      "Reduced subclassing",
+      "Dynamic object creation",
+      "Performance improvement"
+    ],
+    "drawbacks": [
+      "Deep vs shallow copy issues",
+      "Cloning complexity"
+    ],
+    "use_cases": [
+      "Game object spawning",
+      "Document templates",
+      "Cell division simulation"
+    ],
     "tags": [
       "creational",
       "cloning",

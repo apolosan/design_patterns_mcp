@@ -1,0 +1,52 @@
+[
+  {
+    "id": "pseudo-anonymizer",
+    "name": "Pseudo-Anonymizer",
+    "category": "Data Security",
+    "complexity": "Medium",
+    "description": "Replaces personal data with masked, tokenized, hashed or otherwise transformed values that keep business meaning (joins, aggregates, formats) for analytics, accepting weaker protection than full anonymization because the data can be re-identified with extra information.",
+    "when_to_use": [
+      "Analysts or partners need data that still joins and aggregates",
+      "Dropping PII columns would make the data useless",
+      "Re-identification risk is acceptable under your compliance rules"
+    ],
+    "benefits": [
+      "Keeps analytical value of the dataset",
+      "Several techniques to match data types (masking, tokenization, hashing, encryption)",
+      "Cheaper than full anonymization"
+    ],
+    "drawbacks": [
+      "Gives a false sense of security: combining datasets can re-identify people",
+      "Tokenization and encryption need key or vault management",
+      "Regulation may still treat the data as personal data"
+    ],
+    "use_cases": [
+      "Sharing datasets with an external analytics team",
+      "Test environments seeded with production-like data",
+      "Customer analytics without raw identifiers"
+    ],
+    "tags": [
+      "privacy",
+      "pseudonymization",
+      "masking",
+      "tokenization",
+      "pii",
+      "gdpr"
+    ],
+    "source": "Konieczny, Data Engineering Design Patterns (O'Reilly), Chapter 7, Pattern: Pseudo-Anonymizer",
+    "relationships": [
+      {
+        "targetPatternId": "anonymizer",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Anonymizer removes or irreversibly alters data; the pseudo-anonymizer trades protection for utility"
+      },
+      {
+        "targetPatternId": "data-encryption",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "Encryption is one of the transformations used"
+      }
+    ]
+  }
+]

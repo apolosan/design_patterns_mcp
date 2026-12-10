@@ -4,11 +4,31 @@
     "name": "On-Chain Metadata Pattern",
     "category": "NFT Storage",
     "description": "Store NFT metadata entirely on-chain. Maximum decentralization, no external dependencies.",
-    "when_to_use": "Fully on-chain art, critical data, maximum permanence",
-    "benefits": "No external dependencies, permanent as blockchain, maximum decentralization",
-    "drawbacks": "Extremely expensive (SSTORE costs), size limited, complex encoding",
-    "use_cases": "On-chain SVG art, fully decentralized NFTs, loot-style projects",
     "complexity": "High",
+    "when_to_use": [
+      "Fully on-chain art, critical data, maximum permanence",
+      "Fully on-chain art",
+      "critical data",
+      "maximum permanence"
+    ],
+    "benefits": [
+      "No external dependencies, permanent as blockchain, maximum decentralization",
+      "No external dependencies",
+      "permanent as blockchain",
+      "maximum decentralization"
+    ],
+    "drawbacks": [
+      "Extremely expensive (SSTORE costs), size limited, complex encoding",
+      "Extremely expensive (SSTORE costs)",
+      "size limited",
+      "complex encoding"
+    ],
+    "use_cases": [
+      "On-chain SVG art, fully decentralized NFTs, loot-style projects",
+      "On-chain SVG art",
+      "fully decentralized NFTs",
+      "loot-style projects"
+    ],
     "tags": [
       "nft",
       "on-chain",

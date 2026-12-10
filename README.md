@@ -1,13 +1,13 @@
 # Design Patterns MCP Server
 
-[![Version](https://img.shields.io/badge/version-0.7.3-blue.svg)](https://github.com/apolosan/design_patterns_mcp)
+[![Version](https://img.shields.io/badge/version-0.8.0-blue.svg)](https://github.com/apolosan/design_patterns_mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Test Status](https://img.shields.io/badge/tests-654%20%7C%20100%25-brightgreen.svg)](#testing)
-[![Patterns](https://img.shields.io/badge/patterns-710-orange.svg)](#available-pattern-categories)
+[![Patterns](https://img.shields.io/badge/patterns-757-orange.svg)](#available-pattern-categories)
 [![Built for](https://img.shields.io/badge/built%20for-AI%20coding%20agents-8a2be2.svg)]()
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.3-blue.svg)](https://www.typescriptlang.org/)
 
-MCP server for design pattern recommendations. It runs hybrid search (semantic + keyword + graph augmentation) over **710 patterns** across 90+ categories and returns results through any MCP client.
+MCP server for design pattern recommendations. It runs hybrid search (semantic + keyword + graph augmentation) over **757 patterns** across 90+ categories and returns results through any MCP client.
 
 ## Quick Start
 
@@ -41,13 +41,13 @@ Configure in your MCP client (Claude Desktop, Cursor, etc.) and start discoverin
 | Feature | Description |
 |---------|-------------|
 | **Hybrid Search Engine** | Blended RAG combining semantic, keyword (BM25), and graph-augmented retrieval |
-| **710 Patterns** | Comprehensive catalog across 90+ categories including **Feature Flag** / Feature Toggle for progressive delivery and experimentation |
+| **757 Patterns** | Comprehensive catalog across 90+ categories including **Feature Flag** / Feature Toggle for progressive delivery and experimentation |
 | **MCP Integration** | Works with Claude, Cursor, and other MCP clients |
 | **Multi-Level Caching** | L1 in-memory + L3 SQLite cache with 95%+ hit rate |
 | **Event Bus System** | Decoupled service communication via pub/sub |
 | **Telemetry & Health** | Real-time performance metrics and system monitoring |
 | **SOLID Architecture** | Codebase follows SOLID principles throughout |
-| **Test suite** | 654 test cases across 77 test files, 100% pass rate (0 failures, 0 skips) |
+| **Test suite** | 872 test cases across 104 test files, 100% pass rate (0 failures, 0 skips) |
 
 ## Available Pattern Categories
 
@@ -69,7 +69,7 @@ Configure in your MCP client (Claude Desktop, Cursor, etc.) and start discoverin
 ```
 src/
 ├── adapters/              # External service adapters (LLM, embeddings)
-├── cli/                   # CLI commands (migrate, seed, embeddings, setup-relationships)
+├── cli/                   # CLI commands (migrate, seed, embeddings, setup-relationships, integrity-check, catalog-audit, catalog-merge, gap-analyze)
 ├── core/                  # DI Container, configuration builder
 ├── db/                    # Database migrations
 ├── events/                # Event bus system
@@ -83,8 +83,8 @@ src/
 └── mcp-server.ts          # MCP server entry point
 
 data/
-├── patterns/              # 710 JSON pattern definitions (see `feature-flag.json`)
-└── design-patterns.db     # SQLite database with 710 patterns and embeddings
+├── patterns/              # 757 JSON pattern definitions (see `feature-flag.json`)
+└── design-patterns.db     # SQLite database with 757 patterns and embeddings
 ```
 
 ## Usage
@@ -147,6 +147,21 @@ node dist/cli/generate-embeddings.js
 node dist/cli/setup-relationships.js
 ```
 
+### Claude Code plugin
+
+Além de MCP genérico, o projeto é distribuído como plugin do Claude Code (servidor MCP + skills `/design-patterns:recomendar`, `/design-patterns:detalhar` e `/design-patterns:comparar`). O plugin traz o catálogo e o modelo de embeddings embutidos: não precisa de rede, de build nem de Bun.
+
+```text
+/plugin marketplace add apolosan/design_patterns_mcp
+/plugin install design-patterns@design-patterns-mcp
+```
+
+Teste local sem instalar: `claude --plugin-dir ./plugin` (rode `bun install --ignore-scripts` dentro de `plugin/` uma vez).
+
+Se as tools pedirem aprovação a cada uso, permita-as com `mcp__plugin_design-patterns_design-patterns__*` em `permissions.allow`. Se você já tem o servidor `design-patterns` configurado à mão (`.mcp.json` ou `claude mcp add`), remova essa entrada para não rodar dois servidores.
+
+**Mantenedores:** `plugin/` é gerado. Depois de mudar código, catálogo ou versão, rode `bun run build:plugin` (empacota o servidor, copia o banco e o modelo, sincroniza `plugin/.claude-plugin/plugin.json` com o `package.json` e regenera `plugin/bun.lock`) e valide com `claude plugin validate . && claude plugin validate ./plugin`. O `bun.lock` é necessário porque o Claude Code só instala dependências de plugin com lockfile, usando `--ignore-scripts`; por isso o servidor é empacotado com `sharp` (usado só para imagens) trocado por um stub.
+
 ### MCP Configuration
 
 Add to your MCP client configuration (Claude Desktop, Cursor, etc.):
@@ -194,6 +209,8 @@ Add to your MCP client configuration (Claude Desktop, Cursor, etc.):
 | `MCP_ENDPOINT` | `/mcp` | MCP endpoint path |
 | `HEALTH_CHECK_PATH` | `/health` | Health check path |
 | `SKIP_DB_SETUP` | `false` | Skip database setup |
+| `DATABASE_READONLY` | `false` | Load the database but never write it back on shutdown (used by the Claude Code plugin) |
+| `PATTERNS_MODEL_DIR` | unset | Directory with the embedding model (`<dir>/Xenova/all-MiniLM-L6-v2`); when set, remote model download is disabled |
 
 ## Docker Deployment
 
@@ -244,9 +261,15 @@ bun run start        # Build and start production server
 # Database
 bun run db:setup     # Complete database setup
 bun run migrate      # Run migrations
-bun run seed         # Seed pattern data
+bun run seed         # Seed pattern data (skips ids already in the database)
+bun run seed:force   # Re-apply data/patterns/*.json over existing rows
+bun run integrity-check         # Validate relationships
+bun run integrity-check:schema  # Validate pattern files and relationships
 bun run generate-embeddings  # Generate semantic embeddings
 bun run setup-relationships  # Setup pattern relationships
+
+# Plugin
+bun run build:plugin # Regenerate plugin/ (bundle, database, model, lockfile)
 
 # Quality
 bun run test         # Run all tests
@@ -257,7 +280,7 @@ bun run typecheck    # TypeScript type checking
 
 ## Testing
 
-The test suite has **654 test cases across 77 test files**, all passing (0 failures, 0 skips):
+The test suite has **872 test cases across 104 test files**, all passing (0 failures, 0 skips):
 
 - **Contract Tests**: MCP protocol compliance validation
 - **Integration Tests**: Component interaction tests against live SQLite DB and embeddings
@@ -291,7 +314,7 @@ This project implements the patterns it documents:
 
 ## Vector search (runtime honesty)
 
-The server uses **sql.js** (SQLite WASM) with **in-memory cosine similarity** over stored embeddings. Native **sqlite-vec** (`vec0` virtual tables) is **not** available in this runtime. Semantic search works for the current catalog size (~710 patterns) but does not use indexed native vector tables.
+The server uses **sql.js** (SQLite WASM) with **in-memory cosine similarity** over stored embeddings. Native **sqlite-vec** (`vec0` virtual tables) is **not** available in this runtime. Semantic search works for the current catalog size (~757 patterns) but does not use indexed native vector tables.
 
 Enable LLM enrichment only when you have a real provider integration — built-in LLM bridge providers return placeholders unless extended.
 
@@ -306,6 +329,14 @@ Contributions are welcome! See the contributing guide.
 5. Submit a pull request
 
 ## Release Notes
+
+### v0.8.0 (2026-12-09)
+
+- Claude Code plugin: `plugin/` plus `.claude-plugin/marketplace.json`. It ships the server, the catalog and the embedding model, with the skills `/design-patterns:recomendar`, `detalhar` and `comparar`. Build it with `bun run build:plugin`.
+- Catalog: 710 → 757 patterns. 12 patterns fill relations that pointed to missing ids, 1 pattern splits `rate-limiting` into generic and smart-contract versions, and 34 patterns come from the books in `docs/` (listed in `docs/v0.8.0/GAP_REPORT.md`, with the source of each in the pattern file).
+- Catalog hygiene: `data/patterns/` now has one `<id>.json` per pattern (it had 1,278 entries for 710 ids, so the seed result depended on file order). `bun run seed:force` re-applies the files over existing rows; the plain seed skips ids that already exist.
+- Fix: `DatabaseManager.close()` wrote the database in place, so a server killed during shutdown left a 0-byte file. The write is now atomic (temporary file and rename).
+- New CLIs: `catalog-audit`, `catalog-merge`, `gap-analyze` (`dist/cli/`).
 
 ### v0.7.3 (2026-11-13)
 
@@ -361,9 +392,9 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
-**Version**: 0.7.3
-**Last Updated**: November 2026
-**Patterns**: 710 JSON definitions (highlight: **Feature Flag** / Feature Toggle)
-**Tests**: 654 test cases | 100% pass rate (0 failures, 0 skips)
+**Version**: 0.8.0
+**Last Updated**: December 2026
+**Patterns**: 757 JSON definitions (highlight: **Feature Flag** / Feature Toggle)
+**Tests**: 872 test cases | 100% pass rate (0 failures, 0 skips)
 
 **See also:** the latest adversarial quality assurance report (16 findings: 1 critical, 9 high-priority, 6 minor). Findings cover search pipeline correctness, configuration drift, transport security, and documentation sync.

@@ -4,11 +4,28 @@
     "name": "Unit of Work",
     "category": "Enterprise",
     "description": "Maintains list of objects affected by business transaction and coordinates changes",
-    "when_to_use": "Transaction management\nChange tracking\nBatch operations",
-    "benefits": "Transaction control\nChange tracking\nPerformance optimization\nConsistency",
-    "drawbacks": "Complex implementation\nMemory overhead\nConcurrency issues",
-    "use_cases": "ORM frameworks\nTransaction management\nBatch processing",
     "complexity": "High",
+    "when_to_use": [
+      "Transaction management",
+      "Change tracking",
+      "Batch operations"
+    ],
+    "benefits": [
+      "Transaction control",
+      "Change tracking",
+      "Performance optimization",
+      "Consistency"
+    ],
+    "drawbacks": [
+      "Complex implementation",
+      "Memory overhead",
+      "Concurrency issues"
+    ],
+    "use_cases": [
+      "ORM frameworks",
+      "Transaction management",
+      "Batch processing"
+    ],
     "tags": [
       "enterprise",
       "transaction",

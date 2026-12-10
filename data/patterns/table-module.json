@@ -4,11 +4,27 @@
     "name": "Table Module",
     "category": "Enterprise",
     "description": "Single instance that handles business logic for all rows in a database table",
-    "when_to_use": "Record-based processing\nDatabase-centric design\nSimple logic",
-    "benefits": "Simple organization\nDatabase alignment\nEasy to understand",
-    "drawbacks": "Tight coupling\nLimited reusability\nScaling issues",
-    "use_cases": "Report generation\nData processing\nAdministrative interfaces",
     "complexity": "Medium",
+    "when_to_use": [
+      "Record-based processing",
+      "Database-centric design",
+      "Simple logic"
+    ],
+    "benefits": [
+      "Simple organization",
+      "Database alignment",
+      "Easy to understand"
+    ],
+    "drawbacks": [
+      "Tight coupling",
+      "Limited reusability",
+      "Scaling issues"
+    ],
+    "use_cases": [
+      "Report generation",
+      "Data processing",
+      "Administrative interfaces"
+    ],
     "tags": [
       "enterprise",
       "domain-logic",

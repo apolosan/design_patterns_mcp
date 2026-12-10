@@ -4,11 +4,27 @@
     "name": "Checks-Effects-Interactions",
     "category": "Smart Contract Security",
     "description": "Prevents reentrancy attacks by ordering function execution Problem: Reentrancy attacks where external calls allow malicious state manipulation",
-    "when_to_use": "Order operations: checks → effects → interactions",
-    "benefits": "Prevents reentrancy, secure by design, industry standard",
-    "drawbacks": "Requires discipline, code refactoring needed",
-    "use_cases": "Withdrawal functions, ETH transfers, external calls in DeFi",
     "complexity": "Low",
+    "when_to_use": [
+      "Order operations: checks → effects → interactions"
+    ],
+    "benefits": [
+      "Prevents reentrancy, secure by design, industry standard",
+      "Prevents reentrancy",
+      "secure by design",
+      "industry standard"
+    ],
+    "drawbacks": [
+      "Requires discipline, code refactoring needed",
+      "Requires discipline",
+      "code refactoring needed"
+    ],
+    "use_cases": [
+      "Withdrawal functions, ETH transfers, external calls in DeFi",
+      "Withdrawal functions",
+      "ETH transfers",
+      "external calls in DeFi"
+    ],
     "tags": [
       "security",
       "reentrancy",

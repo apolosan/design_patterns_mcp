@@ -4,11 +4,27 @@
     "name": "Parallel Loops",
     "category": "Concurrency",
     "description": "Executes loop iterations concurrently across multiple threads",
-    "when_to_use": "Independent iterations\nCPU-intensive loops\nData parallelism",
-    "benefits": "Performance improvement\nSimple implementation\nScalability",
-    "drawbacks": "Load balancing\nOverhead for small loops\nShared data issues",
-    "use_cases": "Array processing\nMathematical computations\nImage processing",
     "complexity": "Low",
+    "when_to_use": [
+      "Independent iterations",
+      "CPU-intensive loops",
+      "Data parallelism"
+    ],
+    "benefits": [
+      "Performance improvement",
+      "Simple implementation",
+      "Scalability"
+    ],
+    "drawbacks": [
+      "Load balancing",
+      "Overhead for small loops",
+      "Shared data issues"
+    ],
+    "use_cases": [
+      "Array processing",
+      "Mathematical computations",
+      "Image processing"
+    ],
     "tags": [
       "concurrency",
       "loops",

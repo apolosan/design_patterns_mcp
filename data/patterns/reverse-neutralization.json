@@ -1,0 +1,51 @@
+[
+  {
+    "id": "reverse-neutralization",
+    "name": "Reverse Neutralization",
+    "category": "AI/ML",
+    "complexity": "Medium",
+    "description": "Generates content in a personal or brand style by first having a general model write a neutral version, then passing it through a small fine-tuned model trained to turn neutral text back into the desired style.",
+    "when_to_use": [
+      "You have many samples of the target style but no hand-made input and output pairs",
+      "Zero-shot prompting cannot reproduce the style",
+      "The style must be applied after content is generated"
+    ],
+    "benefits": [
+      "Creates training pairs automatically by neutralizing existing samples",
+      "Separates what to say from how to say it",
+      "The style model can be small and cheap"
+    ],
+    "drawbacks": [
+      "Needs a fine-tuning step and a sample corpus",
+      "Neutralization can lose details that carry style",
+      "Two model calls per generation"
+    ],
+    "use_cases": [
+      "Writing letters or emails in your own voice",
+      "Brand voice for generated content",
+      "Persona consistency in assistants"
+    ],
+    "tags": [
+      "llm",
+      "style",
+      "fine-tuning",
+      "postprocessing",
+      "personalization"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 2, Pattern 4: Reverse Neutralization",
+    "relationships": [
+      {
+        "targetPatternId": "style-transfer",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Both control style by example; reverse neutralization builds the pairs from unpaired samples"
+      },
+      {
+        "targetPatternId": "fine-tuning-pattern",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "The neutral-to-style model is fine-tuned"
+      }
+    ]
+  }
+]

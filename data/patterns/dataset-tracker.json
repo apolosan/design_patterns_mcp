@@ -4,16 +4,28 @@
     "name": "Dataset Tracker",
     "category": "Data Observability",
     "description": "The Dataset Tracker provides lineage tracking for datasets.",
-    "when_to_use": "[\"Data lineage\",\"Dataset tracking\"]",
-    "benefits": "[\"Lineage visibility\",\"Impact analysis\"]",
-    "drawbacks": "[\"Tracking overhead\",\"Complexity\"]",
-    "use_cases": "[\"Data lineage\",\"Impact analysis\"]",
     "complexity": "High",
+    "when_to_use": [
+      "Data lineage",
+      "Dataset tracking"
+    ],
+    "benefits": [
+      "Lineage visibility",
+      "Impact analysis"
+    ],
+    "drawbacks": [
+      "Tracking overhead",
+      "Complexity"
+    ],
+    "use_cases": [
+      "Data lineage",
+      "Impact analysis"
+    ],
     "tags": [
-      "[\"data-observability\"",
-      "\"tracker\"",
-      "\"dataset\"",
-      "\"data-engineering\"]"
+      "data-observability",
+      "tracker",
+      "dataset",
+      "data-engineering"
     ]
   }
 ]

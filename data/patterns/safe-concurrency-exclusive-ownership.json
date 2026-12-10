@@ -4,11 +4,31 @@
     "name": "Safe Concurrency with Exclusive Ownership",
     "category": "Concurrency",
     "description": "Avoiding the need for runtime concurrent mechanisms through exclusive ownership",
-    "when_to_use": "Memory safety\nThread safety\nPerformance optimization\nLock-free algorithms",
-    "benefits": "No data races\nNo locks needed\nBetter performance\nMemory safety",
-    "drawbacks": "Ownership complexity\nBorrow checker overhead\nLearning curve\nCode complexity",
-    "use_cases": "Resource management\nState machines\nLock-free data structures\nMemory-safe systems",
     "complexity": "High",
+    "when_to_use": [
+      "Memory safety",
+      "Thread safety",
+      "Performance optimization",
+      "Lock-free algorithms"
+    ],
+    "benefits": [
+      "No data races",
+      "No locks needed",
+      "Better performance",
+      "Memory safety"
+    ],
+    "drawbacks": [
+      "Ownership complexity",
+      "Borrow checker overhead",
+      "Learning curve",
+      "Code complexity"
+    ],
+    "use_cases": [
+      "Resource management",
+      "State machines",
+      "Lock-free data structures",
+      "Memory-safe systems"
+    ],
     "tags": [
       "concurrency",
       "ownership",

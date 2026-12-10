@@ -4,11 +4,32 @@
     "name": "Off-Chain Governance (Snapshot)",
     "category": "DAO Governance",
     "description": "Gas-free voting using off-chain signatures. Execution via multisig or timelock after vote passes.",
-    "when_to_use": "Large DAOs, frequent polls, gas-free participation",
-    "benefits": "Zero gas fees, faster voting, higher participation, flexible strategies",
-    "drawbacks": "Requires off-chain infrastructure, manual execution, centralization risk",
-    "use_cases": "Most major DAOs, signaling votes, community polls",
     "complexity": "Medium",
+    "when_to_use": [
+      "Large DAOs, frequent polls, gas-free participation",
+      "Large DAOs",
+      "frequent polls",
+      "gas-free participation"
+    ],
+    "benefits": [
+      "Zero gas fees, faster voting, higher participation, flexible strategies",
+      "Zero gas fees",
+      "faster voting",
+      "higher participation",
+      "flexible strategies"
+    ],
+    "drawbacks": [
+      "Requires off-chain infrastructure, manual execution, centralization risk",
+      "Requires off-chain infrastructure",
+      "manual execution",
+      "centralization risk"
+    ],
+    "use_cases": [
+      "Most major DAOs, signaling votes, community polls",
+      "Most major DAOs",
+      "signaling votes",
+      "community polls"
+    ],
     "tags": [
       "dao",
       "governance",

@@ -4,11 +4,28 @@
     "name": "Immutability Pattern",
     "category": "Functional",
     "description": "Ensures objects cannot be modified after creation",
-    "when_to_use": "Thread safety\nPredictable state\nFunctional programming",
-    "benefits": "Thread safety\nNo side effects\nCacheable\nPredictable",
-    "drawbacks": "Memory overhead\nPerformance cost\nLearning curve",
-    "use_cases": "Value objects\nConfiguration\nShared state",
     "complexity": "Medium",
+    "when_to_use": [
+      "Thread safety",
+      "Predictable state",
+      "Functional programming"
+    ],
+    "benefits": [
+      "Thread safety",
+      "No side effects",
+      "Cacheable",
+      "Predictable"
+    ],
+    "drawbacks": [
+      "Memory overhead",
+      "Performance cost",
+      "Learning curve"
+    ],
+    "use_cases": [
+      "Value objects",
+      "Configuration",
+      "Shared state"
+    ],
     "tags": [
       "immutable",
       "thread-safety",

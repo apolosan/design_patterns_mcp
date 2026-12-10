@@ -109,7 +109,16 @@ export class DatabaseManager {
           }
           const data = this.db.export();
           const buffer = Buffer.from(data);
-          await fs.promises.writeFile(this.config.filename, buffer);
+          // Gravação atômica: se o processo for encerrado no meio (o Claude Code faz isso),
+          // o arquivo anterior permanece íntegro em vez de ficar truncado.
+          const tmpFile = `${this.config.filename}.${process.pid}.tmp`;
+          try {
+            await fs.promises.writeFile(tmpFile, buffer);
+            await fs.promises.rename(tmpFile, this.config.filename);
+          } catch (writeError) {
+            await fs.promises.rm(tmpFile, { force: true });
+            throw writeError;
+          }
           logger.info('database-manager', `Database exported to ${this.config.filename}`);
         }
 

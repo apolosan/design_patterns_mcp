@@ -4,11 +4,31 @@
     "name": "On-Chain Aggregation Pattern",
     "category": "Blockchain",
     "description": "Aggregates off-chain transactions and publishes proofs on-chain for scalability and cost reduction",
-    "when_to_use": "High-volume transactions\nLayer-2 solutions\nPayment channels\nRollups",
-    "benefits": "Scalability\nCost reduction\nThroughput increase\nPrivacy preservation",
-    "drawbacks": "Complexity\nData availability\nWithdrawal delays\nChallenge periods",
-    "use_cases": "Rollups\nPayment channels\nBatch payments\nAggregated proofs",
     "complexity": "Very High",
+    "when_to_use": [
+      "High-volume transactions",
+      "Layer-2 solutions",
+      "Payment channels",
+      "Rollups"
+    ],
+    "benefits": [
+      "Scalability",
+      "Cost reduction",
+      "Throughput increase",
+      "Privacy preservation"
+    ],
+    "drawbacks": [
+      "Complexity",
+      "Data availability",
+      "Withdrawal delays",
+      "Challenge periods"
+    ],
+    "use_cases": [
+      "Rollups",
+      "Payment channels",
+      "Batch payments",
+      "Aggregated proofs"
+    ],
     "tags": [
       "blockchain",
       "aggregation",
@@ -23,7 +43,7 @@
     },
     "relationships": [
       {
-        "target_pattern_id": "rollup",
+        "target_pattern_id": "zk-rollup",
         "type": "uses",
         "description": "Rollups use on-chain aggregation for L2 scaling"
       },

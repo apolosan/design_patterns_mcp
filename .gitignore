@@ -220,3 +220,10 @@ data/.git/
 # SQLite temp files created by sql.js test fixtures (root-level)
 /:memory:*
 
+
+# Plugin do Claude Code: artefatos gerados por scripts/build-plugin.mjs que o marketplace distribui via git
+!/plugin/dist/
+!/plugin/data/
+!/plugin/data/design-patterns.db
+!/plugin/.mcp.json
+!/plugin/skills/**/*.md

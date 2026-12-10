@@ -4,11 +4,30 @@
     "name": "Eternal Storage Pattern",
     "category": "Smart Contract Upgradeability",
     "description": "Separate storage from logic for upgradeability. Storage contract persists, logic contracts can be replaced.",
-    "when_to_use": "Legacy systems, maximum upgrade flexibility, simple separation of concerns",
-    "benefits": "Clean separation, simple upgrades, storage persistence",
-    "drawbacks": "Verbose, gas-intensive, less common now (proxies preferred)",
-    "use_cases": "Early upgradeable contracts, maximum flexibility requirements",
     "complexity": "Medium",
+    "when_to_use": [
+      "Legacy systems, maximum upgrade flexibility, simple separation of concerns",
+      "Legacy systems",
+      "maximum upgrade flexibility",
+      "simple separation of concerns"
+    ],
+    "benefits": [
+      "Clean separation, simple upgrades, storage persistence",
+      "Clean separation",
+      "simple upgrades",
+      "storage persistence"
+    ],
+    "drawbacks": [
+      "Verbose, gas-intensive, less common now (proxies preferred)",
+      "Verbose",
+      "gas-intensive",
+      "less common now (proxies preferred)"
+    ],
+    "use_cases": [
+      "Early upgradeable contracts, maximum flexibility requirements",
+      "Early upgradeable contracts",
+      "maximum flexibility requirements"
+    ],
     "tags": [
       "upgradeability",
       "storage",

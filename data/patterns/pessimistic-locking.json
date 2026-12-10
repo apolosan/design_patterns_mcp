@@ -4,11 +4,27 @@
     "name": "Pessimistic Locking",
     "category": "Data Access",
     "description": "Locks resources immediately when accessed to prevent conflicts",
-    "when_to_use": "High conflict scenarios\nCritical data\nStrong consistency",
-    "benefits": "Prevents conflicts\nData consistency\nSimple conflict resolution",
-    "drawbacks": "Reduced performance\nDeadlock risk\nLimited scalability",
-    "use_cases": "Financial systems\nInventory management\nCritical updates",
     "complexity": "Medium",
+    "when_to_use": [
+      "High conflict scenarios",
+      "Critical data",
+      "Strong consistency"
+    ],
+    "benefits": [
+      "Prevents conflicts",
+      "Data consistency",
+      "Simple conflict resolution"
+    ],
+    "drawbacks": [
+      "Reduced performance",
+      "Deadlock risk",
+      "Limited scalability"
+    ],
+    "use_cases": [
+      "Financial systems",
+      "Inventory management",
+      "Critical updates"
+    ],
     "tags": [
       "data-access",
       "concurrency",

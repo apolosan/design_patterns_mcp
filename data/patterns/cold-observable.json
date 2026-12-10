@@ -4,11 +4,27 @@
     "name": "Cold Observable Pattern",
     "category": "Reactive",
     "description": "Observable that starts emitting values only when subscribed to",
-    "when_to_use": "On-demand data\nIndependent streams\nHTTP requests",
-    "benefits": "On-demand execution\nIndependent streams\nResource control",
-    "drawbacks": "Multiple executions\nResource duplication\nTiming differences",
-    "use_cases": "HTTP requests\nFile reads\nDatabase queries",
     "complexity": "Low",
+    "when_to_use": [
+      "On-demand data",
+      "Independent streams",
+      "HTTP requests"
+    ],
+    "benefits": [
+      "On-demand execution",
+      "Independent streams",
+      "Resource control"
+    ],
+    "drawbacks": [
+      "Multiple executions",
+      "Resource duplication",
+      "Timing differences"
+    ],
+    "use_cases": [
+      "HTTP requests",
+      "File reads",
+      "Database queries"
+    ],
     "tags": [
       "reactive",
       "cold",

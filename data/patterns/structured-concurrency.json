@@ -4,11 +4,19 @@
     "name": "Structured Concurrency Pattern",
     "category": "Concurrency",
     "description": "Manages coroutine lifecycles with automatic cancellation and error propagation through structured scopes",
-    "when_to_use": "Complex async operations, resource management, error handling, nested coroutines",
-    "benefits": "Automatic cleanup, error propagation, lifecycle management, prevents resource leaks",
-    "drawbacks": "Requires suspend functions, coroutine scope management, hierarchical structure",
-    "use_cases": "API calls, file operations, database transactions, complex workflows",
     "complexity": "Medium",
+    "when_to_use": [
+      "Complex async operations, resource management, error handling, nested coroutines"
+    ],
+    "benefits": [
+      "Automatic cleanup, error propagation, lifecycle management, prevents resource leaks"
+    ],
+    "drawbacks": [
+      "Requires suspend functions, coroutine scope management, hierarchical structure"
+    ],
+    "use_cases": [
+      "API calls, file operations, database transactions, complex workflows"
+    ],
     "tags": [
       "concurrency",
       "kotlin",

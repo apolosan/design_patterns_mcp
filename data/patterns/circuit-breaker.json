@@ -4,11 +4,28 @@
     "name": "Circuit Breaker",
     "category": "Cloud-Native",
     "description": "Prevents cascading failures by failing fast when service is unavailable",
-    "when_to_use": "Distributed systems\nExternal service calls\nFault tolerance",
-    "benefits": "Fail fast\nSystem stability\nResource protection\nGraceful degradation",
-    "drawbacks": "Additional complexity\nConfiguration tuning\nFalse positives",
-    "use_cases": "Microservices\nAPI gateways\nExternal integrations",
     "complexity": "Medium",
+    "when_to_use": [
+      "Distributed systems",
+      "External service calls",
+      "Fault tolerance"
+    ],
+    "benefits": [
+      "Fail fast",
+      "System stability",
+      "Resource protection",
+      "Graceful degradation"
+    ],
+    "drawbacks": [
+      "Additional complexity",
+      "Configuration tuning",
+      "False positives"
+    ],
+    "use_cases": [
+      "Microservices",
+      "API gateways",
+      "External integrations"
+    ],
     "tags": [
       "fault-tolerance",
       "resilience",

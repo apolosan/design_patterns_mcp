@@ -1,0 +1,57 @@
+[
+  {
+    "id": "indexing-at-scale",
+    "name": "Indexing at Scale",
+    "category": "AI/ML",
+    "complexity": "High",
+    "description": "Keeps a production RAG index trustworthy over time with metadata filters for disambiguation, freshness and conflict handling, plus a process to update, deprecate and re-embed documents.",
+    "when_to_use": [
+      "The knowledge base is large, changes, or holds contradictory documents",
+      "Terms mean different things across domains",
+      "Answers must reflect the latest information"
+    ],
+    "benefits": [
+      "Better disambiguation through metadata filtering",
+      "Controls staleness and contradictions",
+      "Keeps quality from degrading as the corpus grows"
+    ],
+    "drawbacks": [
+      "Needs metadata design and ongoing maintenance",
+      "Re-embedding and reindexing cost compute",
+      "More moving parts than a proof of concept"
+    ],
+    "use_cases": [
+      "Enterprise knowledge bases with versioned documents",
+      "Support articles that get superseded",
+      "Multi-domain corpora with ambiguous terms"
+    ],
+    "tags": [
+      "rag",
+      "indexing",
+      "metadata",
+      "freshness",
+      "production"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 4, Pattern 8: Indexing at Scale",
+    "relationships": [
+      {
+        "targetPatternId": "rag-pattern",
+        "type": "extends",
+        "strength": 0.7,
+        "description": "Applies production concerns to the basic RAG index"
+      },
+      {
+        "targetPatternId": "embeddings-pattern",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "Documents are re-embedded when they change"
+      },
+      {
+        "targetPatternId": "vector-search",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "Metadata filters combine with vector search"
+      }
+    ]
+  }
+]

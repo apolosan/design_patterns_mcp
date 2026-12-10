@@ -4,6 +4,7 @@
     "name": "Schema Compatibility Enforcer",
     "category": "Data Engineering",
     "description": "Validates producer/consumer schema compatibility (backward, forward, full) before deployment. Blocks incompatible changes from breaking downstream consumers and provides guidance on acceptable evolution paths.",
+    "complexity": "Medium",
     "when_to_use": [
       "Multiple consumers depend on a producer's schema",
       "Schema registry or contract-first workflow",
@@ -24,7 +25,6 @@
       "OpenAPI breaking-change detection",
       "Parquet schema evolution"
     ],
-    "complexity": "Medium",
     "tags": [
       "data-engineering",
       "schema",

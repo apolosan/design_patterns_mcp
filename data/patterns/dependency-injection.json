@@ -4,11 +4,30 @@
     "name": "Dependency Injection",
     "category": "Creational",
     "description": "A class accepts the objects it requires from an injector instead of creating the objects directly",
-    "when_to_use": "Loose coupling\nTestability\nModular architecture\nConfiguration management",
-    "benefits": "Loose coupling\nEasy testing\nConfiguration flexibility\nDependency management",
-    "drawbacks": "Increased complexity\nLearning curve\nRuntime overhead",
-    "use_cases": "Service containers\nFramework configuration\nUnit testing\nPlugin systems",
     "complexity": "Medium",
+    "when_to_use": [
+      "Loose coupling",
+      "Testability",
+      "Modular architecture",
+      "Configuration management"
+    ],
+    "benefits": [
+      "Loose coupling",
+      "Easy testing",
+      "Configuration flexibility",
+      "Dependency management"
+    ],
+    "drawbacks": [
+      "Increased complexity",
+      "Learning curve",
+      "Runtime overhead"
+    ],
+    "use_cases": [
+      "Service containers",
+      "Framework configuration",
+      "Unit testing",
+      "Plugin systems"
+    ],
     "tags": [
       "creational",
       "dependency-injection",

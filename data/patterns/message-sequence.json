@@ -4,11 +4,27 @@
     "name": "Message Sequence",
     "category": "Integration",
     "description": "Ensures messages are processed in correct order",
-    "when_to_use": "Order dependencies\nSequential processing\nState consistency",
-    "benefits": "Order preservation\nConsistency\nPredictable processing",
-    "drawbacks": "Performance bottleneck\nSingle-threaded processing\nComplexity",
-    "use_cases": "Financial transactions\nState machines\nOrdered processing",
     "complexity": "High",
+    "when_to_use": [
+      "Order dependencies",
+      "Sequential processing",
+      "State consistency"
+    ],
+    "benefits": [
+      "Order preservation",
+      "Consistency",
+      "Predictable processing"
+    ],
+    "drawbacks": [
+      "Performance bottleneck",
+      "Single-threaded processing",
+      "Complexity"
+    ],
+    "use_cases": [
+      "Financial transactions",
+      "State machines",
+      "Ordered processing"
+    ],
     "tags": [
       "integration",
       "ordering",

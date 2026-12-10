@@ -4,11 +4,27 @@
     "name": "Subclass Sandbox",
     "category": "Game Development",
     "description": "Provides set of operations that subclass can combine to define behavior",
-    "when_to_use": "Power-up systems\nSpell systems\nAbility frameworks",
-    "benefits": "Code reuse\nFlexible combinations\nSafe operations",
-    "drawbacks": "Limited flexibility\nBase class complexity\nTight coupling",
-    "use_cases": "Power-ups\nSpells\nCharacter abilities",
     "complexity": "Medium",
+    "when_to_use": [
+      "Power-up systems",
+      "Spell systems",
+      "Ability frameworks"
+    ],
+    "benefits": [
+      "Code reuse",
+      "Flexible combinations",
+      "Safe operations"
+    ],
+    "drawbacks": [
+      "Limited flexibility",
+      "Base class complexity",
+      "Tight coupling"
+    ],
+    "use_cases": [
+      "Power-ups",
+      "Spells",
+      "Character abilities"
+    ],
     "tags": [
       "game",
       "inheritance",

@@ -4,11 +4,28 @@
     "name": "Bulkhead Pattern",
     "category": "Cloud-Native",
     "description": "Isolates critical resources to prevent total system failure",
-    "when_to_use": "Resource isolation\nFault containment\nCritical systems",
-    "benefits": "Fault isolation\nResource protection\nImproved reliability\nGraceful degradation",
-    "drawbacks": "Resource overhead\nComplexity\nManagement overhead",
-    "use_cases": "Thread pools\nConnection pools\nService isolation",
     "complexity": "Medium",
+    "when_to_use": [
+      "Resource isolation",
+      "Fault containment",
+      "Critical systems"
+    ],
+    "benefits": [
+      "Fault isolation",
+      "Resource protection",
+      "Improved reliability",
+      "Graceful degradation"
+    ],
+    "drawbacks": [
+      "Resource overhead",
+      "Complexity",
+      "Management overhead"
+    ],
+    "use_cases": [
+      "Thread pools",
+      "Connection pools",
+      "Service isolation"
+    ],
     "tags": [
       "isolation",
       "resilience",

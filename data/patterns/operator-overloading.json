@@ -4,11 +4,19 @@
     "name": "Operator Overloading Pattern",
     "category": "Structural",
     "description": "Custom operators for domain-specific operations to improve readability",
-    "when_to_use": "Mathematical types, collections, DSLs, domain-specific languages",
-    "benefits": "Expressive syntax, type safety, readability, domain modeling",
-    "drawbacks": "Abuse potential, learning curve, debugging complexity, operator precedence",
-    "use_cases": "Vectors, matrices, custom collections, DSLs, mathematical types",
     "complexity": "Medium",
+    "when_to_use": [
+      "Mathematical types, collections, DSLs, domain-specific languages"
+    ],
+    "benefits": [
+      "Expressive syntax, type safety, readability, domain modeling"
+    ],
+    "drawbacks": [
+      "Abuse potential, learning curve, debugging complexity, operator precedence"
+    ],
+    "use_cases": [
+      "Vectors, matrices, custom collections, DSLs, mathematical types"
+    ],
     "tags": [
       "kotlin",
       "operator",

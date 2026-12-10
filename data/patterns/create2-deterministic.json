@@ -4,11 +4,31 @@
     "name": "CREATE2 Deterministic Deployment",
     "category": "Smart Contract Factory",
     "description": "Deploy contracts to predictable addresses. Same address across chains, counterfactual instantiation.",
-    "when_to_use": "Cross-chain same address, counterfactual contracts, predictable deployment",
-    "benefits": "Address known before deployment, cross-chain consistency, counterfactual",
-    "drawbacks": "Salt management, deployment complexity, address collision risk",
-    "use_cases": "Multi-chain protocols, factory patterns, deterministic addresses",
     "complexity": "Medium",
+    "when_to_use": [
+      "Cross-chain same address, counterfactual contracts, predictable deployment",
+      "Cross-chain same address",
+      "counterfactual contracts",
+      "predictable deployment"
+    ],
+    "benefits": [
+      "Address known before deployment, cross-chain consistency, counterfactual",
+      "Address known before deployment",
+      "cross-chain consistency",
+      "counterfactual"
+    ],
+    "drawbacks": [
+      "Salt management, deployment complexity, address collision risk",
+      "Salt management",
+      "deployment complexity",
+      "address collision risk"
+    ],
+    "use_cases": [
+      "Multi-chain protocols, factory patterns, deterministic addresses",
+      "Multi-chain protocols",
+      "factory patterns",
+      "deterministic addresses"
+    ],
     "tags": [
       "factory",
       "create2",

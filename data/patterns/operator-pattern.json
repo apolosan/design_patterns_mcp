@@ -2,13 +2,33 @@
   {
     "id": "operator-pattern",
     "name": "Operator Pattern",
-    "category": "Cloud Native",
+    "category": "Cloud-Native",
     "description": "Extends Kubernetes with domain-specific automation for managing stateful applications",
-    "when_to_use": "Database management\nMessage queue operations\nStateful applications\nComplex orchestration in Kubernetes",
-    "benefits": "Domain-specific automation\nSelf-healing\nOperational consistency\nCustom resource management",
-    "drawbacks": "Development complexity\nTesting challenges\nVersion compatibility\nOperator maintenance",
-    "use_cases": "Database operators\nBackup and restore\nScaling automation\nCustom controllers",
     "complexity": "High",
+    "when_to_use": [
+      "Database management",
+      "Message queue operations",
+      "Stateful applications",
+      "Complex orchestration in Kubernetes"
+    ],
+    "benefits": [
+      "Domain-specific automation",
+      "Self-healing",
+      "Operational consistency",
+      "Custom resource management"
+    ],
+    "drawbacks": [
+      "Development complexity",
+      "Testing challenges",
+      "Version compatibility",
+      "Operator maintenance"
+    ],
+    "use_cases": [
+      "Database operators",
+      "Backup and restore",
+      "Scaling automation",
+      "Custom controllers"
+    ],
     "tags": [
       "cloud-native",
       "kubernetes",

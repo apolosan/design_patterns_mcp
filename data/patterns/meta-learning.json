@@ -4,11 +4,28 @@
     "name": "Meta-Learning",
     "category": "AI/ML",
     "description": "Learns how to learn, enabling fast adaptation to new tasks",
-    "when_to_use": "Few examples available\nFast adaptation needed\nMultiple related tasks",
-    "benefits": "Fast adaptation\nSample efficiency\nGeneralization\nTask diversity",
-    "drawbacks": "Complex implementation\nMeta-training required\nTask distribution dependency",
-    "use_cases": "Few-shot learning\nPersonalization\nRapid adaptation",
     "complexity": "Very High",
+    "when_to_use": [
+      "Few examples available",
+      "Fast adaptation needed",
+      "Multiple related tasks"
+    ],
+    "benefits": [
+      "Fast adaptation",
+      "Sample efficiency",
+      "Generalization",
+      "Task diversity"
+    ],
+    "drawbacks": [
+      "Complex implementation",
+      "Meta-training required",
+      "Task distribution dependency"
+    ],
+    "use_cases": [
+      "Few-shot learning",
+      "Personalization",
+      "Rapid adaptation"
+    ],
     "tags": [
       "meta-learning",
       "adaptation",

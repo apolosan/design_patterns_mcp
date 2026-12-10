@@ -1,0 +1,50 @@
+[
+  {
+    "id": "shift-left-testing",
+    "name": "Shift-Left Testing",
+    "category": "Testing",
+    "complexity": "Medium",
+    "description": "Moves testing earlier in the development lifecycle through test-driven development, frequent continuous integration runs and collaboration between developers and testers, so defects are found when they are cheapest to fix.",
+    "when_to_use": [
+      "Defects are discovered late, near release",
+      "Feedback from testing arrives too slowly",
+      "Developers and testers work in separate phases"
+    ],
+    "benefits": [
+      "Cheaper defect fixes",
+      "Faster feedback loops",
+      "Better testability of the design"
+    ],
+    "drawbacks": [
+      "Needs cultural change and skills",
+      "Requires solid automation up front",
+      "Can give false confidence if tests are shallow"
+    ],
+    "use_cases": [
+      "Adopting TDD and CI",
+      "Reviewing requirements for testability",
+      "Running unit and API tests on every commit"
+    ],
+    "tags": [
+      "testing",
+      "shift-left",
+      "tdd",
+      "continuous-integration"
+    ],
+    "source": "Saini, Mastering Design Patterns for Layered Testing (Orange Education), Chapter 1, Shift-Left Testing Strategies",
+    "relationships": [
+      {
+        "targetPatternId": "feedback-focused-testing",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Both aim to shorten the time to useful test feedback"
+      },
+      {
+        "targetPatternId": "layered-testing",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Lower layers make early testing practical"
+      }
+    ]
+  }
+]

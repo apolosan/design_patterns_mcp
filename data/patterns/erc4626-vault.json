@@ -4,11 +4,30 @@
     "name": "ERC-4626 Tokenized Vault",
     "category": "DeFi Vault",
     "description": "Standard vault interface for yield-bearing tokens",
-    "when_to_use": "Yield vaults, strategy vaults, composable DeFi",
-    "benefits": "Composability, standardization, tooling ecosystem",
-    "drawbacks": "Still evolving, integration overhead",
-    "use_cases": "Yearn vaults, strategy execution, standardized yields",
     "complexity": "Medium",
+    "when_to_use": [
+      "Yield vaults, strategy vaults, composable DeFi",
+      "Yield vaults",
+      "strategy vaults",
+      "composable DeFi"
+    ],
+    "benefits": [
+      "Composability, standardization, tooling ecosystem",
+      "Composability",
+      "standardization",
+      "tooling ecosystem"
+    ],
+    "drawbacks": [
+      "Still evolving, integration overhead",
+      "Still evolving",
+      "integration overhead"
+    ],
+    "use_cases": [
+      "Yearn vaults, strategy execution, standardized yields",
+      "Yearn vaults",
+      "strategy execution",
+      "standardized yields"
+    ],
     "tags": [
       "defi",
       "vault",

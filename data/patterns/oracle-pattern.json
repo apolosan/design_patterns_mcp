@@ -4,11 +4,31 @@
     "name": "Oracle Pattern",
     "category": "Blockchain",
     "description": "Provides external data to smart contracts in a decentralized and trustless manner",
-    "when_to_use": "DeFi price feeds\nInsurance claim verification\nSports betting\nAny external data need",
-    "benefits": "Trustless data\nDecentralization\nMultiple sources\nEconomic security",
-    "drawbacks": "Centralization risk\nLatency\nCost\nData quality",
-    "use_cases": "Price feeds\nWeather data\nSports results\nIoT data",
     "complexity": "High",
+    "when_to_use": [
+      "DeFi price feeds",
+      "Insurance claim verification",
+      "Sports betting",
+      "Any external data need"
+    ],
+    "benefits": [
+      "Trustless data",
+      "Decentralization",
+      "Multiple sources",
+      "Economic security"
+    ],
+    "drawbacks": [
+      "Centralization risk",
+      "Latency",
+      "Cost",
+      "Data quality"
+    ],
+    "use_cases": [
+      "Price feeds",
+      "Weather data",
+      "Sports results",
+      "IoT data"
+    ],
     "tags": [
       "blockchain",
       "oracle",

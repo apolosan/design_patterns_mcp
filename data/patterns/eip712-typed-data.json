@@ -4,11 +4,33 @@
     "name": "EIP-712 Typed Structured Data",
     "category": "Security",
     "description": "Secure off-chain signing with human-readable structured data. Domain separation, wallet display.",
-    "when_to_use": "Meta-transactions, permits, DAO voting, off-chain signatures",
-    "benefits": "Human-readable, domain separation, wallet support, security",
-    "drawbacks": "Implementation complexity, requires wallet support",
-    "use_cases": "ERC-20 Permit, gasless approvals, Snapshot voting, NFT minting",
     "complexity": "Medium",
+    "when_to_use": [
+      "Meta-transactions, permits, DAO voting, off-chain signatures",
+      "Meta-transactions",
+      "permits",
+      "DAO voting",
+      "off-chain signatures"
+    ],
+    "benefits": [
+      "Human-readable, domain separation, wallet support, security",
+      "Human-readable",
+      "domain separation",
+      "wallet support",
+      "security"
+    ],
+    "drawbacks": [
+      "Implementation complexity, requires wallet support",
+      "Implementation complexity",
+      "requires wallet support"
+    ],
+    "use_cases": [
+      "ERC-20 Permit, gasless approvals, Snapshot voting, NFT minting",
+      "ERC-20 Permit",
+      "gasless approvals",
+      "Snapshot voting",
+      "NFT minting"
+    ],
     "tags": [
       "security",
       "eip-712",

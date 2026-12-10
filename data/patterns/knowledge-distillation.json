@@ -4,11 +4,30 @@
     "name": "Knowledge Distillation",
     "category": "Machine Learning",
     "description": "Technique to transfer knowledge from a large, complex model (teacher) to a smaller, simpler model (student) for efficient deployment",
-    "when_to_use": "Need for model compression\nEdge device deployment\nReduced inference time\nMaintaining model accuracy",
-    "benefits": "Smaller model size\nFaster inference\nLower computational requirements\nRetained performance",
-    "drawbacks": "Requires training two models\nPotential accuracy loss\nComplex hyperparameter tuning",
-    "use_cases": "Mobile applications\nIoT devices\nReal-time systems\nResource-constrained environments",
     "complexity": "High",
+    "when_to_use": [
+      "Need for model compression",
+      "Edge device deployment",
+      "Reduced inference time",
+      "Maintaining model accuracy"
+    ],
+    "benefits": [
+      "Smaller model size",
+      "Faster inference",
+      "Lower computational requirements",
+      "Retained performance"
+    ],
+    "drawbacks": [
+      "Requires training two models",
+      "Potential accuracy loss",
+      "Complex hyperparameter tuning"
+    ],
+    "use_cases": [
+      "Mobile applications",
+      "IoT devices",
+      "Real-time systems",
+      "Resource-constrained environments"
+    ],
     "tags": [
       "machine-learning",
       "model-compression",

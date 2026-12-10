@@ -1,0 +1,57 @@
+[
+  {
+    "id": "deep-search",
+    "name": "Deep Search",
+    "category": "AI/ML",
+    "complexity": "High",
+    "description": "Runs an iterative loop of retrieval and reasoning that decides what is still missing, queries more sources (enterprise stores and web tools) and stops when the answer is good enough or the time and cost budget ends.",
+    "when_to_use": [
+      "Questions need information from several sources and steps",
+      "A single retrieve-then-generate pass is not enough",
+      "You can afford minutes of latency and more tokens"
+    ],
+    "benefits": [
+      "Answers complex research questions",
+      "Adapts the search plan to what was found",
+      "Can combine private knowledge and public search"
+    ],
+    "drawbacks": [
+      "High latency and token cost",
+      "Needs a stopping rule and budget control",
+      "Errors compound across iterations"
+    ],
+    "use_cases": [
+      "Market or literature research reports",
+      "Due-diligence questions",
+      "Multi-hop enterprise questions"
+    ],
+    "tags": [
+      "rag",
+      "agents",
+      "research",
+      "iterative-retrieval",
+      "reasoning"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 4, Pattern 12: Deep Search",
+    "relationships": [
+      {
+        "targetPatternId": "rag-pattern",
+        "type": "extends",
+        "strength": 0.7,
+        "description": "Turns single-pass RAG into an iterative loop"
+      },
+      {
+        "targetPatternId": "reflection-pattern",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "A thinking step decides what to retrieve next"
+      },
+      {
+        "targetPatternId": "tool-use-pattern",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "Search engines and enterprise tools supply information"
+      }
+    ]
+  }
+]

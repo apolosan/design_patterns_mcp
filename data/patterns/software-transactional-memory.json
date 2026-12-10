@@ -4,11 +4,27 @@
     "name": "Software Transactional Memory",
     "category": "Concurrency",
     "description": "Manages concurrent access to shared memory using transactions",
-    "when_to_use": "Complex synchronization\nDeadlock avoidance\nComposable operations",
-    "benefits": "Deadlock avoidance\nComposability\nSimplified reasoning",
-    "drawbacks": "Performance overhead\nComplex implementation\nMemory usage",
-    "use_cases": "Complex data structures\nFinancial systems\nDatabase systems",
     "complexity": "High",
+    "when_to_use": [
+      "Complex synchronization",
+      "Deadlock avoidance",
+      "Composable operations"
+    ],
+    "benefits": [
+      "Deadlock avoidance",
+      "Composability",
+      "Simplified reasoning"
+    ],
+    "drawbacks": [
+      "Performance overhead",
+      "Complex implementation",
+      "Memory usage"
+    ],
+    "use_cases": [
+      "Complex data structures",
+      "Financial systems",
+      "Database systems"
+    ],
     "tags": [
       "concurrency",
       "transactions",

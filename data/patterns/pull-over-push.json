@@ -4,11 +4,30 @@
     "name": "Pull Over Push Payment",
     "category": "Smart Contract Security",
     "description": "Users withdraw funds instead of contract pushing payments Problem: Push payments can fail and create DoS vulnerabilities",
-    "when_to_use": "Store pending payments, users withdraw when ready",
-    "benefits": "Prevents DoS, gas-efficient, user-controlled timing",
-    "drawbacks": "Users must actively withdraw, unclaimed funds",
-    "use_cases": "Auctions, crowdfunding, rewards, dividend distribution",
     "complexity": "Low",
+    "when_to_use": [
+      "Store pending payments, users withdraw when ready",
+      "Store pending payments",
+      "users withdraw when ready"
+    ],
+    "benefits": [
+      "Prevents DoS, gas-efficient, user-controlled timing",
+      "Prevents DoS",
+      "gas-efficient",
+      "user-controlled timing"
+    ],
+    "drawbacks": [
+      "Users must actively withdraw, unclaimed funds",
+      "Users must actively withdraw",
+      "unclaimed funds"
+    ],
+    "use_cases": [
+      "Auctions, crowdfunding, rewards, dividend distribution",
+      "Auctions",
+      "crowdfunding",
+      "rewards",
+      "dividend distribution"
+    ],
     "tags": [
       "security",
       "payment",

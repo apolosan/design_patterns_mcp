@@ -4,11 +4,26 @@
     "name": "On-Chain Enforceable Royalties",
     "category": "NFT Royalty",
     "description": "Restrict transfers to approved marketplaces that honor royalties. Cannot be bypassed.",
-    "when_to_use": "Creator-focused projects prioritizing royalty enforcement over liquidity",
-    "benefits": "Cannot be bypassed, guaranteed creator revenue",
-    "drawbacks": "Restricts transferability, reduces liquidity, marketplace whitelist required",
-    "use_cases": "Creator-first platforms, art with mandatory royalties",
     "complexity": "Medium",
+    "when_to_use": [
+      "Creator-focused projects prioritizing royalty enforcement over liquidity"
+    ],
+    "benefits": [
+      "Cannot be bypassed, guaranteed creator revenue",
+      "Cannot be bypassed",
+      "guaranteed creator revenue"
+    ],
+    "drawbacks": [
+      "Restricts transferability, reduces liquidity, marketplace whitelist required",
+      "Restricts transferability",
+      "reduces liquidity",
+      "marketplace whitelist required"
+    ],
+    "use_cases": [
+      "Creator-first platforms, art with mandatory royalties",
+      "Creator-first platforms",
+      "art with mandatory royalties"
+    ],
     "tags": [
       "nft",
       "royalty",

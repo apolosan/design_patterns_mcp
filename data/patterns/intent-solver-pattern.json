@@ -4,11 +4,32 @@
     "name": "Intent Solver Pattern",
     "category": "Intent-Based Architecture",
     "description": "Users specify outcome, not execution path. Solvers compete to fulfill intents optimally.",
-    "when_to_use": "Complex multi-step operations, optimal execution, cross-chain",
-    "benefits": "Simplified UX, optimal execution, solver competition",
-    "drawbacks": "Requires solver network, execution uncertainty, new paradigm",
-    "use_cases": "UniswapX, CoW Protocol, cross-chain swaps, complex DeFi",
     "complexity": "Very High",
+    "when_to_use": [
+      "Complex multi-step operations, optimal execution, cross-chain",
+      "Complex multi-step operations",
+      "optimal execution",
+      "cross-chain"
+    ],
+    "benefits": [
+      "Simplified UX, optimal execution, solver competition",
+      "Simplified UX",
+      "optimal execution",
+      "solver competition"
+    ],
+    "drawbacks": [
+      "Requires solver network, execution uncertainty, new paradigm",
+      "Requires solver network",
+      "execution uncertainty",
+      "new paradigm"
+    ],
+    "use_cases": [
+      "UniswapX, CoW Protocol, cross-chain swaps, complex DeFi",
+      "UniswapX",
+      "CoW Protocol",
+      "cross-chain swaps",
+      "complex DeFi"
+    ],
     "tags": [
       "intent",
       "solver",

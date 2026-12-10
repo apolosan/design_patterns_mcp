@@ -4,11 +4,31 @@
     "name": "Simplicity-Driven Testing",
     "category": "Testing",
     "description": "Test design pattern that prioritizes implementing simpler tests first to build momentum and establish a foundation before tackling complex scenarios",
-    "when_to_use": "Test automation initiation\nAgile development\nRapid deployment\nIncremental testing",
-    "benefits": "Quick wins\nReduced maintenance\nIncreased efficiency\nBetter coverage foundation",
-    "drawbacks": "May miss complex scenarios initially\nRequires careful planning\nPotential rework\nDelayed complex testing",
-    "use_cases": "Startup development\nAgile teams\nMVP testing\nIterative development",
     "complexity": "Low",
+    "when_to_use": [
+      "Test automation initiation",
+      "Agile development",
+      "Rapid deployment",
+      "Incremental testing"
+    ],
+    "benefits": [
+      "Quick wins",
+      "Reduced maintenance",
+      "Increased efficiency",
+      "Better coverage foundation"
+    ],
+    "drawbacks": [
+      "May miss complex scenarios initially",
+      "Requires careful planning",
+      "Potential rework",
+      "Delayed complex testing"
+    ],
+    "use_cases": [
+      "Startup development",
+      "Agile teams",
+      "MVP testing",
+      "Iterative development"
+    ],
     "tags": [
       "testing",
       "agile",

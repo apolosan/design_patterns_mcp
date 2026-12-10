@@ -4,11 +4,26 @@
     "name": "Bridge",
     "category": "Structural",
     "description": "Separates abstraction from implementation allowing both to vary independently",
-    "when_to_use": "Multiple implementations\nRuntime binding\nAvoid permanent binding",
-    "benefits": "Platform independence\nExtensibility\nHide implementation details",
-    "drawbacks": "Increased complexity\nIndirection",
-    "use_cases": "Graphics rendering\nDatabase drivers\nUI themes",
     "complexity": "Medium",
+    "when_to_use": [
+      "Multiple implementations",
+      "Runtime binding",
+      "Avoid permanent binding"
+    ],
+    "benefits": [
+      "Platform independence",
+      "Extensibility",
+      "Hide implementation details"
+    ],
+    "drawbacks": [
+      "Increased complexity",
+      "Indirection"
+    ],
+    "use_cases": [
+      "Graphics rendering",
+      "Database drivers",
+      "UI themes"
+    ],
     "tags": [
       "structural",
       "decoupling",

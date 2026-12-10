@@ -8,6 +8,19 @@
 
 ---
 
+## Fastest path: Claude Code plugin
+
+No build, Bun or network needed (the catalog and the embedding model are bundled):
+
+```text
+/plugin marketplace add apolosan/design_patterns_mcp
+/plugin install design-patterns@design-patterns-mcp
+```
+
+Then use `/design-patterns:recomendar <problem>`, `/design-patterns:detalhar <pattern>` or `/design-patterns:comparar <a> <b>`. Details are in the README section "Claude Code plugin".
+
+---
+
 ## Setup (Common)
 
 ### Using Bun (recommended)
@@ -28,7 +41,7 @@ npx tsc
 
 # Setup database
 node dist/cli/migrate.js
-node dist/cli/seed.js
+node dist/cli/seed.js            # add --force to re-apply files over existing rows
 node dist/cli/generate-embeddings.js
 node dist/cli/setup-relationships.js
 ```

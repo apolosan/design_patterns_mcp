@@ -4,6 +4,7 @@
     "name": "SLA Misses Detector",
     "category": "Data Engineering",
     "description": "Monitors pipeline SLA metrics (latency, completeness, freshness, error rate) and emits structured alerts when thresholds are breached. Distinguishes hard misses (page) from soft misses (ticket).",
+    "complexity": "Low",
     "when_to_use": [
       "Pipeline SLAs are contractual",
       "Downstream dashboards depend on freshness",
@@ -24,7 +25,6 @@
       "Latency SLA for streaming pipelines",
       "Completeness SLA for regulatory reports"
     ],
-    "complexity": "Low",
     "tags": [
       "data-engineering",
       "sla",

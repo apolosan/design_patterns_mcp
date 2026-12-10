@@ -4,11 +4,29 @@
     "name": "MEV-Share Pattern",
     "category": "MEV",
     "description": "Users capture their own MEV through orderflow auctions. Searchers bid for backrun rights.",
-    "when_to_use": "MEV redistribution, user orderflow monetization",
-    "benefits": "90% of backrun profit to users, fair MEV distribution",
-    "drawbacks": "Complex mechanism, solver dependency, partial information leakage",
-    "use_cases": "DEX trades, user transaction optimization, MEV kickbacks",
     "complexity": "Very High",
+    "when_to_use": [
+      "MEV redistribution, user orderflow monetization",
+      "MEV redistribution",
+      "user orderflow monetization"
+    ],
+    "benefits": [
+      "90% of backrun profit to users, fair MEV distribution",
+      "90% of backrun profit to users",
+      "fair MEV distribution"
+    ],
+    "drawbacks": [
+      "Complex mechanism, solver dependency, partial information leakage",
+      "Complex mechanism",
+      "solver dependency",
+      "partial information leakage"
+    ],
+    "use_cases": [
+      "DEX trades, user transaction optimization, MEV kickbacks",
+      "DEX trades",
+      "user transaction optimization",
+      "MEV kickbacks"
+    ],
     "tags": [
       "mev",
       "mev-share",

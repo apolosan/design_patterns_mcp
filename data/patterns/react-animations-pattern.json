@@ -4,11 +4,35 @@
     "name": "React Animations Pattern",
     "category": "React UI",
     "description": "Modern animations with Framer Motion. Declarative animations for React.",
-    "when_to_use": "UI transitions, page animations, interactive elements, micro-interactions",
-    "benefits": "Declarative, performant, gesture support, layout animations, easy API",
-    "drawbacks": "Bundle size, complexity for simple animations",
-    "use_cases": "Page transitions, modals, dropdowns, hover effects, list animations",
     "complexity": "Medium",
+    "when_to_use": [
+      "UI transitions, page animations, interactive elements, micro-interactions",
+      "UI transitions",
+      "page animations",
+      "interactive elements",
+      "micro-interactions"
+    ],
+    "benefits": [
+      "Declarative, performant, gesture support, layout animations, easy API",
+      "Declarative",
+      "performant",
+      "gesture support",
+      "layout animations",
+      "easy API"
+    ],
+    "drawbacks": [
+      "Bundle size, complexity for simple animations",
+      "Bundle size",
+      "complexity for simple animations"
+    ],
+    "use_cases": [
+      "Page transitions, modals, dropdowns, hover effects, list animations",
+      "Page transitions",
+      "modals",
+      "dropdowns",
+      "hover effects",
+      "list animations"
+    ],
     "tags": [
       "react",
       "animations",

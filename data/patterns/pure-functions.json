@@ -4,11 +4,19 @@
     "name": "Pure Functions Pattern",
     "category": "Functional",
     "description": "Functions with no side effects and deterministic output based only on inputs",
-    "when_to_use": "Testing, caching, parallel processing, reasoning about code, functional programming",
-    "benefits": "Testable, cacheable, parallelizable, predictable, composable",
-    "drawbacks": "State management complexity, performance overhead, I/O limitations",
-    "use_cases": "Data transformations, calculations, validation, business logic",
     "complexity": "Low",
+    "when_to_use": [
+      "Testing, caching, parallel processing, reasoning about code, functional programming"
+    ],
+    "benefits": [
+      "Testable, cacheable, parallelizable, predictable, composable"
+    ],
+    "drawbacks": [
+      "State management complexity, performance overhead, I/O limitations"
+    ],
+    "use_cases": [
+      "Data transformations, calculations, validation, business logic"
+    ],
     "tags": [
       "functional",
       "pure",

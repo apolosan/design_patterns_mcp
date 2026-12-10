@@ -4,11 +4,28 @@
     "name": "Plugin Pattern",
     "category": "Enterprise",
     "description": "Links classes during configuration rather than compilation",
-    "when_to_use": "Extensibility\nRuntime configuration\nThird-party integration",
-    "benefits": "Extensibility\nRuntime configuration\nModularity\nThird-party support",
-    "drawbacks": "Complex configuration\nRuntime errors\nPerformance overhead",
-    "use_cases": "Extension systems\nThird-party integrations\nConfigurable applications",
     "complexity": "High",
+    "when_to_use": [
+      "Extensibility",
+      "Runtime configuration",
+      "Third-party integration"
+    ],
+    "benefits": [
+      "Extensibility",
+      "Runtime configuration",
+      "Modularity",
+      "Third-party support"
+    ],
+    "drawbacks": [
+      "Complex configuration",
+      "Runtime errors",
+      "Performance overhead"
+    ],
+    "use_cases": [
+      "Extension systems",
+      "Third-party integrations",
+      "Configurable applications"
+    ],
     "tags": [
       "enterprise",
       "plugin",

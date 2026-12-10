@@ -4,11 +4,36 @@
     "name": "CASE Expression Pattern",
     "category": "Data Query",
     "description": "Implements conditional logic within SQL queries using CASE expressions. Allows data transformation, categorization, and dynamic value assignment based on conditions. Supports both simple and searched CASE formats for flexible conditional processing.",
-    "when_to_use": "[\"Need conditional value transformation\",\"Categorize data into groups\",\"Implement business logic in queries\",\"Handle NULL or missing values\",\"Create pivot-like transformations\",\"Dynamic sorting with ORDER BY\"]",
-    "benefits": "[\"Keeps logic in database layer\",\"Avoids multiple queries for conditional data\",\"Improves performance vs application-side logic\",\"Enables complex data transformations\",\"Works in SELECT, WHERE, ORDER BY, HAVING\"]",
-    "drawbacks": "[\"Complex CASE statements reduce readability\",\"Can be hard to maintain\",\"May impact query performance if overused\",\"Limited error handling capabilities\"]",
-    "use_cases": "[\"Data categorization and bucketing\",\"Status translation (codes to descriptions)\",\"Conditional aggregations\",\"Dynamic sorting logic\",\"NULL value handling\",\"Creating calculated columns\"]",
     "complexity": "Medium",
+    "when_to_use": [
+      "Need conditional value transformation",
+      "Categorize data into groups",
+      "Implement business logic in queries",
+      "Handle NULL or missing values",
+      "Create pivot-like transformations",
+      "Dynamic sorting with ORDER BY"
+    ],
+    "benefits": [
+      "Keeps logic in database layer",
+      "Avoids multiple queries for conditional data",
+      "Improves performance vs application-side logic",
+      "Enables complex data transformations",
+      "Works in SELECT, WHERE, ORDER BY, HAVING"
+    ],
+    "drawbacks": [
+      "Complex CASE statements reduce readability",
+      "Can be hard to maintain",
+      "May impact query performance if overused",
+      "Limited error handling capabilities"
+    ],
+    "use_cases": [
+      "Data categorization and bucketing",
+      "Status translation (codes to descriptions)",
+      "Conditional aggregations",
+      "Dynamic sorting logic",
+      "NULL value handling",
+      "Creating calculated columns"
+    ],
     "tags": [
       "sql",
       "case",

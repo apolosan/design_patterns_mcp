@@ -4,11 +4,26 @@
     "name": "Abstract Factory",
     "category": "Creational",
     "description": "Creates families of related objects without specifying their concrete classes",
-    "when_to_use": "Multiple product families\nPlatform-specific implementations\nRelated object creation",
-    "benefits": "Product consistency\nEasy product family exchange\nIsolation of concrete classes",
-    "drawbacks": "Complex to implement\nDifficult to extend",
-    "use_cases": "Cross-platform UI\nDatabase abstraction layers\nGame engine renderers",
     "complexity": "High",
+    "when_to_use": [
+      "Multiple product families",
+      "Platform-specific implementations",
+      "Related object creation"
+    ],
+    "benefits": [
+      "Product consistency",
+      "Easy product family exchange",
+      "Isolation of concrete classes"
+    ],
+    "drawbacks": [
+      "Complex to implement",
+      "Difficult to extend"
+    ],
+    "use_cases": [
+      "Cross-platform UI",
+      "Database abstraction layers",
+      "Game engine renderers"
+    ],
     "tags": [
       "creational",
       "factory",

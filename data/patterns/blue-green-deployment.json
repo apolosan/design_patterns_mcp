@@ -4,11 +4,27 @@
     "name": "Blue-Green Deployment",
     "category": "Microservices",
     "description": "Maintains two identical production environments for zero-downtime deployments",
-    "when_to_use": "Zero-downtime deployment\nQuick rollbacks\nProduction safety",
-    "benefits": "Zero downtime\nQuick rollback\nProduction testing",
-    "drawbacks": "Resource duplication\nCost overhead\nDatabase complexity",
-    "use_cases": "Critical services\nHigh availability systems\nSafe deployments",
     "complexity": "Medium",
+    "when_to_use": [
+      "Zero-downtime deployment",
+      "Quick rollbacks",
+      "Production safety"
+    ],
+    "benefits": [
+      "Zero downtime",
+      "Quick rollback",
+      "Production testing"
+    ],
+    "drawbacks": [
+      "Resource duplication",
+      "Cost overhead",
+      "Database complexity"
+    ],
+    "use_cases": [
+      "Critical services",
+      "High availability systems",
+      "Safe deployments"
+    ],
     "tags": [
       "microservices",
       "deployment",

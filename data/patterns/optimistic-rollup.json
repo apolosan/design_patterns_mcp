@@ -4,11 +4,30 @@
     "name": "Optimistic Rollup",
     "category": "Layer 2 Scaling",
     "description": "L2 with fraud proofs for dispute resolution Problem: Ethereum low throughput (15-30 TPS)",
-    "when_to_use": "Execute off-chain, fraud proofs for disputes",
-    "benefits": "10-100x throughput, EVM equivalence, lower fees",
-    "drawbacks": "7-day withdrawal period, fraud challenge window",
-    "use_cases": "DeFi, NFTs, payments, general L2 scaling",
     "complexity": "High",
+    "when_to_use": [
+      "Execute off-chain, fraud proofs for disputes",
+      "Execute off-chain",
+      "fraud proofs for disputes"
+    ],
+    "benefits": [
+      "10-100x throughput, EVM equivalence, lower fees",
+      "10-100x throughput",
+      "EVM equivalence",
+      "lower fees"
+    ],
+    "drawbacks": [
+      "7-day withdrawal period, fraud challenge window",
+      "7-day withdrawal period",
+      "fraud challenge window"
+    ],
+    "use_cases": [
+      "DeFi, NFTs, payments, general L2 scaling",
+      "DeFi",
+      "NFTs",
+      "payments",
+      "general L2 scaling"
+    ],
     "tags": [
       "layer2",
       "rollup",

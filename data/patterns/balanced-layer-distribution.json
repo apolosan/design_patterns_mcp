@@ -4,11 +4,31 @@
     "name": "Balanced Layer Distribution",
     "category": "Testing",
     "description": "Test design pattern that ensures comprehensive test coverage across all architectural layers while maintaining optimal resource utilization",
-    "when_to_use": "Test pyramid implementation\nResource optimization\nComprehensive coverage\nPerformance testing",
-    "benefits": "Comprehensive coverage\nOptimized resources\nEnhanced resilience\nBalanced test execution",
-    "drawbacks": "Complex planning\nResource coordination\nMaintenance overhead\nPerformance monitoring needed",
-    "use_cases": "Enterprise applications\nLarge-scale systems\nCI/CD optimization\nTest suite management",
     "complexity": "High",
+    "when_to_use": [
+      "Test pyramid implementation",
+      "Resource optimization",
+      "Comprehensive coverage",
+      "Performance testing"
+    ],
+    "benefits": [
+      "Comprehensive coverage",
+      "Optimized resources",
+      "Enhanced resilience",
+      "Balanced test execution"
+    ],
+    "drawbacks": [
+      "Complex planning",
+      "Resource coordination",
+      "Maintenance overhead",
+      "Performance monitoring needed"
+    ],
+    "use_cases": [
+      "Enterprise applications",
+      "Large-scale systems",
+      "CI/CD optimization",
+      "Test suite management"
+    ],
     "tags": [
       "testing",
       "architecture",

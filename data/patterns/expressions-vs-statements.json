@@ -4,11 +4,19 @@
     "name": "Expressions vs Statements Pattern",
     "category": "Functional",
     "description": "Using expressions for functional programming, immutability, and composability",
-    "when_to_use": "Functional programming, conditional logic, assignments, side-effect free code",
-    "benefits": "Immutability, composability, side-effect free, functional programming",
-    "drawbacks": "Learning curve, performance for complex expressions, debugging",
-    "use_cases": "Conditional logic, assignments, functional composition, pure functions",
     "complexity": "Low",
+    "when_to_use": [
+      "Functional programming, conditional logic, assignments, side-effect free code"
+    ],
+    "benefits": [
+      "Immutability, composability, side-effect free, functional programming"
+    ],
+    "drawbacks": [
+      "Learning curve, performance for complex expressions, debugging"
+    ],
+    "use_cases": [
+      "Conditional logic, assignments, functional composition, pure functions"
+    ],
     "tags": [
       "functional",
       "kotlin",

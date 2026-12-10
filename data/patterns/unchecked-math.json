@@ -4,11 +4,26 @@
     "name": "Unchecked Math",
     "category": "Gas Optimization",
     "description": "Skip overflow checks when safe Problem: Overflow checks add gas in Solidity 0.8+",
-    "when_to_use": "Use unchecked blocks for safe operations",
-    "benefits": "Saves ~20-40 gas per operation, cumulative in loops",
-    "drawbacks": "Manual overflow verification, potential security risk",
-    "use_cases": "Loops, counters, mathematically safe operations",
     "complexity": "Low",
+    "when_to_use": [
+      "Use unchecked blocks for safe operations"
+    ],
+    "benefits": [
+      "Saves ~20-40 gas per operation, cumulative in loops",
+      "Saves ~20-40 gas per operation",
+      "cumulative in loops"
+    ],
+    "drawbacks": [
+      "Manual overflow verification, potential security risk",
+      "Manual overflow verification",
+      "potential security risk"
+    ],
+    "use_cases": [
+      "Loops, counters, mathematically safe operations",
+      "Loops",
+      "counters",
+      "mathematically safe operations"
+    ],
     "tags": [
       "gas-optimization",
       "math",

@@ -4,15 +4,39 @@
     "name": "Write-Behind Cache",
     "category": "Caching",
     "description": "Writes to cache immediately, persists to store asynchronously",
-    "when_to_use": "High write performance\nAcceptable eventual consistency\nBatch processing",
-    "benefits": "High write performance\nReduced database load\nBatching opportunities",
-    "drawbacks": "Data loss risk\nComplexity\nEventual consistency",
-    "use_cases": "Analytics data\nLogging systems\nGaming leaderboards",
     "complexity": "High",
+    "when_to_use": [
+      "High write performance",
+      "Acceptable eventual consistency",
+      "Batch processing",
+      "High write volume",
+      "Performance optimization"
+    ],
+    "benefits": [
+      "High write performance",
+      "Reduced database load",
+      "Batching opportunities",
+      "Write performance",
+      "Batch operations"
+    ],
+    "drawbacks": [
+      "Data loss risk",
+      "Complexity",
+      "Eventual consistency",
+      "Complex recovery"
+    ],
+    "use_cases": [
+      "Analytics data",
+      "Logging systems",
+      "Gaming leaderboards",
+      "High-throughput systems",
+      "Analytics"
+    ],
     "tags": [
       "caching",
       "performance",
-      "async"
+      "async",
+      "data-access"
     ]
   }
 ]

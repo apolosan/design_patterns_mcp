@@ -4,11 +4,29 @@
     "name": "Storage Packing Pattern",
     "category": "Smart Contract Gas Optimization",
     "description": "Pack multiple variables into single storage slots to minimize expensive storage operations. Each slot is 256 bits.",
-    "when_to_use": "All contracts with multiple state variables, especially when variables are smaller than 256 bits",
-    "benefits": "Saves 2,100 - 20,000 gas per storage slot avoided, reduces contract storage footprint",
-    "drawbacks": "Reduced code readability, requires careful planning, type size limitations",
-    "use_cases": "Token contracts, registries, any contract with multiple small state variables",
     "complexity": "Medium",
+    "when_to_use": [
+      "All contracts with multiple state variables, especially when variables are smaller than 256 bits",
+      "All contracts with multiple state variables",
+      "especially when variables are smaller than 256 bits"
+    ],
+    "benefits": [
+      "Saves 2,100 - 20,000 gas per storage slot avoided, reduces contract storage footprint",
+      "Saves 2,100 - 20,000 gas per storage slot avoided",
+      "reduces contract storage footprint"
+    ],
+    "drawbacks": [
+      "Reduced code readability, requires careful planning, type size limitations",
+      "Reduced code readability",
+      "requires careful planning",
+      "type size limitations"
+    ],
+    "use_cases": [
+      "Token contracts, registries, any contract with multiple small state variables",
+      "Token contracts",
+      "registries",
+      "any contract with multiple small state variables"
+    ],
     "tags": [
       "gas-optimization",
       "storage",

@@ -4,11 +4,30 @@
     "name": "Light Client Bridge",
     "category": "Cross-Chain",
     "description": "Verify source chain state using light client proofs. Most trustless but complex.",
-    "when_to_use": "Maximum security, trustless bridges, consensus proof verification",
-    "benefits": "Trustless, cryptographically secure, no relayer trust",
-    "drawbacks": "Very high gas costs, complex implementation, client maintenance",
-    "use_cases": "Rainbow Bridge (NEAR-Ethereum), IBC (Cosmos)",
     "complexity": "Very High",
+    "when_to_use": [
+      "Maximum security, trustless bridges, consensus proof verification",
+      "Maximum security",
+      "trustless bridges",
+      "consensus proof verification"
+    ],
+    "benefits": [
+      "Trustless, cryptographically secure, no relayer trust",
+      "Trustless",
+      "cryptographically secure",
+      "no relayer trust"
+    ],
+    "drawbacks": [
+      "Very high gas costs, complex implementation, client maintenance",
+      "Very high gas costs",
+      "complex implementation",
+      "client maintenance"
+    ],
+    "use_cases": [
+      "Rainbow Bridge (NEAR-Ethereum), IBC (Cosmos)",
+      "Rainbow Bridge (NEAR-Ethereum)",
+      "IBC (Cosmos)"
+    ],
     "tags": [
       "cross-chain",
       "light-client",

@@ -4,11 +4,28 @@
     "name": "Aggregate",
     "category": "Domain-Driven Design",
     "description": "Cluster of domain objects treated as single unit for data changes",
-    "when_to_use": "Consistency boundaries\nTransaction boundaries\nInvariant protection",
-    "benefits": "Consistency\nEncapsulation\nClear boundaries\nInvariant protection",
-    "drawbacks": "Complex design\nPerformance impact\nLarge object graphs",
-    "use_cases": "Order processing\nUser accounts\nBusiness transactions",
     "complexity": "High",
+    "when_to_use": [
+      "Consistency boundaries",
+      "Transaction boundaries",
+      "Invariant protection"
+    ],
+    "benefits": [
+      "Consistency",
+      "Encapsulation",
+      "Clear boundaries",
+      "Invariant protection"
+    ],
+    "drawbacks": [
+      "Complex design",
+      "Performance impact",
+      "Large object graphs"
+    ],
+    "use_cases": [
+      "Order processing",
+      "User accounts",
+      "Business transactions"
+    ],
     "tags": [
       "ddd",
       "tactical",

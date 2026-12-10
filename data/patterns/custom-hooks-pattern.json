@@ -4,11 +4,34 @@
     "name": "Custom Hooks Pattern",
     "category": "React Hooks",
     "description": "Extract reusable stateful logic into custom hooks. Share behavior across components.",
-    "when_to_use": "Reusable logic, shared state patterns, abstracting complex behavior",
-    "benefits": "Code reuse, separation of concerns, testable, composable",
-    "drawbacks": "Can be overused, must follow rules of hooks",
-    "use_cases": "Data fetching, form handling, local storage, window size, debounce, auth state",
     "complexity": "Medium",
+    "when_to_use": [
+      "Reusable logic, shared state patterns, abstracting complex behavior",
+      "Reusable logic",
+      "shared state patterns",
+      "abstracting complex behavior"
+    ],
+    "benefits": [
+      "Code reuse, separation of concerns, testable, composable",
+      "Code reuse",
+      "separation of concerns",
+      "testable",
+      "composable"
+    ],
+    "drawbacks": [
+      "Can be overused, must follow rules of hooks",
+      "Can be overused",
+      "must follow rules of hooks"
+    ],
+    "use_cases": [
+      "Data fetching, form handling, local storage, window size, debounce, auth state",
+      "Data fetching",
+      "form handling",
+      "local storage",
+      "window size",
+      "debounce",
+      "auth state"
+    ],
     "tags": [
       "react",
       "hooks",

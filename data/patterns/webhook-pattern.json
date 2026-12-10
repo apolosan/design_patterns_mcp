@@ -4,11 +4,28 @@
     "name": "Webhook Pattern",
     "category": "Integration",
     "description": "HTTP callback mechanism for real-time notifications between systems",
-    "when_to_use": "Real-time notifications\nEvent-driven integration\nLoose coupling",
-    "benefits": "Real-time updates\nReduced polling\nEvent-driven\nScalability",
-    "drawbacks": "Delivery guarantees\nSecurity concerns\nError handling",
-    "use_cases": "Payment notifications\nCI/CD pipelines\nReal-time updates",
     "complexity": "Medium",
+    "when_to_use": [
+      "Real-time notifications",
+      "Event-driven integration",
+      "Loose coupling"
+    ],
+    "benefits": [
+      "Real-time updates",
+      "Reduced polling",
+      "Event-driven",
+      "Scalability"
+    ],
+    "drawbacks": [
+      "Delivery guarantees",
+      "Security concerns",
+      "Error handling"
+    ],
+    "use_cases": [
+      "Payment notifications",
+      "CI/CD pipelines",
+      "Real-time updates"
+    ],
     "tags": [
       "integration",
       "webhook",

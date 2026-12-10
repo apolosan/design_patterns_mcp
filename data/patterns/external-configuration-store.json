@@ -4,11 +4,27 @@
     "name": "External Configuration Store",
     "category": "Cloud-Native",
     "description": "Centralizes configuration information outside application deployment",
-    "when_to_use": "Dynamic configuration\nMultiple environments\nCentralized management",
-    "benefits": "Dynamic updates\nEnvironment consistency\nCentralized management",
-    "drawbacks": "External dependency\nNetwork calls\nSecurity concerns",
-    "use_cases": "Feature flags\nEnvironment settings\nApplication parameters",
     "complexity": "Medium",
+    "when_to_use": [
+      "Dynamic configuration",
+      "Multiple environments",
+      "Centralized management"
+    ],
+    "benefits": [
+      "Dynamic updates",
+      "Environment consistency",
+      "Centralized management"
+    ],
+    "drawbacks": [
+      "External dependency",
+      "Network calls",
+      "Security concerns"
+    ],
+    "use_cases": [
+      "Feature flags",
+      "Environment settings",
+      "Application parameters"
+    ],
     "tags": [
       "configuration",
       "management",

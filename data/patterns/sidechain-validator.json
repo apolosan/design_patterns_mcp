@@ -4,11 +4,31 @@
     "name": "Sidechain with Validators",
     "category": "Layer 2 Scaling",
     "description": "Independent blockchain with own consensus, periodic checkpoints to mainnet.",
-    "when_to_use": "Custom consensus, EVM compatibility, independent chains",
-    "benefits": "Full EVM compatibility, high throughput, customizable",
-    "drawbacks": "Separate security model, validator trust, bridge risks",
-    "use_cases": "Polygon PoS, Gnosis Chain, enterprise chains",
     "complexity": "High",
+    "when_to_use": [
+      "Custom consensus, EVM compatibility, independent chains",
+      "Custom consensus",
+      "EVM compatibility",
+      "independent chains"
+    ],
+    "benefits": [
+      "Full EVM compatibility, high throughput, customizable",
+      "Full EVM compatibility",
+      "high throughput",
+      "customizable"
+    ],
+    "drawbacks": [
+      "Separate security model, validator trust, bridge risks",
+      "Separate security model",
+      "validator trust",
+      "bridge risks"
+    ],
+    "use_cases": [
+      "Polygon PoS, Gnosis Chain, enterprise chains",
+      "Polygon PoS",
+      "Gnosis Chain",
+      "enterprise chains"
+    ],
     "tags": [
       "layer2",
       "sidechain",

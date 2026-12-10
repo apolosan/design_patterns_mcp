@@ -4,11 +4,30 @@
     "name": "Flash Swap",
     "category": "DeFi AMM",
     "description": "Borrow tokens from pool, use them, repay in same transaction",
-    "when_to_use": "Arbitrage, collateral swaps, liquidations without capital",
-    "benefits": "No capital required, atomic, flexible",
-    "drawbacks": "Complex callback logic, gas intensive",
-    "use_cases": "DEX arbitrage, collateral replacement, flash minting",
     "complexity": "High",
+    "when_to_use": [
+      "Arbitrage, collateral swaps, liquidations without capital",
+      "Arbitrage",
+      "collateral swaps",
+      "liquidations without capital"
+    ],
+    "benefits": [
+      "No capital required, atomic, flexible",
+      "No capital required",
+      "atomic",
+      "flexible"
+    ],
+    "drawbacks": [
+      "Complex callback logic, gas intensive",
+      "Complex callback logic",
+      "gas intensive"
+    ],
+    "use_cases": [
+      "DEX arbitrage, collateral replacement, flash minting",
+      "DEX arbitrage",
+      "collateral replacement",
+      "flash minting"
+    ],
     "tags": [
       "defi",
       "flash-swap",

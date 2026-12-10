@@ -1,0 +1,56 @@
+[
+  {
+    "id": "deadlock-avoidance",
+    "name": "Deadlock Avoidance",
+    "category": "Concurrency",
+    "complexity": "High",
+    "description": "Prevents threads from waiting on each other forever by acquiring locks in a fixed global order, holding as few locks as possible, and always releasing them before leaving a critical region or on error paths.",
+    "when_to_use": [
+      "Code acquires more than one lock",
+      "Threads wait for resources held by other threads",
+      "The program occasionally freezes with no error"
+    ],
+    "benefits": [
+      "Eliminates a class of hard-to-reproduce hangs",
+      "Simple rules are easy to review",
+      "Improves reliability of concurrent code"
+    ],
+    "drawbacks": [
+      "Lock ordering must be enforced across the codebase",
+      "Reduces flexibility in how code takes locks",
+      "Does not remove other concurrency bugs such as races"
+    ],
+    "use_cases": [
+      "Transferring between two accounts",
+      "Nested data structure locking",
+      "Resource managers that lock several objects"
+    ],
+    "tags": [
+      "concurrency",
+      "deadlock",
+      "lock-ordering",
+      "threads"
+    ],
+    "source": "Mak, Software Design for Python Programmers (Manning), Chapter 16, Deadlock",
+    "relationships": [
+      {
+        "targetPatternId": "mutual-exclusion",
+        "type": "requires",
+        "strength": 0.7,
+        "description": "Deadlock arises from locking; avoiding it assumes mutual exclusion is used"
+      },
+      {
+        "targetPatternId": "pessimistic-locking",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Pessimistic locks can deadlock too"
+      },
+      {
+        "targetPatternId": "lock-free-programming",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Lock-free designs avoid locks altogether"
+      }
+    ]
+  }
+]

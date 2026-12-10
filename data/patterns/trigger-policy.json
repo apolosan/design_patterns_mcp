@@ -1,0 +1,43 @@
+[
+  {
+    "id": "trigger-policy",
+    "name": "Trigger Policy",
+    "category": "Stream Processing",
+    "description": "Defines when a window emits results: at watermark, after N elements, after a processing-time delay, or repeatedly for late data, separating output timing from window assignment.",
+    "complexity": "Medium",
+    "when_to_use": [
+      "Low-latency partial results before the window closes",
+      "Handling late-arriving events",
+      "Balancing completeness and freshness"
+    ],
+    "benefits": [
+      "Controls latency versus completeness",
+      "Handles late data explicitly",
+      "Decouples windowing from emission"
+    ],
+    "drawbacks": [
+      "Multiple firings need downstream idempotence or retraction",
+      "Harder to reason about than a single emit",
+      "Late-data bounds must be chosen"
+    ],
+    "use_cases": [
+      "Dashboards with early results",
+      "Billing aggregates with late events",
+      "Session windows"
+    ],
+    "tags": [
+      "streaming",
+      "windowing",
+      "watermark",
+      "late-data"
+    ],
+    "relationships": [
+      {
+        "targetPatternId": "windowing-pattern",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Windowing requires trigger policies for output timing"
+      }
+    ]
+  }
+]

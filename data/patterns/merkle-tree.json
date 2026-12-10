@@ -1,0 +1,50 @@
+[
+  {
+    "id": "merkle-tree",
+    "name": "Merkle Tree",
+    "category": "Blockchain",
+    "description": "A binary hash tree in which each leaf is the hash of a data block and each inner node is the hash of its children, so the single root hash commits to the whole data set and any element can be proven with a logarithmic-size path.",
+    "complexity": "Medium",
+    "when_to_use": [
+      "Proving that an item belongs to a large set without revealing the set",
+      "Detecting differences between replicated data sets",
+      "Committing to many records with one on-chain hash"
+    ],
+    "benefits": [
+      "Compact inclusion proofs (O(log n))",
+      "Cheap tamper detection",
+      "Root hash is a single trust anchor"
+    ],
+    "drawbacks": [
+      "Updating one leaf recomputes a path to the root",
+      "Proofs leak tree depth/shape",
+      "Needs a canonical leaf ordering and hashing scheme"
+    ],
+    "use_cases": [
+      "Blockchain block headers",
+      "Airdrop allow-lists",
+      "Anti-entropy in distributed databases",
+      "Certificate transparency logs"
+    ],
+    "tags": [
+      "merkle",
+      "hashing",
+      "proof",
+      "integrity"
+    ],
+    "relationships": [
+      {
+        "targetPatternId": "merkle-whitelist",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Whitelists are verified with Merkle inclusion proofs"
+      },
+      {
+        "targetPatternId": "data-timestamping",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Timestamping anchors a Merkle root"
+      }
+    ]
+  }
+]

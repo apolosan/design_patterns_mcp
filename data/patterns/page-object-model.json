@@ -4,11 +4,28 @@
     "name": "Page Object Model",
     "category": "Testing",
     "description": "Encapsulates web page elements and operations for UI testing",
-    "when_to_use": "UI testing\nWeb automation\nTest maintenance",
-    "benefits": "Code reusability\nMaintainability\nAbstraction\nReadability",
-    "drawbacks": "Additional complexity\nSetup overhead\nLearning curve",
-    "use_cases": "Selenium testing\nUI automation\nEnd-to-end testing",
     "complexity": "Medium",
+    "when_to_use": [
+      "UI testing",
+      "Web automation",
+      "Test maintenance"
+    ],
+    "benefits": [
+      "Code reusability",
+      "Maintainability",
+      "Abstraction",
+      "Readability"
+    ],
+    "drawbacks": [
+      "Additional complexity",
+      "Setup overhead",
+      "Learning curve"
+    ],
+    "use_cases": [
+      "Selenium testing",
+      "UI automation",
+      "End-to-end testing"
+    ],
     "tags": [
       "testing",
       "ui",

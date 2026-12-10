@@ -4,11 +4,33 @@
     "name": "Feistel Network",
     "category": "Security",
     "description": "Symmetric block cipher construction where the block is divided into two halves. Each round applies the right half unchanged, and transforms the left half using XOR with a round function F of the right half and round key.",
-    "when_to_use": "[\"Building block ciphers\",\"Format-preserving encryption\",\"Hardware-efficient applications\",\"Sequential processing requirements\"]",
-    "benefits": "[\"Proven security (Luby-Rackoff theorem)\",\"Hardware-efficient\",\"F function doesn't need to be invertible\",\"Same algorithm for encryption/decryption\"]",
-    "drawbacks": "[\"Sequential processing (not parallel)\",\"Requires careful key scheduling\",\"Vulnerable to related-key attacks if poorly designed\"]",
-    "use_cases": "[\"DES\",\"Blowfish\",\"Twofish\",\"GOST\",\"Camellia\",\"CAST-128\",\"Format-preserving encryption\"]",
     "complexity": "High",
+    "when_to_use": [
+      "Building block ciphers",
+      "Format-preserving encryption",
+      "Hardware-efficient applications",
+      "Sequential processing requirements"
+    ],
+    "benefits": [
+      "Proven security (Luby-Rackoff theorem)",
+      "Hardware-efficient",
+      "F function doesn't need to be invertible",
+      "Same algorithm for encryption/decryption"
+    ],
+    "drawbacks": [
+      "Sequential processing (not parallel)",
+      "Requires careful key scheduling",
+      "Vulnerable to related-key attacks if poorly designed"
+    ],
+    "use_cases": [
+      "DES",
+      "Blowfish",
+      "Twofish",
+      "GOST",
+      "Camellia",
+      "CAST-128",
+      "Format-preserving encryption"
+    ],
     "tags": [
       "cryptography",
       "block-cipher",

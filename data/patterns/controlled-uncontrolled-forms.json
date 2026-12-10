@@ -4,11 +4,29 @@
     "name": "Controlled and Uncontrolled Forms",
     "category": "React Forms",
     "description": "Controlled: React state controls input. Uncontrolled: DOM holds state via refs.",
-    "when_to_use": "Form inputs, validation, dynamic forms, file uploads",
-    "benefits": "Controlled: validation, dynamic. Uncontrolled: simpler for static",
-    "drawbacks": "Controlled: boilerplate. Uncontrolled: less control",
-    "use_cases": "Login forms, search inputs, file upload, form validation",
     "complexity": "Low",
+    "when_to_use": [
+      "Form inputs, validation, dynamic forms, file uploads",
+      "Form inputs",
+      "validation",
+      "dynamic forms",
+      "file uploads"
+    ],
+    "benefits": [
+      "Controlled: validation, dynamic. Uncontrolled: simpler for static",
+      "Controlled: validation",
+      "dynamic. Uncontrolled: simpler for static"
+    ],
+    "drawbacks": [
+      "Controlled: boilerplate. Uncontrolled: less control"
+    ],
+    "use_cases": [
+      "Login forms, search inputs, file upload, form validation",
+      "Login forms",
+      "search inputs",
+      "file upload",
+      "form validation"
+    ],
     "tags": [
       "react",
       "forms",

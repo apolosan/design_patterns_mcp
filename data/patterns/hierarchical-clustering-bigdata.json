@@ -4,11 +4,33 @@
     "name": "Hierarchical Clustering for Big Data",
     "category": "Big Data Analysis",
     "description": "Builds nested cluster hierarchies using agglomerative or divisive methods, suitable for exploratory data analysis on large datasets",
-    "when_to_use": "Exploratory data analysis\nTaxonomy creation\nUnderstanding data structure\nWhen cluster count is unknown\nSmall to medium datasets",
-    "benefits": "No need to specify cluster count\nProduces dendrogram for visualization\nHierarchical relationships preserved\nGood for understanding data structure",
-    "drawbacks": "Computationally expensive O(n³)\nNot suitable for very large datasets\nOnce merged, clusters cannot be split\nSensitive to noise",
-    "use_cases": "Gene expression analysis\nCustomer segmentation\nDocument clustering\nPhylogenetic analysis\nMarket research",
     "complexity": "Medium",
+    "when_to_use": [
+      "Exploratory data analysis",
+      "Taxonomy creation",
+      "Understanding data structure",
+      "When cluster count is unknown",
+      "Small to medium datasets"
+    ],
+    "benefits": [
+      "No need to specify cluster count",
+      "Produces dendrogram for visualization",
+      "Hierarchical relationships preserved",
+      "Good for understanding data structure"
+    ],
+    "drawbacks": [
+      "Computationally expensive O(n³)",
+      "Not suitable for very large datasets",
+      "Once merged, clusters cannot be split",
+      "Sensitive to noise"
+    ],
+    "use_cases": [
+      "Gene expression analysis",
+      "Customer segmentation",
+      "Document clustering",
+      "Phylogenetic analysis",
+      "Market research"
+    ],
     "tags": [
       "big-data",
       "clustering",

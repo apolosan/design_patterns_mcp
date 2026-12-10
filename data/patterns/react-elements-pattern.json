@@ -4,11 +4,30 @@
     "name": "React Elements Pattern",
     "category": "React Fundamentals",
     "description": "Lightweight objects representing DOM nodes. React elements are immutable and describe what you see on screen.",
-    "when_to_use": "Understanding React rendering, custom createElement usage, JSX transpilation",
-    "benefits": "Performance (lightweight objects), immutability, efficient diffing",
-    "drawbacks": "Immutable (must create new elements for updates), indirect DOM access",
-    "use_cases": "Component rendering, Virtual DOM, reconciliation process",
     "complexity": "Medium",
+    "when_to_use": [
+      "Understanding React rendering, custom createElement usage, JSX transpilation",
+      "Understanding React rendering",
+      "custom createElement usage",
+      "JSX transpilation"
+    ],
+    "benefits": [
+      "Performance (lightweight objects), immutability, efficient diffing",
+      "Performance (lightweight objects)",
+      "immutability",
+      "efficient diffing"
+    ],
+    "drawbacks": [
+      "Immutable (must create new elements for updates), indirect DOM access",
+      "Immutable (must create new elements for updates)",
+      "indirect DOM access"
+    ],
+    "use_cases": [
+      "Component rendering, Virtual DOM, reconciliation process",
+      "Component rendering",
+      "Virtual DOM",
+      "reconciliation process"
+    ],
     "tags": [
       "react",
       "elements",

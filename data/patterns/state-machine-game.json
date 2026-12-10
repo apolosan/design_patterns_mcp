@@ -4,11 +4,27 @@
     "name": "State Machine (Game)",
     "category": "Game Development",
     "description": "Manages different states of game entities and game flow",
-    "when_to_use": "Character AI\nGame states\nAnimation systems",
-    "benefits": "Clear state management\nPredictable behavior\nEasy debugging",
-    "drawbacks": "State explosion\nComplex transitions\nRigid structure",
-    "use_cases": "Character AI\nMenu systems\nGame modes",
     "complexity": "Medium",
+    "when_to_use": [
+      "Character AI",
+      "Game states",
+      "Animation systems"
+    ],
+    "benefits": [
+      "Clear state management",
+      "Predictable behavior",
+      "Easy debugging"
+    ],
+    "drawbacks": [
+      "State explosion",
+      "Complex transitions",
+      "Rigid structure"
+    ],
+    "use_cases": [
+      "Character AI",
+      "Menu systems",
+      "Game modes"
+    ],
     "tags": [
       "game",
       "state",

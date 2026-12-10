@@ -4,15 +4,42 @@
     "name": "Write-Through Cache",
     "category": "Caching",
     "description": "Writes go through cache to underlying data store synchronously",
-    "when_to_use": "Write consistency required\nRead-heavy workloads\nSimple consistency",
-    "benefits": "Data consistency\nSimple implementation\nCache warming",
-    "drawbacks": "Write latency\nCache complexity\nStorage overhead",
-    "use_cases": "Financial transactions\nUser profiles\nConfiguration data",
     "complexity": "Medium",
+    "when_to_use": [
+      "Write consistency required",
+      "Read-heavy workloads",
+      "Simple consistency",
+      "Data consistency",
+      "Write-heavy applications",
+      "Durability requirements"
+    ],
+    "benefits": [
+      "Data consistency",
+      "Simple implementation",
+      "Cache warming",
+      "Durability",
+      "Simplified recovery"
+    ],
+    "drawbacks": [
+      "Write latency",
+      "Cache complexity",
+      "Storage overhead",
+      "Performance overhead",
+      "Complex implementation"
+    ],
+    "use_cases": [
+      "Financial transactions",
+      "User profiles",
+      "Configuration data",
+      "Critical data systems",
+      "Financial applications",
+      "Audit trails"
+    ],
     "tags": [
       "caching",
       "consistency",
-      "performance"
+      "performance",
+      "data-access"
     ]
   }
 ]

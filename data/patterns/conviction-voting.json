@@ -4,11 +4,30 @@
     "name": "Conviction Voting",
     "category": "DAO Governance",
     "description": "Time-weighted voting without quorum",
-    "when_to_use": "Continuous funding, grants, no urgency",
-    "benefits": "No quorum, time-weighted commitment, passive",
-    "drawbacks": "Slow, not for urgent decisions",
-    "use_cases": "1Hive, Aragon, continuous grant allocation",
     "complexity": "High",
+    "when_to_use": [
+      "Continuous funding, grants, no urgency",
+      "Continuous funding",
+      "grants",
+      "no urgency"
+    ],
+    "benefits": [
+      "No quorum, time-weighted commitment, passive",
+      "No quorum",
+      "time-weighted commitment",
+      "passive"
+    ],
+    "drawbacks": [
+      "Slow, not for urgent decisions",
+      "Slow",
+      "not for urgent decisions"
+    ],
+    "use_cases": [
+      "1Hive, Aragon, continuous grant allocation",
+      "1Hive",
+      "Aragon",
+      "continuous grant allocation"
+    ],
     "tags": [
       "governance",
       "dao",

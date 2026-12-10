@@ -4,11 +4,31 @@
     "name": "Concentrated Liquidity (Uniswap V3)",
     "category": "DeFi AMM",
     "description": "Capital-efficient liquidity provision with price ranges. 4000x more efficient than V2 for certain ranges.",
-    "when_to_use": "Stablecoin pairs, active market making, high-fee environments",
-    "benefits": "4000x capital efficiency, higher LP fees, flexible ranges",
-    "drawbacks": "Complex, requires active management, amplified impermanent loss",
-    "use_cases": "DEX liquidity, market making, capital efficiency",
     "complexity": "High",
+    "when_to_use": [
+      "Stablecoin pairs, active market making, high-fee environments",
+      "Stablecoin pairs",
+      "active market making",
+      "high-fee environments"
+    ],
+    "benefits": [
+      "4000x capital efficiency, higher LP fees, flexible ranges",
+      "4000x capital efficiency",
+      "higher LP fees",
+      "flexible ranges"
+    ],
+    "drawbacks": [
+      "Complex, requires active management, amplified impermanent loss",
+      "Complex",
+      "requires active management",
+      "amplified impermanent loss"
+    ],
+    "use_cases": [
+      "DEX liquidity, market making, capital efficiency",
+      "DEX liquidity",
+      "market making",
+      "capital efficiency"
+    ],
     "tags": [
       "defi",
       "amm",

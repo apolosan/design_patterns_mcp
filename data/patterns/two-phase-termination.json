@@ -4,11 +4,27 @@
     "name": "Two-Phase Termination",
     "category": "Concurrency",
     "description": "Gracefully terminates threads in two phases: request and cleanup",
-    "when_to_use": "Graceful shutdown\nResource cleanup\nThread termination",
-    "benefits": "Graceful shutdown\nResource cleanup\nState consistency",
-    "drawbacks": "Complex implementation\nTiming issues\nCleanup overhead",
-    "use_cases": "Server shutdown\nService termination\nResource cleanup",
     "complexity": "High",
+    "when_to_use": [
+      "Graceful shutdown",
+      "Resource cleanup",
+      "Thread termination"
+    ],
+    "benefits": [
+      "Graceful shutdown",
+      "Resource cleanup",
+      "State consistency"
+    ],
+    "drawbacks": [
+      "Complex implementation",
+      "Timing issues",
+      "Cleanup overhead"
+    ],
+    "use_cases": [
+      "Server shutdown",
+      "Service termination",
+      "Resource cleanup"
+    ],
     "tags": [
       "concurrency",
       "termination",

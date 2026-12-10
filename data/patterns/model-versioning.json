@@ -1,0 +1,59 @@
+[
+  {
+    "id": "model-versioning",
+    "name": "Model Versioning Pattern",
+    "category": "MLOps",
+    "description": "Systematically manages multiple versions of ML models in production, enabling rollback, A/B testing, and gradual rollout strategies",
+    "complexity": "High",
+    "when_to_use": [
+      "Multiple models in production",
+      "Need to rollback deployments",
+      "A/B testing requirements",
+      "Compliance and audit trails needed"
+    ],
+    "benefits": [
+      "Safe deployments",
+      "Easy rollback capability",
+      "Experiment tracking",
+      "Audit trail",
+      "Gradual rollout support"
+    ],
+    "drawbacks": [
+      "Storage overhead",
+      "Versioning complexity",
+      "Metadata management burden",
+      "Potential consistency issues"
+    ],
+    "use_cases": [
+      "Production ML services",
+      "Recommendation systems",
+      "Fraud detection models",
+      "NLP model deployments",
+      "Computer vision applications"
+    ],
+    "tags": [
+      "mlops",
+      "versioning",
+      "deployment",
+      "model-management",
+      "production"
+    ],
+    "problem": "Managing multiple model versions, tracking performance, and enabling safe deployments is complex without systematic versioning",
+    "solution": "Implement version control for models with metadata tracking, semantic versioning, and deployment strategies (blue-green, canary, shadow)",
+    "related_patterns": [
+      "feature-engineering-pipeline",
+      "model-versioning",
+      "CI/CD Pipeline"
+    ],
+    "code_examples": [
+      {
+        "language": "python",
+        "code": "import mlflow\nimport mlflow.sklearn\nfrom datetime import datetime\nimport json\n\nclass ModelVersionManager:\n    \"\"\"Manage ML model versions with MLflow\"\"\"\n    \n    def __init__(self, tracking_uri: str = \"http://localhost:5000\"):\n        mlflow.set_tracking_uri(tracking_uri)\n        self.client = mlflow.tracking.MlflowClient()\n    \n    def register_model(\n        self,\n        model,\n        model_name: str,\n        metrics: dict,\n        parameters: dict,\n        tags: dict = None\n    ) -> str:\n        \"\"\"Register new model version\"\"\"\n        with mlflow.start_run() as run:\n            # Log model\n            mlflow.sklearn.log_model(model, \"model\")\n            \n            # Log metrics\n            for metric_name, value in metrics.items():\n                mlflow.log_metric(metric_name, value)\n            \n            # Log parameters\n            for param_name, value in parameters.items():\n                mlflow.log_param(param_name, value)\n            \n            # Log tags\n            if tags:\n                mlflow.set_tags(tags)\n            \n            # Register model\n            model_uri = f\"runs:/{run.info.run_id}/model\"\n            model_version = mlflow.register_model(model_uri, model_name)\n            \n            return model_version.version\n    \n    def promote_model(self, model_name: str, version: str, stage: str):\n        \"\"\"Promote model version to stage (Staging, Production, Archived)\"\"\"\n        self.client.transition_model_version_stage(\n            name=model_name,\n            version=version,\n            stage=stage\n        )\n        print(f\"Model {model_name} v{version} promoted to {stage}\")\n    \n    def get_production_model(self, model_name: str):\n        \"\"\"Get current production model\"\"\"\n        model_uri = f\"models:/{model_name}/Production\"\n        return mlflow.sklearn.load_model(model_uri)\n    \n    def compare_versions(self, model_name: str, versions: list):\n        \"\"\"Compare metrics across model versions\"\"\"\n        comparison = []\n        \n        for version in versions:\n            model_version = self.client.get_model_version(model_name, version)\n            run = self.client.get_run(model_version.run_id)\n            \n            comparison.append({\n                'version': version,\n                'stage': model_version.current_stage,\n                'metrics': run.data.metrics,\n                'created_at': model_version.creation_timestamp\n            })\n        \n        return comparison\n    \n    def rollback_to_version(self, model_name: str, version: str):\n        \"\"\"Rollback to previous version\"\"\"\n        # Demote current production\n        prod_versions = self.client.get_latest_versions(model_name, stages=[\"Production\"])\n        for pv in prod_versions:\n            self.client.transition_model_version_stage(\n                name=model_name,\n                version=pv.version,\n                stage=\"Archived\"\n            )\n        \n        # Promote target version\n        self.promote_model(model_name, version, \"Production\")\n        print(f\"Rolled back to version {version}\")\n\n# Usage\nmanager = ModelVersionManager()\n\n# Train and register new model\nmodel = train_model(X_train, y_train)\nmetrics = {'accuracy': 0.95, 'f1_score': 0.93}\nparameters = {'n_estimators': 100, 'max_depth': 10}\n\nversion = manager.register_model(\n    model,\n    model_name='fraud_detector',\n    metrics=metrics,\n    parameters=parameters,\n    tags={'team': 'ml-team', 'project': 'fraud-detection'}\n)\n\nprint(f\"Registered model version: {version}\")\n\n# Promote to production\nmanager.promote_model('fraud_detector', version, 'Production')\n\n# Load production model\nprod_model = manager.get_production_model('fraud_detector')\n\n# Compare versions\ncomparison = manager.compare_versions('fraud_detector', ['1', '2', '3'])\nfor v in comparison:\n    print(f\"Version {v['version']}: Accuracy = {v['metrics'].get('accuracy', 'N/A')}\")"
+      },
+      {
+        "language": "python",
+        "code": "# Custom model versioning system\nimport hashlib\nimport pickle\nfrom pathlib import Path\nfrom dataclasses import dataclass, asdict\nfrom typing import Dict, Any\nimport json\nfrom datetime import datetime\n\n@dataclass\nclass ModelMetadata:\n    version: str\n    created_at: str\n    model_type: str\n    metrics: Dict[str, float]\n    parameters: Dict[str, Any]\n    training_data_hash: str\n    model_hash: str\n    tags: Dict[str, str]\n    stage: str = \"development\"  # development, staging, production\n\nclass ModelRegistry:\n    \"\"\"Custom model registry with versioning\"\"\"\n    \n    def __init__(self, registry_path: str = \"./model_registry\"):\n        self.registry_path = Path(registry_path)\n        self.registry_path.mkdir(parents=True, exist_ok=True)\n        self.metadata_file = self.registry_path / \"metadata.json\"\n        self.metadata = self._load_metadata()\n    \n    def _load_metadata(self) -> dict:\n        if self.metadata_file.exists():\n            with open(self.metadata_file, 'r') as f:\n                return json.load(f)\n        return {}\n    \n    def _save_metadata(self):\n        with open(self.metadata_file, 'w') as f:\n            json.dump(self.metadata, f, indent=2)\n    \n    def _compute_model_hash(self, model) -> str:\n        \"\"\"Compute hash of model for versioning\"\"\"\n        model_bytes = pickle.dumps(model)\n        return hashlib.sha256(model_bytes).hexdigest()[:16]\n    \n    def register(\n        self,\n        model_name: str,\n        model: Any,\n        metrics: Dict[str, float],\n        parameters: Dict[str, Any],\n        training_data_hash: str = None,\n        tags: Dict[str, str] = None\n    ) -> str:\n        \"\"\"Register new model version\"\"\"\n        # Generate version\n        model_hash = self._compute_model_hash(model)\n        existing_versions = self.metadata.get(model_name, {})\n        version = f\"v{len(existing_versions) + 1}\"\n        \n        # Create metadata\n        metadata = ModelMetadata(\n            version=version,\n            created_at=datetime.now().isoformat(),\n            model_type=type(model).__name__,\n            metrics=metrics,\n            parameters=parameters,\n            training_data_hash=training_data_hash or \"unknown\",\n            model_hash=model_hash,\n            tags=tags or {},\n            stage=\"development\"\n        )\n        \n        # Save model file\n        model_path = self.registry_path / model_name / version\n        model_path.mkdir(parents=True, exist_ok=True)\n        \n        with open(model_path / \"model.pkl\", 'wb') as f:\n            pickle.dump(model, f)\n        \n        with open(model_path / \"metadata.json\", 'w') as f:\n            json.dump(asdict(metadata), f, indent=2)\n        \n        # Update registry metadata\n        if model_name not in self.metadata:\n            self.metadata[model_name] = {}\n        self.metadata[model_name][version] = asdict(metadata)\n        self._save_metadata()\n        \n        return version\n    \n    def load(self, model_name: str, version: str = None, stage: str = None):\n        \"\"\"Load model by version or stage\"\"\"\n        if stage:\n            # Find version with specified stage\n            for v, meta in self.metadata.get(model_name, {}).items():\n                if meta['stage'] == stage:\n                    version = v\n                    break\n        \n        if not version:\n            raise ValueError(f\"No model found for {model_name} with stage={stage}\")\n        \n        model_path = self.registry_path / model_name / version / \"model.pkl\"\n        with open(model_path, 'rb') as f:\n            return pickle.load(f)\n    \n    def set_stage(self, model_name: str, version: str, stage: str):\n        \"\"\"Set model version stage\"\"\"\n        if stage == \"production\":\n            # Demote current production\n            for v, meta in self.metadata.get(model_name, {}).items():\n                if meta['stage'] == 'production':\n                    self.metadata[model_name][v]['stage'] = 'archived'\n        \n        self.metadata[model_name][version]['stage'] = stage\n        self._save_metadata()\n        print(f\"{model_name} {version} → {stage}\")\n    \n    def list_versions(self, model_name: str) -> list:\n        \"\"\"List all versions of a model\"\"\"\n        return list(self.metadata.get(model_name, {}).keys())\n\n# Usage\nregistry = ModelRegistry()\n\n# Register model\nversion = registry.register(\n    model_name='churn_predictor',\n    model=trained_model,\n    metrics={'accuracy': 0.92, 'auc': 0.88},\n    parameters={'n_estimators': 100, 'learning_rate': 0.1},\n    tags={'team': 'analytics', 'priority': 'high'}\n)\n\n# Promote to production\nregistry.set_stage('churn_predictor', version, 'production')\n\n# Load production model\nmodel = registry.load('churn_predictor', stage='production')\n\n# List all versions\nversions = registry.list_versions('churn_predictor')\nprint(f\"Available versions: {versions}\")"
+      }
+    ]
+  }
+]

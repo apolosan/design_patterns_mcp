@@ -1,0 +1,60 @@
+[
+  {
+    "id": "yagni-principle",
+    "name": "YAGNI (You Aren't Gonna Need It)",
+    "category": "Development Principles",
+    "description": "Avoid adding functionality or abstractions until they're actually needed. Don't over-engineer solutions based on future speculation. Focus on current requirements and refactor when needs arise.",
+    "complexity": "Low",
+    "when_to_use": [
+      "Considering features for future use",
+      "Designing overly generic solutions",
+      "Adding complexity for hypothetical scenarios",
+      "Planning extensive abstractions upfront"
+    ],
+    "benefits": [
+      "Faster development and deployment",
+      "Reduced complexity",
+      "Easier maintenance",
+      "Lower risk of unused code",
+      "Focus on actual business needs"
+    ],
+    "drawbacks": [
+      "May require refactoring when needs change",
+      "Can lead to technical debt if refactoring is delayed",
+      "Requires discipline to avoid feature creep",
+      "May miss opportunities for proactive design"
+    ],
+    "use_cases": [
+      "API design decisions",
+      "Database schema planning",
+      "Architecture component selection",
+      "Library and framework choices",
+      "Code structure planning"
+    ],
+    "tags": [
+      "principle",
+      "agile",
+      "requirements",
+      "planning",
+      "simplicity"
+    ],
+    "examples": {
+      "typescript": {
+        "description": "YAGNI: Avoid premature abstraction",
+        "code": "// YAGNI VIOLATION: Generic repository for future entities\nclass GenericRepository<T> {\n  constructor(private tableName: string) {}\n  \n  async findAll(): Promise<T[]> {\n    // Generic implementation\n  }\n  \n  async findById(id: string): Promise<T> {\n    // Generic implementation\n  }\n  \n  async create(entity: T): Promise<T> {\n    // Generic implementation\n  }\n  \n  async update(id: string, entity: Partial<T>): Promise<T> {\n    // Generic implementation\n  }\n  \n  async delete(id: string): Promise<void> {\n    // Generic implementation\n  }\n}\n\n// Currently only need users\nconst userRepo = new GenericRepository<User>('users');\n\n// BETTER: Simple functions for current needs\nconst getUsers = () => db.users.findMany();\nconst getUserById = (id: string) => db.users.findUnique({ where: { id } });\nconst createUser = (userData) => db.users.create({ data: userData });\n\n// Add repository pattern only when multiple entities need similar operations"
+      },
+      "python": {
+        "description": "YAGNI: Avoid over-engineering configuration",
+        "code": "# YAGNI VIOLATION: Complex configuration system for future features\nclass ConfigurationManager:\n    def __init__(self):\n        self._config = {}\n        self._validators = {}\n        self._transformers = {}\n        self._listeners = []\n    \n    def set_validator(self, key, validator_func):\n        self._validators[key] = validator_func\n    \n    def add_transformer(self, key, transformer_func):\n        self._transformers[key] = transformer_func\n    \n    def add_change_listener(self, listener):\n        self._listeners.append(listener)\n    \n    def get(self, key, default=None):\n        return self._config.get(key, default)\n\n# SIMPLE: Dictionary for current config needs\nconfig = {\n    'database_url': os.getenv('DATABASE_URL'),\n    'debug': os.getenv('DEBUG', 'false').lower() == 'true',\n    'port': int(os.getenv('PORT', '8000'))\n}\n\n# Access directly\nif config['debug']:\n    print(\"Debug mode enabled\")\n\n# Add complexity only when actually needed"
+      },
+      "java": {
+        "description": "YAGNI: Avoid premature interface design",
+        "code": "// YAGNI VIOLATION: Interface for future payment methods\ninterface PaymentProcessor {\n    void processCreditCard(PaymentData data);\n    void processPayPal(PaymentData data);\n    void processBitcoin(PaymentData data);\n    void processApplePay(PaymentData data);\n    void processGooglePay(PaymentData data);\n    // Many more methods for future payment types...\n}\n\n// Currently only need credit cards\nclass CreditCardProcessor implements PaymentProcessor {\n    public void processCreditCard(PaymentData data) {\n        // Implementation\n    }\n    \n    // Empty implementations for future methods\n    public void processPayPal(PaymentData data) {}\n    public void processBitcoin(PaymentData data) {}\n    public void processApplePay(PaymentData data) {}\n    public void processGooglePay(PaymentData data) {}\n}\n\n// SIMPLE: Interface for current needs only\ninterface PaymentProcessor {\n    void processPayment(PaymentData data);\n}\n\nclass CreditCardProcessor implements PaymentProcessor {\n    public void processPayment(PaymentData data) {\n        // Credit card processing logic\n    }\n}\n\n// Add specific methods only when needed"
+      },
+      "csharp": {
+        "description": "YAGNI: Avoid generic base classes",
+        "code": "// YAGNI VIOLATION: Generic base class for future entity types\npublic abstract class BaseEntity<TId>\n{\n    public TId Id { get; set; }\n    public DateTime CreatedAt { get; set; }\n    public DateTime UpdatedAt { get; set; }\n    public string CreatedBy { get; set; }\n    public string UpdatedBy { get; set; }\n    public bool IsDeleted { get; set; }\n    public DateTime? DeletedAt { get; set; }\n    \n    // Generic methods for future auditing, soft deletes, etc.\n    public virtual void MarkAsDeleted(string deletedBy) { /* ... */ }\n    public virtual void Restore() { /* ... */ }\n    public virtual bool IsActive() { /* ... */ }\n}\n\n// Currently only need basic user entity\npublic class User : BaseEntity<int> { /* ... */ }\n\n// SIMPLE: Basic class for current needs\npublic class User\n{\n    public int Id { get; set; }\n    public string Name { get; set; }\n    public string Email { get; set; }\n    public DateTime CreatedAt { get; set; }\n}\n\n// Add base class features only when multiple entities need them"
+      }
+    }
+  }
+]

@@ -4,11 +4,27 @@
     "name": "Push Notification Pattern",
     "category": "Mobile",
     "description": "Delivers messages to mobile devices even when app is not actively running",
-    "when_to_use": "User engagement\nReal-time updates\nApp retention",
-    "benefits": "User engagement\nReal-time communication\nApp retention",
-    "drawbacks": "User privacy concerns\nNotification fatigue\nPlatform complexity",
-    "use_cases": "Messaging apps\nNews updates\nE-commerce",
     "complexity": "High",
+    "when_to_use": [
+      "User engagement",
+      "Real-time updates",
+      "App retention"
+    ],
+    "benefits": [
+      "User engagement",
+      "Real-time communication",
+      "App retention"
+    ],
+    "drawbacks": [
+      "User privacy concerns",
+      "Notification fatigue",
+      "Platform complexity"
+    ],
+    "use_cases": [
+      "Messaging apps",
+      "News updates",
+      "E-commerce"
+    ],
     "tags": [
       "mobile",
       "notifications",

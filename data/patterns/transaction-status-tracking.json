@@ -4,11 +4,32 @@
     "name": "Transaction Status Tracking",
     "category": "Web3 Frontend",
     "description": "Monitor transaction lifecycle: pending → mined → confirmed. Handle reorgs and errors.",
-    "when_to_use": "All dApps with transactions, user feedback, error handling",
-    "benefits": "Better UX, clear feedback, error handling, reorg protection",
-    "drawbacks": "Requires polling or websockets, complexity, edge cases",
-    "use_cases": "Transaction confirmation, error handling, UX improvements",
     "complexity": "Medium",
+    "when_to_use": [
+      "All dApps with transactions, user feedback, error handling",
+      "All dApps with transactions",
+      "user feedback",
+      "error handling"
+    ],
+    "benefits": [
+      "Better UX, clear feedback, error handling, reorg protection",
+      "Better UX",
+      "clear feedback",
+      "error handling",
+      "reorg protection"
+    ],
+    "drawbacks": [
+      "Requires polling or websockets, complexity, edge cases",
+      "Requires polling or websockets",
+      "complexity",
+      "edge cases"
+    ],
+    "use_cases": [
+      "Transaction confirmation, error handling, UX improvements",
+      "Transaction confirmation",
+      "error handling",
+      "UX improvements"
+    ],
     "tags": [
       "web3",
       "transaction",

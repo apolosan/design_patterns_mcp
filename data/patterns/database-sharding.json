@@ -4,11 +4,27 @@
     "name": "Database Sharding",
     "category": "Data Access",
     "description": "Horizontal partitioning of data across multiple databases",
-    "when_to_use": "Large datasets\nScalability requirements\nPerformance optimization",
-    "benefits": "Horizontal scaling\nPerformance improvement\nLoad distribution",
-    "drawbacks": "Complex queries\nData consistency\nOperational complexity",
-    "use_cases": "Large-scale applications\nBig data systems\nGlobal applications",
     "complexity": "High",
+    "when_to_use": [
+      "Large datasets",
+      "Scalability requirements",
+      "Performance optimization"
+    ],
+    "benefits": [
+      "Horizontal scaling",
+      "Performance improvement",
+      "Load distribution"
+    ],
+    "drawbacks": [
+      "Complex queries",
+      "Data consistency",
+      "Operational complexity"
+    ],
+    "use_cases": [
+      "Large-scale applications",
+      "Big data systems",
+      "Global applications"
+    ],
     "tags": [
       "data-access",
       "scaling",

@@ -4,11 +4,32 @@
     "name": "Transparent Proxy",
     "category": "Smart Contract Upgradeability",
     "description": "Proxy with admin/user separation for upgrades Problem: Need upgradeable contracts preserving state and address",
-    "when_to_use": "Separate proxy and admin, delegatecall to implementation",
-    "benefits": "Preserves address, maintains state, clear separation, standard",
-    "drawbacks": "Higher gas, storage collision risk, complexity, audit needs",
-    "use_cases": "Long-lived contracts, iterative protocols, DeFi",
     "complexity": "High",
+    "when_to_use": [
+      "Separate proxy and admin, delegatecall to implementation",
+      "Separate proxy and admin",
+      "delegatecall to implementation"
+    ],
+    "benefits": [
+      "Preserves address, maintains state, clear separation, standard",
+      "Preserves address",
+      "maintains state",
+      "clear separation",
+      "standard"
+    ],
+    "drawbacks": [
+      "Higher gas, storage collision risk, complexity, audit needs",
+      "Higher gas",
+      "storage collision risk",
+      "complexity",
+      "audit needs"
+    ],
+    "use_cases": [
+      "Long-lived contracts, iterative protocols, DeFi",
+      "Long-lived contracts",
+      "iterative protocols",
+      "DeFi"
+    ],
     "tags": [
       "upgradeability",
       "proxy",

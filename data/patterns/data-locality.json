@@ -4,11 +4,27 @@
     "name": "Data Locality Pattern",
     "category": "Performance",
     "description": "Arranges data in memory to optimize cache performance and access patterns",
-    "when_to_use": "Performance-critical code\nCache optimization\nMemory efficiency",
-    "benefits": "Cache efficiency\nMemory performance\nCPU optimization",
-    "drawbacks": "Data structure constraints\nComplexity\nMaintenance overhead",
-    "use_cases": "Game engines\nScientific computing\nHigh-performance systems",
     "complexity": "High",
+    "when_to_use": [
+      "Performance-critical code",
+      "Cache optimization",
+      "Memory efficiency"
+    ],
+    "benefits": [
+      "Cache efficiency",
+      "Memory performance",
+      "CPU optimization"
+    ],
+    "drawbacks": [
+      "Data structure constraints",
+      "Complexity",
+      "Maintenance overhead"
+    ],
+    "use_cases": [
+      "Game engines",
+      "Scientific computing",
+      "High-performance systems"
+    ],
     "tags": [
       "performance",
       "locality",

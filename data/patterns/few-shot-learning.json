@@ -4,11 +4,28 @@
     "name": "Few-Shot Learning",
     "category": "AI/ML",
     "description": "Provides examples in prompts to guide AI behavior and output format",
-    "when_to_use": "Specific output format\nConsistent behavior\nTask demonstration",
-    "benefits": "Consistent outputs\nQuick adaptation\nNo fine-tuning needed\nFormat control",
-    "drawbacks": "Context length limits\nExample selection critical\nToken usage",
-    "use_cases": "Data formatting\nClassification\nStyle matching",
     "complexity": "Low",
+    "when_to_use": [
+      "Specific output format",
+      "Consistent behavior",
+      "Task demonstration"
+    ],
+    "benefits": [
+      "Consistent outputs",
+      "Quick adaptation",
+      "No fine-tuning needed",
+      "Format control"
+    ],
+    "drawbacks": [
+      "Context length limits",
+      "Example selection critical",
+      "Token usage"
+    ],
+    "use_cases": [
+      "Data formatting",
+      "Classification",
+      "Style matching"
+    ],
     "tags": [
       "few-shot",
       "examples",

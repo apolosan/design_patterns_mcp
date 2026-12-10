@@ -4,11 +4,28 @@
     "name": "Balking Pattern",
     "category": "Concurrency",
     "description": "Prevents object from executing if it's in inappropriate state",
-    "when_to_use": "State checking\nResource availability\nConditional execution",
-    "benefits": "State safety\nResource protection\nSimple logic\nError prevention",
-    "drawbacks": "Lost operations\nState management\nTiming issues",
-    "use_cases": "Resource management\nState machines\nService availability",
     "complexity": "Low",
+    "when_to_use": [
+      "State checking",
+      "Resource availability",
+      "Conditional execution"
+    ],
+    "benefits": [
+      "State safety",
+      "Resource protection",
+      "Simple logic",
+      "Error prevention"
+    ],
+    "drawbacks": [
+      "Lost operations",
+      "State management",
+      "Timing issues"
+    ],
+    "use_cases": [
+      "Resource management",
+      "State machines",
+      "Service availability"
+    ],
     "tags": [
       "concurrency",
       "state",

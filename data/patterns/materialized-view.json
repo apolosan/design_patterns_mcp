@@ -4,11 +4,28 @@
     "name": "Materialized View Pattern",
     "category": "Data Management",
     "description": "Pre-computes and stores query results for fast access",
-    "when_to_use": "Complex queries\nReporting needs\nPerformance optimization",
-    "benefits": "Fast query performance\nReduced computation\nConsistent results",
-    "drawbacks": "Storage overhead\nRefresh complexity\nStaleness issues",
-    "use_cases": "Dashboards\nReports\nAnalytics\nSearch results",
     "complexity": "Medium",
+    "when_to_use": [
+      "Complex queries",
+      "Reporting needs",
+      "Performance optimization"
+    ],
+    "benefits": [
+      "Fast query performance",
+      "Reduced computation",
+      "Consistent results"
+    ],
+    "drawbacks": [
+      "Storage overhead",
+      "Refresh complexity",
+      "Staleness issues"
+    ],
+    "use_cases": [
+      "Dashboards",
+      "Reports",
+      "Analytics",
+      "Search results"
+    ],
     "tags": [
       "data-management",
       "performance",

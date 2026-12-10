@@ -4,11 +4,30 @@
     "name": "Model Compression",
     "category": "Machine Learning",
     "description": "Techniques to reduce the size of neural network models while maintaining performance, including pruning, quantization, and low-rank factorization",
-    "when_to_use": "Large model deployment\nLimited storage or memory\nFaster inference requirements\nEdge computing scenarios",
-    "benefits": "Reduced model size\nFaster inference\nLower memory usage\nMaintained accuracy",
-    "drawbacks": "Potential accuracy loss\nIncreased training complexity\nHardware-specific optimizations",
-    "use_cases": "Mobile applications\nEmbedded systems\nCloud inference optimization\nReal-time AI systems",
     "complexity": "High",
+    "when_to_use": [
+      "Large model deployment",
+      "Limited storage or memory",
+      "Faster inference requirements",
+      "Edge computing scenarios"
+    ],
+    "benefits": [
+      "Reduced model size",
+      "Faster inference",
+      "Lower memory usage",
+      "Maintained accuracy"
+    ],
+    "drawbacks": [
+      "Potential accuracy loss",
+      "Increased training complexity",
+      "Hardware-specific optimizations"
+    ],
+    "use_cases": [
+      "Mobile applications",
+      "Embedded systems",
+      "Cloud inference optimization",
+      "Real-time AI systems"
+    ],
     "tags": [
       "machine-learning",
       "model-optimization",

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "auto-scaling",
+    "name": "Auto-Scaling Pattern",
+    "category": "Infrastructure",
+    "description": "Dynamically adjusts computational resources based on real-time workload demands, using metrics and policies to add or remove instances automatically",
+    "complexity": "High",
+    "when_to_use": [
+      "Highly variable traffic patterns",
+      "Cost optimization is critical",
+      "Peak demand exceeds baseline capacity",
+      "Cloud-based AI services"
+    ],
+    "benefits": [
+      "Cost optimization",
+      "Improved reliability",
+      "Handle traffic spikes automatically",
+      "Better resource utilization",
+      "Reduced manual intervention"
+    ],
+    "drawbacks": [
+      "Scaling lag time",
+      "Potential thrashing with bad policies",
+      "Complex configuration",
+      "Cold start delays",
+      "Monitoring overhead"
+    ],
+    "use_cases": [
+      "E-commerce during sales events",
+      "ML inference services with variable load",
+      "Content delivery networks",
+      "Real-time analytics platforms",
+      "Gaming backend servers"
+    ],
+    "tags": [
+      "auto-scaling",
+      "infrastructure",
+      "cloud",
+      "scalability",
+      "kubernetes"
+    ],
+    "problem": "Static resource allocation leads to either over-provisioning (wasted cost) or under-provisioning (poor performance) as workload varies",
+    "solution": "Implement automated scaling policies that monitor key metrics (CPU, memory, request rate) and trigger resource adjustments based on thresholds or predictive models",
+    "related_patterns": [
+      "load-balancing",
+      "circuit-breaker",
+      "health-check"
+    ],
+    "code_examples": [
+      {
+        "language": "yaml",
+        "code": "# Kubernetes Horizontal Pod Autoscaler (HPA)\napiVersion: autoscaling/v2\nkind: HorizontalPodAutoscaler\nmetadata:\n  name: ml-inference-hpa\nspec:\n  scaleTargetRef:\n    apiVersion: apps/v1\n    kind: Deployment\n    name: ml-inference-service\n  minReplicas: 2\n  maxReplicas: 20\n  metrics:\n  # CPU-based scaling\n  - type: Resource\n    resource:\n      name: cpu\n      target:\n        type: Utilization\n        averageUtilization: 70\n  # Memory-based scaling\n  - type: Resource\n    resource:\n      name: memory\n      target:\n        type: Utilization\n        averageUtilization: 80\n  # Custom metric: request rate\n  - type: Pods\n    pods:\n      metric:\n        name: http_requests_per_second\n      target:\n        type: AverageValue\n        averageValue: \"1000\"\n  behavior:\n    scaleDown:\n      stabilizationWindowSeconds: 300\n      policies:\n      - type: Percent\n        value: 50\n        periodSeconds: 60\n    scaleUp:\n      stabilizationWindowSeconds: 0\n      policies:\n      - type: Percent\n        value: 100\n        periodSeconds: 30\n      - type: Pods\n        value: 4\n        periodSeconds: 30\n      selectPolicy: Max"
+      },
+      {
+        "language": "python",
+        "code": "import boto3\nimport time\nfrom datetime import datetime, timedelta\n\nclass AWSAutoScaler:\n    \"\"\"Custom auto-scaling logic for AWS EC2\"\"\"\n    \n    def __init__(self, asg_name: str, region: str = 'us-east-1'):\n        self.asg_name = asg_name\n        self.client = boto3.client('autoscaling', region_name=region)\n        self.cloudwatch = boto3.client('cloudwatch', region_name=region)\n        \n    def get_current_capacity(self):\n        response = self.client.describe_auto_scaling_groups(\n            AutoScalingGroupNames=[self.asg_name]\n        )\n        asg = response['AutoScalingGroups'][0]\n        return {\n            'desired': asg['DesiredCapacity'],\n            'min': asg['MinSize'],\n            'max': asg['MaxSize'],\n            'current': len(asg['Instances'])\n        }\n    \n    def get_metrics(self, metric_name: str, period: int = 300):\n        \"\"\"Get CloudWatch metrics for scaling decisions\"\"\"\n        end_time = datetime.utcnow()\n        start_time = end_time - timedelta(seconds=period)\n        \n        response = self.cloudwatch.get_metric_statistics(\n            Namespace='AWS/EC2',\n            MetricName=metric_name,\n            Dimensions=[\n                {'Name': 'AutoScalingGroupName', 'Value': self.asg_name}\n            ],\n            StartTime=start_time,\n            EndTime=end_time,\n            Period=period,\n            Statistics=['Average']\n        )\n        \n        if response['Datapoints']:\n            return response['Datapoints'][0]['Average']\n        return None\n    \n    def scale_up(self, increment: int = 2):\n        \"\"\"Scale up by adding instances\"\"\"\n        capacity = self.get_current_capacity()\n        new_capacity = min(capacity['desired'] + increment, capacity['max'])\n        \n        self.client.set_desired_capacity(\n            AutoScalingGroupName=self.asg_name,\n            DesiredCapacity=new_capacity\n        )\n        print(f\"Scaled up from {capacity['desired']} to {new_capacity}\")\n    \n    def scale_down(self, decrement: int = 1):\n        \"\"\"Scale down by removing instances\"\"\"\n        capacity = self.get_current_capacity()\n        new_capacity = max(capacity['desired'] - decrement, capacity['min'])\n        \n        self.client.set_desired_capacity(\n            AutoScalingGroupName=self.asg_name,\n            DesiredCapacity=new_capacity\n        )\n        print(f\"Scaled down from {capacity['desired']} to {new_capacity}\")\n    \n    def auto_scale_loop(self, cpu_threshold_up=70, cpu_threshold_down=30):\n        \"\"\"Main auto-scaling loop\"\"\"\n        while True:\n            cpu_usage = self.get_metrics('CPUUtilization')\n            \n            if cpu_usage is not None:\n                print(f\"Current CPU: {cpu_usage:.2f}%\")\n                \n                if cpu_usage > cpu_threshold_up:\n                    self.scale_up()\n                elif cpu_usage < cpu_threshold_down:\n                    self.scale_down()\n            \n            time.sleep(60)  # Check every minute\n\n# Usage\nscaler = AWSAutoScaler(asg_name='ml-inference-asg')\nscaler.auto_scale_loop(cpu_threshold_up=75, cpu_threshold_down=25)"
+      },
+      {
+        "language": "python",
+        "code": "# Predictive Auto-Scaling using ML\nimport numpy as np\nfrom sklearn.ensemble import RandomForestRegressor\nimport pandas as pd\n\nclass PredictiveAutoScaler:\n    \"\"\"ML-driven predictive auto-scaling\"\"\"\n    \n    def __init__(self):\n        self.model = RandomForestRegressor(n_estimators=100)\n        self.history = []\n        \n    def train(self, historical_data: pd.DataFrame):\n        \"\"\"Train on historical usage patterns\"\"\"\n        # Features: hour, day_of_week, month, previous_load\n        X = historical_data[[\n            'hour', 'day_of_week', 'month', 'prev_load'\n        ]]\n        y = historical_data['required_capacity']\n        \n        self.model.fit(X, y)\n    \n    def predict_required_capacity(self, current_time: datetime) -> int:\n        \"\"\"Predict future capacity needs\"\"\"\n        features = np.array([[\n            current_time.hour,\n            current_time.weekday(),\n            current_time.month,\n            self._get_recent_load()\n        ]])\n        \n        predicted = self.model.predict(features)[0]\n        return int(np.ceil(predicted))\n    \n    def _get_recent_load(self) -> float:\n        if not self.history:\n            return 0\n        return np.mean(self.history[-10:])  # Last 10 measurements\n    \n    def record_load(self, load: float):\n        \"\"\"Record current load for future predictions\"\"\"\n        self.history.append(load)\n        if len(self.history) > 1000:\n            self.history.pop(0)\n    \n    def scale_decision(self, \n                       current_capacity: int, \n                       current_load: float,\n                       min_capacity: int = 2,\n                       max_capacity: int = 20) -> int:\n        \"\"\"Make scaling decision based on prediction\"\"\"\n        self.record_load(current_load)\n        \n        predicted_capacity = self.predict_required_capacity(datetime.now())\n        \n        # Add buffer for safety\n        target_capacity = int(predicted_capacity * 1.2)\n        \n        # Respect limits\n        target_capacity = max(min_capacity, min(target_capacity, max_capacity))\n        \n        return target_capacity\n\n# Usage\nscaler = PredictiveAutoScaler()\n\n# Train on historical data\nhistorical_df = pd.read_csv('usage_history.csv')\nscaler.train(historical_df)\n\n# Make scaling decision\ncurrent_load = get_current_load_metrics()\ntarget = scaler.scale_decision(\n    current_capacity=5,\n    current_load=current_load\n)\nprint(f\"Recommended capacity: {target} instances\")"
+      }
+    ]
+  }
+]

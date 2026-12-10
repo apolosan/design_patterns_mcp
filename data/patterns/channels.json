@@ -4,11 +4,19 @@
     "name": "Channels Pattern",
     "category": "Concurrency",
     "description": "Communication primitive for coroutine-based producer-consumer patterns with backpressure",
-    "when_to_use": "Data streaming between coroutines, backpressure handling, actor communication",
-    "benefits": "Type safety, backpressure, cancellation support, flow control",
-    "drawbacks": "Learning curve, channel management, potential deadlocks",
-    "use_cases": "Data pipelines, streaming processing, actor communication, work distribution",
     "complexity": "Medium",
+    "when_to_use": [
+      "Data streaming between coroutines, backpressure handling, actor communication"
+    ],
+    "benefits": [
+      "Type safety, backpressure, cancellation support, flow control"
+    ],
+    "drawbacks": [
+      "Learning curve, channel management, potential deadlocks"
+    ],
+    "use_cases": [
+      "Data pipelines, streaming processing, actor communication, work distribution"
+    ],
     "tags": [
       "concurrency",
       "kotlin",

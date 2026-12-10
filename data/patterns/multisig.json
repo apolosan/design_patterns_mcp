@@ -4,11 +4,29 @@
     "name": "Multi-Signature",
     "category": "Smart Contract Access Control",
     "description": "M-of-N approvals required for execution Problem: Distribute authority and reduce single point of failure",
-    "when_to_use": "Require multiple signatures for critical operations",
-    "benefits": "Distributed trust, reduced failure risk, consensus-based",
-    "drawbacks": "Coordination overhead, slower execution, signer management",
-    "use_cases": "Treasury, protocol upgrades, admin functions, DAO operations",
     "complexity": "Medium",
+    "when_to_use": [
+      "Require multiple signatures for critical operations"
+    ],
+    "benefits": [
+      "Distributed trust, reduced failure risk, consensus-based",
+      "Distributed trust",
+      "reduced failure risk",
+      "consensus-based"
+    ],
+    "drawbacks": [
+      "Coordination overhead, slower execution, signer management",
+      "Coordination overhead",
+      "slower execution",
+      "signer management"
+    ],
+    "use_cases": [
+      "Treasury, protocol upgrades, admin functions, DAO operations",
+      "Treasury",
+      "protocol upgrades",
+      "admin functions",
+      "DAO operations"
+    ],
     "tags": [
       "access-control",
       "multisig",

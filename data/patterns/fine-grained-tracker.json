@@ -4,6 +4,7 @@
     "name": "Fine-Grained Tracker",
     "category": "Data Engineering",
     "description": "Tracks lineage, status, and audit metadata for individual records at row-level granularity through a pipeline. Persists per-record state transitions to enable debugging, replay, and SLA monitoring.",
+    "complexity": "Medium",
     "when_to_use": [
       "Each record needs traceable history across pipeline stages",
       "SLA monitoring requires per-record latency visibility",
@@ -24,7 +25,6 @@
       "Patient record access logs",
       "Data quality issue attribution"
     ],
-    "complexity": "Medium",
     "tags": [
       "data-engineering",
       "lineage",

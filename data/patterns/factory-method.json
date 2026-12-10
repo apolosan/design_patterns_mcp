@@ -4,11 +4,26 @@
     "name": "Factory Method",
     "category": "Creational",
     "description": "Defines an interface for creating objects without specifying their exact classes",
-    "when_to_use": "Subclass decides which class to instantiate\nUnknown object types at compile time\nCentralize object creation",
-    "benefits": "Loose coupling\nCode reusability\nFlexibility in object creation",
-    "drawbacks": "Increased complexity\nRequires subclassing",
-    "use_cases": "UI element creation\nDatabase driver instantiation\nPlugin systems",
     "complexity": "Medium",
+    "when_to_use": [
+      "Subclass decides which class to instantiate",
+      "Unknown object types at compile time",
+      "Centralize object creation"
+    ],
+    "benefits": [
+      "Loose coupling",
+      "Code reusability",
+      "Flexibility in object creation"
+    ],
+    "drawbacks": [
+      "Increased complexity",
+      "Requires subclassing"
+    ],
+    "use_cases": [
+      "UI element creation",
+      "Database driver instantiation",
+      "Plugin systems"
+    ],
     "tags": [
       "creational",
       "factory",

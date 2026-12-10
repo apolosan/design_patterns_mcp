@@ -4,11 +4,27 @@
     "name": "Secure Session Management",
     "category": "Security",
     "description": "Manages user sessions securely with proper lifecycle and protection",
-    "when_to_use": "Web applications\nStateful interactions\nUser context",
-    "benefits": "Session security\nState management\nUser experience",
-    "drawbacks": "Memory overhead\nScalability challenges\nSession hijacking risk",
-    "use_cases": "Web applications\nShopping carts\nUser preferences",
     "complexity": "Medium",
+    "when_to_use": [
+      "Web applications",
+      "Stateful interactions",
+      "User context"
+    ],
+    "benefits": [
+      "Session security",
+      "State management",
+      "User experience"
+    ],
+    "drawbacks": [
+      "Memory overhead",
+      "Scalability challenges",
+      "Session hijacking risk"
+    ],
+    "use_cases": [
+      "Web applications",
+      "Shopping carts",
+      "User preferences"
+    ],
     "tags": [
       "security",
       "session",

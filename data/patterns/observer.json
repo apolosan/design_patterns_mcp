@@ -4,15 +4,43 @@
     "name": "Observer",
     "category": "Behavioral",
     "description": "Defines one-to-many dependency between objects for automatic notification",
-    "when_to_use": "Event handling\nModel-View patterns\nDistributed events",
-    "benefits": "Loose coupling\nDynamic relationships\nBroadcast communication",
-    "drawbacks": "Memory leaks\nUnexpected updates\nPerformance",
-    "use_cases": "MVC/MVP patterns\nEvent systems\nReactive programming",
     "complexity": "Low",
+    "when_to_use": [
+      "Event handling",
+      "Model-View patterns",
+      "Distributed events",
+      "State changes",
+      "Decoupled notifications"
+    ],
+    "benefits": [
+      "Loose coupling",
+      "Dynamic relationships",
+      "Broadcast communication",
+      "Dynamic subscriptions",
+      "Event-driven",
+      "Scalable"
+    ],
+    "drawbacks": [
+      "Memory leaks",
+      "Unexpected updates",
+      "Performance",
+      "Unexpected cascades",
+      "Performance overhead"
+    ],
+    "use_cases": [
+      "MVC/MVP patterns",
+      "Event systems",
+      "Reactive programming",
+      "UI updates",
+      "Model changes"
+    ],
     "tags": [
       "behavioral",
       "events",
-      "publish-subscribe"
+      "publish-subscribe",
+      "reactive",
+      "observer",
+      "notifications"
     ],
     "examples": {
       "typescript": {

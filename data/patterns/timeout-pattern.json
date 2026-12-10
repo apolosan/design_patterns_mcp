@@ -4,11 +4,27 @@
     "name": "Timeout Pattern",
     "category": "Cloud-Native",
     "description": "Sets maximum wait time for operations to prevent resource blocking",
-    "when_to_use": "External service calls\nResource protection\nResponsive systems",
-    "benefits": "Resource protection\nSystem responsiveness\nPrevents blocking",
-    "drawbacks": "Premature timeouts\nConfiguration complexity\nFalse failures",
-    "use_cases": "HTTP requests\nDatabase queries\nRemote procedure calls",
     "complexity": "Low",
+    "when_to_use": [
+      "External service calls",
+      "Resource protection",
+      "Responsive systems"
+    ],
+    "benefits": [
+      "Resource protection",
+      "System responsiveness",
+      "Prevents blocking"
+    ],
+    "drawbacks": [
+      "Premature timeouts",
+      "Configuration complexity",
+      "False failures"
+    ],
+    "use_cases": [
+      "HTTP requests",
+      "Database queries",
+      "Remote procedure calls"
+    ],
     "tags": [
       "timeout",
       "resource-protection",

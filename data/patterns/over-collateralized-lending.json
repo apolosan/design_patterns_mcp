@@ -4,11 +4,31 @@
     "name": "Over-Collateralized Lending",
     "category": "DeFi Lending",
     "description": "Trustless lending requiring >100% collateral (Aave/Compound model)",
-    "when_to_use": "DeFi lending protocols, margin trading, liquidity without selling",
-    "benefits": "No counterparty risk, instant liquidity, trustless",
-    "drawbacks": "Capital inefficient, liquidation risk, over-collateralization",
-    "use_cases": "Borrowing stablecoins, leveraged positions, yield farming",
     "complexity": "Medium",
+    "when_to_use": [
+      "DeFi lending protocols, margin trading, liquidity without selling",
+      "DeFi lending protocols",
+      "margin trading",
+      "liquidity without selling"
+    ],
+    "benefits": [
+      "No counterparty risk, instant liquidity, trustless",
+      "No counterparty risk",
+      "instant liquidity",
+      "trustless"
+    ],
+    "drawbacks": [
+      "Capital inefficient, liquidation risk, over-collateralization",
+      "Capital inefficient",
+      "liquidation risk",
+      "over-collateralization"
+    ],
+    "use_cases": [
+      "Borrowing stablecoins, leveraged positions, yield farming",
+      "Borrowing stablecoins",
+      "leveraged positions",
+      "yield farming"
+    ],
     "tags": [
       "defi",
       "lending",

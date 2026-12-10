@@ -4,11 +4,28 @@
     "name": "Attention Mechanism",
     "category": "AI/ML",
     "description": "Focuses on relevant parts of input when making predictions",
-    "when_to_use": "Sequence modeling\nVariable input lengths\nRelevance weighting",
-    "benefits": "Improved performance\nInterpretability\nVariable lengths\nParallelization",
-    "drawbacks": "Computational overhead\nMemory requirements\nAttention collapse",
-    "use_cases": "Machine translation\nText summarization\nImage captioning",
     "complexity": "High",
+    "when_to_use": [
+      "Sequence modeling",
+      "Variable input lengths",
+      "Relevance weighting"
+    ],
+    "benefits": [
+      "Improved performance",
+      "Interpretability",
+      "Variable lengths",
+      "Parallelization"
+    ],
+    "drawbacks": [
+      "Computational overhead",
+      "Memory requirements",
+      "Attention collapse"
+    ],
+    "use_cases": [
+      "Machine translation",
+      "Text summarization",
+      "Image captioning"
+    ],
     "tags": [
       "attention",
       "focus",

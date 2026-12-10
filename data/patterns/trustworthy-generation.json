@@ -1,0 +1,57 @@
+[
+  {
+    "id": "trustworthy-generation",
+    "name": "Trustworthy Generation",
+    "category": "AI/ML",
+    "complexity": "Medium",
+    "description": "Builds user trust in RAG answers by answering only within the knowledge base domain, citing sources, validating possibly wrong claims, involving humans where stakes are high, and designing the UI to show confidence and evidence.",
+    "when_to_use": [
+      "Wrong answers carry real risk (medical, legal, financial)",
+      "Users must verify where an answer came from",
+      "The system must refuse out-of-domain questions"
+    ],
+    "benefits": [
+      "Verifiable answers with citations",
+      "Fewer confident but ungrounded responses",
+      "Clear behavior when the system does not know"
+    ],
+    "drawbacks": [
+      "Out-of-domain detection can reject valid questions",
+      "Citations and validation add latency and cost",
+      "Needs UI and process design, not only prompts"
+    ],
+    "use_cases": [
+      "Medical or legal assistants",
+      "Enterprise knowledge assistants",
+      "Customer support answers with source links"
+    ],
+    "tags": [
+      "rag",
+      "citations",
+      "trust",
+      "grounding",
+      "hallucination"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 4, Pattern 11: Trustworthy Generation",
+    "relationships": [
+      {
+        "targetPatternId": "rag-pattern",
+        "type": "extends",
+        "strength": 0.7,
+        "description": "Adds trust controls on top of retrieval and generation"
+      },
+      {
+        "targetPatternId": "human-in-the-loop-pattern",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "Humans review high-risk answers"
+      },
+      {
+        "targetPatternId": "guardrails-safety-patterns",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Guardrails block unsafe content; this pattern proves grounded content"
+      }
+    ]
+  }
+]

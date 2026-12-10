@@ -4,11 +4,19 @@
     "name": "Event Listener Performance Antipatterns",
     "category": "Async/Event-Driven",
     "description": "Common performance issues and antipatterns when working with event listeners",
-    "when_to_use": "Performance optimization, memory leak prevention, large-scale applications",
-    "benefits": "Better performance, reduced memory usage, improved user experience",
-    "drawbacks": "Increased complexity, potential for bugs if not handled correctly",
-    "use_cases": "SPAs, large lists, real-time applications, games",
     "complexity": "Medium",
+    "when_to_use": [
+      "Performance optimization, memory leak prevention, large-scale applications"
+    ],
+    "benefits": [
+      "Better performance, reduced memory usage, improved user experience"
+    ],
+    "drawbacks": [
+      "Increased complexity, potential for bugs if not handled correctly"
+    ],
+    "use_cases": [
+      "SPAs, large lists, real-time applications, games"
+    ],
     "tags": [
       "javascript",
       "events",

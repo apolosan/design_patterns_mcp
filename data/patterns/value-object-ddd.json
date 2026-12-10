@@ -4,11 +4,29 @@
     "name": "Value Object (DDD)",
     "category": "Domain-Driven Design",
     "description": "Object defined by its attributes rather than identity, immutable",
-    "when_to_use": "Attribute-based equality\nImmutable objects\nDomain concepts",
-    "benefits": "Immutability\nValue equality\nThread safety\nDomain clarity",
-    "drawbacks": "Object proliferation\nMemory overhead\nComplex creation",
-    "use_cases": "Money\nAddress\nDate ranges\nCoordinates",
     "complexity": "Low",
+    "when_to_use": [
+      "Attribute-based equality",
+      "Immutable objects",
+      "Domain concepts"
+    ],
+    "benefits": [
+      "Immutability",
+      "Value equality",
+      "Thread safety",
+      "Domain clarity"
+    ],
+    "drawbacks": [
+      "Object proliferation",
+      "Memory overhead",
+      "Complex creation"
+    ],
+    "use_cases": [
+      "Money",
+      "Address",
+      "Date ranges",
+      "Coordinates"
+    ],
     "tags": [
       "ddd",
       "tactical",

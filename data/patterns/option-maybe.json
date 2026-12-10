@@ -4,11 +4,28 @@
     "name": "Option/Maybe Pattern",
     "category": "Functional",
     "description": "Represents optional values without null references",
-    "when_to_use": "Null safety\nOptional values\nError prevention",
-    "benefits": "Null safety\nExplicit optionality\nComposable\nType safe",
-    "drawbacks": "Learning curve\nVerbose syntax\nPerformance overhead",
-    "use_cases": "Database queries\nConfiguration values\nAPI responses",
     "complexity": "Medium",
+    "when_to_use": [
+      "Null safety",
+      "Optional values",
+      "Error prevention"
+    ],
+    "benefits": [
+      "Null safety",
+      "Explicit optionality",
+      "Composable",
+      "Type safe"
+    ],
+    "drawbacks": [
+      "Learning curve",
+      "Verbose syntax",
+      "Performance overhead"
+    ],
+    "use_cases": [
+      "Database queries",
+      "Configuration values",
+      "API responses"
+    ],
     "tags": [
       "functional",
       "option",

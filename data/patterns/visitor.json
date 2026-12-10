@@ -4,11 +4,26 @@
     "name": "Visitor",
     "category": "Behavioral",
     "description": "Separates algorithms from objects on which they operate",
-    "when_to_use": "Operations on object structures\nAdd operations without changing classes\nDouble dispatch",
-    "benefits": "Single Responsibility\nOpen/Closed\nAccumulating state",
-    "drawbacks": "Breaking encapsulation\nDifficult element addition",
-    "use_cases": "Compiler AST\nDocument processing\nObject serialization",
     "complexity": "High",
+    "when_to_use": [
+      "Operations on object structures",
+      "Add operations without changing classes",
+      "Double dispatch"
+    ],
+    "benefits": [
+      "Single Responsibility",
+      "Open/Closed",
+      "Accumulating state"
+    ],
+    "drawbacks": [
+      "Breaking encapsulation",
+      "Difficult element addition"
+    ],
+    "use_cases": [
+      "Compiler AST",
+      "Document processing",
+      "Object serialization"
+    ],
     "tags": [
       "behavioral",
       "double-dispatch",

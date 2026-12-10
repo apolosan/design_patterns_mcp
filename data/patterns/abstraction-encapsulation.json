@@ -1,0 +1,62 @@
+[
+  {
+    "id": "abstraction-encapsulation",
+    "name": "Abstraction and Encapsulation",
+    "category": "Development Principles",
+    "description": "Abstraction hides complexity by providing simplified interfaces, while encapsulation bundles data and behavior together, controlling access to internal state. Together they create maintainable, modular code.",
+    "complexity": "Medium",
+    "when_to_use": [
+      "Designing public APIs",
+      "Managing complex internal logic",
+      "Protecting data integrity",
+      "Creating reusable components",
+      "Building layered architectures"
+    ],
+    "benefits": [
+      "Reduced complexity for users",
+      "Better data protection",
+      "Improved maintainability",
+      "Enhanced modularity",
+      "Easier testing"
+    ],
+    "drawbacks": [
+      "Can add indirection overhead",
+      "May hide important details",
+      "Requires careful interface design",
+      "Can lead to over-abstraction",
+      "Performance considerations"
+    ],
+    "use_cases": [
+      "Library and framework design",
+      "Data access layers",
+      "Business logic encapsulation",
+      "Configuration management",
+      "External service integrations"
+    ],
+    "tags": [
+      "principle",
+      "abstraction",
+      "encapsulation",
+      "modularity",
+      "interfaces"
+    ],
+    "examples": {
+      "typescript": {
+        "description": "Abstraction and Encapsulation in a payment system",
+        "code": "// Abstraction: Hide payment processing complexity\ninterface PaymentProcessor {\n  process(amount: number, currency: string): Promise<PaymentResult>;\n}\n\n// Encapsulation: Bundle data and behavior, control access\nclass CreditCardProcessor implements PaymentProcessor {\n  private apiKey: string;\n  private baseUrl: string;\n  \n  constructor(config: { apiKey: string; baseUrl: string }) {\n    this.apiKey = config.apiKey;\n    this.baseUrl = config.baseUrl;\n  }\n  \n  async process(amount: number, currency: string): Promise<PaymentResult> {\n    // Complex payment logic hidden from users\n    const token = await this.authenticate();\n    const transaction = await this.createTransaction(amount, currency, token);\n    const result = await this.submitPayment(transaction);\n    \n    return {\n      success: result.status === 'approved',\n      transactionId: result.id,\n      amount,\n      currency\n    };\n  }\n  \n  // Private methods encapsulate internal implementation\n  private async authenticate(): Promise<string> {\n    // Authentication logic\n  }\n  \n  private async createTransaction(amount: number, currency: string, token: string) {\n    // Transaction creation logic\n  }\n  \n  private async submitPayment(transaction: any) {\n    // Payment submission logic\n  }\n}\n\n// Usage: Simple interface hides complexity\nconst processor = new CreditCardProcessor({\n  apiKey: 'secret',\n  baseUrl: 'https://api.payment.com'\n});\n\nconst result = await processor.process(99.99, 'USD');\n// No knowledge of authentication, tokens, or internal APIs needed"
+      },
+      "python": {
+        "description": "Abstraction and Encapsulation in data processing",
+        "code": "# Abstraction: Simple interface for complex data processing\nclass DataProcessor:\n    \"\"\"Abstract interface for data processing\"\"\"\n    def process(self, data):\n        raise NotImplementedError\n\n# Encapsulation: Hide implementation details\nclass CSVDataProcessor(DataProcessor):\n    def __init__(self, delimiter=',', encoding='utf-8'):\n        self._delimiter = delimiter\n        self._encoding = encoding\n        self._validators = []\n        self._transformers = []\n    \n    def add_validator(self, validator_func):\n        \"\"\"Public method to add validation\"\"\"\n        self._validators.append(validator_func)\n    \n    def add_transformer(self, transformer_func):\n        \"\"\"Public method to add transformation\"\"\"\n        self._transformers.append(transformer_func)\n    \n    def process(self, file_path):\n        \"\"\"Simple public interface\"\"\"\n        # Encapsulated complexity\n        raw_data = self._read_file(file_path)\n        validated_data = self._apply_validations(raw_data)\n        transformed_data = self._apply_transformations(validated_data)\n        return self._format_output(transformed_data)\n    \n    # Private methods encapsulate implementation\n    def _read_file(self, file_path):\n        with open(file_path, 'r', encoding=self._encoding) as f:\n            return list(csv.DictReader(f, delimiter=self._delimiter))\n    \n    def _apply_validations(self, data):\n        for item in data:\n            for validator in self._validators:\n                validator(item)\n        return data\n    \n    def _apply_transformations(self, data):\n        for item in data:\n            for transformer in self._transformers:\n                transformer(item)\n        return data\n    \n    def _format_output(self, data):\n        return {'processed_items': len(data), 'data': data}\n\n# Usage: Clean abstraction\nprocessor = CSVDataProcessor()\nprocessor.add_validator(lambda x: x.update({'price': float(x['price'])}))\nprocessor.add_transformer(lambda x: x.update({'total': x['price'] * int(x['quantity'])}))\n\nresult = processor.process('sales.csv')\n# Complex processing hidden behind simple interface"
+      },
+      "java": {
+        "description": "Abstraction and Encapsulation in Java banking system",
+        "code": "// Abstraction: Simple banking interface\npublic interface AccountService {\n    void deposit(BigDecimal amount);\n    void withdraw(BigDecimal amount);\n    BigDecimal getBalance();\n}\n\n// Encapsulation: Hide complex banking logic\npublic class SavingsAccount implements AccountService {\n    private BigDecimal balance;\n    private BigDecimal interestRate;\n    private List<Transaction> transactions;\n    private AccountValidator validator;\n    private FraudDetectionService fraudDetector;\n    \n    public SavingsAccount(BigDecimal initialBalance) {\n        this.balance = initialBalance;\n        this.interestRate = new BigDecimal(\"0.025\");\n        this.transactions = new ArrayList<>();\n        this.validator = new AccountValidator();\n        this.fraudDetector = new FraudDetectionService();\n    }\n    \n    public void deposit(BigDecimal amount) {\n        // Simple public interface\n        validator.validateDeposit(amount);\n        fraudDetector.checkTransaction(amount);\n        \n        // Encapsulated complexity\n        balance = balance.add(amount);\n        transactions.add(new Transaction(\"DEPOSIT\", amount));\n        applyInterestIfEligible();\n        updateAccountStatus();\n    }\n    \n    public void withdraw(BigDecimal amount) {\n        validator.validateWithdrawal(amount, balance);\n        fraudDetector.checkTransaction(amount.negate());\n        \n        balance = balance.subtract(amount);\n        transactions.add(new Transaction(\"WITHDRAWAL\", amount.negate()));\n    }\n    \n    public BigDecimal getBalance() {\n        return balance;\n    }\n    \n    // Private methods encapsulate internal logic\n    private void applyInterestIfEligible() {\n        // Complex interest calculation logic\n    }\n    \n    private void updateAccountStatus() {\n        // Account status update logic\n    }\n}\n\n// Usage: Clean abstraction hides all complexity\nAccountService account = new SavingsAccount(new BigDecimal(\"1000.00\"));\naccount.deposit(new BigDecimal(\"500.00\"));\nBigDecimal balance = account.getBalance(); // No knowledge of internal workings"
+      },
+      "csharp": {
+        "description": "Abstraction and Encapsulation in C# e-commerce",
+        "code": "// Abstraction: Simple shopping cart interface\npublic interface IShoppingCart\n{\n    void AddItem(Product product, int quantity);\n    void RemoveItem(Product product);\n    decimal GetTotal();\n    void Checkout();\n}\n\n// Encapsulation: Hide complex cart logic\npublic class ShoppingCart : IShoppingCart\n{\n    private readonly List<CartItem> _items;\n    private readonly IDiscountCalculator _discountCalculator;\n    private readonly ITaxCalculator _taxCalculator;\n    private readonly IPaymentProcessor _paymentProcessor;\n    private readonly IInventoryService _inventoryService;\n    \n    public ShoppingCart(\n        IDiscountCalculator discountCalculator,\n        ITaxCalculator taxCalculator,\n        IPaymentProcessor paymentProcessor,\n        IInventoryService inventoryService)\n    {\n        _items = new List<CartItem>();\n        _discountCalculator = discountCalculator;\n        _taxCalculator = taxCalculator;\n        _paymentProcessor = paymentProcessor;\n        _inventoryService = inventoryService;\n    }\n    \n    public void AddItem(Product product, int quantity)\n    {\n        // Simple public interface\n        _inventoryService.ReserveItem(product, quantity);\n        \n        // Encapsulated complexity\n        var existingItem = _items.FirstOrDefault(i => i.Product.Id == product.Id);\n        if (existingItem != null)\n        {\n            existingItem.Quantity += quantity;\n        }\n        else\n        {\n            _items.Add(new CartItem { Product = product, Quantity = quantity });\n        }\n        \n        RecalculateTotals();\n        ApplyDiscounts();\n    }\n    \n    public decimal GetTotal()\n    {\n        return _items.Sum(i => i.Total);\n    }\n    \n    public void Checkout()\n    {\n        ValidateCart();\n        ProcessPayment();\n        UpdateInventory();\n        SendConfirmationEmail();\n    }\n    \n    // Private methods encapsulate complex logic\n    private void RecalculateTotals()\n    {\n        foreach (var item in _items)\n        {\n            item.Total = item.Product.Price * item.Quantity;\n        }\n    }\n    \n    private void ApplyDiscounts() { /* Complex discount logic */ }\n    private void ValidateCart() { /* Validation logic */ }\n    private void ProcessPayment() { /* Payment processing */ }\n    private void UpdateInventory() { /* Inventory updates */ }\n    private void SendConfirmationEmail() { /* Email logic */ }\n}\n\n// Usage: Clean abstraction\nIShoppingCart cart = new ShoppingCart(discountCalc, taxCalc, paymentProc, inventorySvc);\ncart.AddItem(product, 2);\ndecimal total = cart.GetTotal();\ncart.Checkout();"
+      }
+    }
+  }
+]

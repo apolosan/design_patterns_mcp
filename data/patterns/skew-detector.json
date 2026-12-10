@@ -4,6 +4,7 @@
     "name": "Skew Detector",
     "category": "Data Engineering",
     "description": "Detects data skew (uneven distribution across partitions, keys, or workers) before or during pipeline execution. Emits alerts and can suggest rebalancing strategies such as salting, custom partitioners, or capacity scaling.",
+    "complexity": "Medium",
     "when_to_use": [
       "Shuffle/join stages exhibit slow stragglers",
       "Hot keys dominate a partition",
@@ -24,7 +25,6 @@
       "Kafka hot-partition alerting",
       "DB index usage imbalance"
     ],
-    "complexity": "Medium",
     "tags": [
       "data-engineering",
       "monitoring",

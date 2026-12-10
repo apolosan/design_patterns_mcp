@@ -4,11 +4,27 @@
     "name": "Staking Rewards",
     "category": "DeFi Yield",
     "description": "Proportional rewards for token staking Problem: Incentivize token locking and participation",
-    "when_to_use": "Rewards proportional to stake and time",
-    "benefits": "Simple incentive, effective for bootstrapping",
-    "drawbacks": "Sell pressure, complex reward math, sustainability",
-    "use_cases": "Governance, liquidity mining, yield farming",
     "complexity": "Medium",
+    "when_to_use": [
+      "Rewards proportional to stake and time"
+    ],
+    "benefits": [
+      "Simple incentive, effective for bootstrapping",
+      "Simple incentive",
+      "effective for bootstrapping"
+    ],
+    "drawbacks": [
+      "Sell pressure, complex reward math, sustainability",
+      "Sell pressure",
+      "complex reward math",
+      "sustainability"
+    ],
+    "use_cases": [
+      "Governance, liquidity mining, yield farming",
+      "Governance",
+      "liquidity mining",
+      "yield farming"
+    ],
     "tags": [
       "defi",
       "staking",

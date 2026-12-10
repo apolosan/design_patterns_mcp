@@ -1,0 +1,51 @@
+[
+  {
+    "id": "prompt-caching",
+    "name": "Prompt Caching",
+    "category": "Performance",
+    "complexity": "Low",
+    "description": "Caches LLM responses, or the processed repeated prefix of prompts, on the client or the server so repeated or partly repeated requests skip recomputation and return faster and cheaper.",
+    "when_to_use": [
+      "Many requests share the same prompt or a long common prefix",
+      "Latency and token cost matter",
+      "Responses can be reused without staleness issues"
+    ],
+    "benefits": [
+      "Large latency and cost reduction on repeats",
+      "Works even when only part of the request repeats",
+      "Client-side caching removes network time"
+    ],
+    "drawbacks": [
+      "Cache invalidation and staleness",
+      "Client-side caches only serve one client",
+      "Cache keys must account for model and parameters"
+    ],
+    "use_cases": [
+      "FAQ-style assistants",
+      "Long shared system prompts or documents",
+      "Repeated analytics questions"
+    ],
+    "tags": [
+      "llm",
+      "cache",
+      "latency",
+      "cost",
+      "prefix"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 8, Pattern 25: Prompt Caching",
+    "relationships": [
+      {
+        "targetPatternId": "cache-aside",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "The same caching logic applied to model responses"
+      },
+      {
+        "targetPatternId": "distributed-cache",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "Server-side caches are often shared across clients"
+      }
+    ]
+  }
+]

@@ -4,11 +4,27 @@
     "name": "Micro-Optimization Pattern",
     "category": "Performance",
     "description": "Small code optimizations that improve performance in critical paths",
-    "when_to_use": "Performance-critical code\nHot paths\nOptimization targets",
-    "benefits": "Improved performance\nReduced overhead\nBetter efficiency",
-    "drawbacks": "Code complexity\nMaintainability\nPlatform dependency",
-    "use_cases": "Inner loops\nFrequently called functions\nCritical algorithms",
     "complexity": "High",
+    "when_to_use": [
+      "Performance-critical code",
+      "Hot paths",
+      "Optimization targets"
+    ],
+    "benefits": [
+      "Improved performance",
+      "Reduced overhead",
+      "Better efficiency"
+    ],
+    "drawbacks": [
+      "Code complexity",
+      "Maintainability",
+      "Platform dependency"
+    ],
+    "use_cases": [
+      "Inner loops",
+      "Frequently called functions",
+      "Critical algorithms"
+    ],
     "tags": [
       "performance",
       "optimization",

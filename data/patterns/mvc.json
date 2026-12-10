@@ -4,11 +4,28 @@
     "name": "Model-View-Controller",
     "category": "Architectural",
     "description": "Separates application logic into model, view, and controller components",
-    "when_to_use": "Web applications\nUI-heavy applications\nRapid development",
-    "benefits": "Separation of concerns\nReusability\nParallel development\nFamiliar pattern",
-    "drawbacks": "Tight coupling between components\nComplex for simple apps\nState management issues",
-    "use_cases": "Web frameworks\nDesktop applications\nRESTful APIs",
     "complexity": "Medium",
+    "when_to_use": [
+      "Web applications",
+      "UI-heavy applications",
+      "Rapid development"
+    ],
+    "benefits": [
+      "Separation of concerns",
+      "Reusability",
+      "Parallel development",
+      "Familiar pattern"
+    ],
+    "drawbacks": [
+      "Tight coupling between components",
+      "Complex for simple apps",
+      "State management issues"
+    ],
+    "use_cases": [
+      "Web frameworks",
+      "Desktop applications",
+      "RESTful APIs"
+    ],
     "tags": [
       "presentation",
       "web",

@@ -4,11 +4,31 @@
     "name": "Compute Kernel",
     "category": "Concurrency",
     "description": "The same calculation many times in parallel, differing by integer parameters",
-    "when_to_use": "Parallel computation\nSIMD operations\nGPU computing\nData processing",
-    "benefits": "Parallel execution\nPerformance scaling\nResource utilization\nSIMD optimization",
-    "drawbacks": "Synchronization overhead\nMemory bandwidth\nLoad balancing\nDebugging complexity",
-    "use_cases": "Matrix operations\nImage processing\nScientific computing\nMachine learning",
     "complexity": "High",
+    "when_to_use": [
+      "Parallel computation",
+      "SIMD operations",
+      "GPU computing",
+      "Data processing"
+    ],
+    "benefits": [
+      "Parallel execution",
+      "Performance scaling",
+      "Resource utilization",
+      "SIMD optimization"
+    ],
+    "drawbacks": [
+      "Synchronization overhead",
+      "Memory bandwidth",
+      "Load balancing",
+      "Debugging complexity"
+    ],
+    "use_cases": [
+      "Matrix operations",
+      "Image processing",
+      "Scientific computing",
+      "Machine learning"
+    ],
     "tags": [
       "concurrency",
       "compute-kernel",

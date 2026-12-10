@@ -4,11 +4,27 @@
     "name": "Mobile Navigation Pattern",
     "category": "Mobile",
     "description": "Navigation patterns optimized for touch interfaces and small screens",
-    "when_to_use": "Mobile applications\nTouch interfaces\nLimited screen space",
-    "benefits": "Touch-friendly\nSpace efficient\nIntuitive navigation",
-    "drawbacks": "Design constraints\nLimited visibility\nGesture complexity",
-    "use_cases": "Mobile apps\nTab bars\nDrawer navigation",
     "complexity": "Medium",
+    "when_to_use": [
+      "Mobile applications",
+      "Touch interfaces",
+      "Limited screen space"
+    ],
+    "benefits": [
+      "Touch-friendly",
+      "Space efficient",
+      "Intuitive navigation"
+    ],
+    "drawbacks": [
+      "Design constraints",
+      "Limited visibility",
+      "Gesture complexity"
+    ],
+    "use_cases": [
+      "Mobile apps",
+      "Tab bars",
+      "Drawer navigation"
+    ],
     "tags": [
       "mobile",
       "navigation",

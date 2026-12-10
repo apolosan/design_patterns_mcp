@@ -4,11 +4,26 @@
     "name": "Command",
     "category": "Behavioral",
     "description": "Encapsulates requests as objects, allowing parameterization and queuing",
-    "when_to_use": "Undo/redo\nQueuing operations\nLogging",
-    "benefits": "Decoupling\nUndo support\nMacro recording",
-    "drawbacks": "Increased number of classes\nComplexity",
-    "use_cases": "Undo/redo\nMacro recording\nMessage queues",
     "complexity": "Medium",
+    "when_to_use": [
+      "Undo/redo",
+      "Queuing operations",
+      "Logging"
+    ],
+    "benefits": [
+      "Decoupling",
+      "Undo support",
+      "Macro recording"
+    ],
+    "drawbacks": [
+      "Increased number of classes",
+      "Complexity"
+    ],
+    "use_cases": [
+      "Undo/redo",
+      "Macro recording",
+      "Message queues"
+    ],
     "tags": [
       "behavioral",
       "encapsulation",

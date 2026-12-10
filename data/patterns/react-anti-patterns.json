@@ -4,11 +4,31 @@
     "name": "React Anti-Patterns",
     "category": "React Best Practices",
     "description": "Common mistakes and anti-patterns to avoid in React development.",
-    "when_to_use": "Code reviews, learning, refactoring, preventing bugs",
-    "benefits": "Better code quality, fewer bugs, better performance, maintainability",
-    "drawbacks": "None - avoiding anti-patterns is always beneficial",
-    "use_cases": "Key prop issues, state mutations, effect dependencies, prop drilling",
     "complexity": "Low",
+    "when_to_use": [
+      "Code reviews, learning, refactoring, preventing bugs",
+      "Code reviews",
+      "learning",
+      "refactoring",
+      "preventing bugs"
+    ],
+    "benefits": [
+      "Better code quality, fewer bugs, better performance, maintainability",
+      "Better code quality",
+      "fewer bugs",
+      "better performance",
+      "maintainability"
+    ],
+    "drawbacks": [
+      "None - avoiding anti-patterns is always beneficial"
+    ],
+    "use_cases": [
+      "Key prop issues, state mutations, effect dependencies, prop drilling",
+      "Key prop issues",
+      "state mutations",
+      "effect dependencies",
+      "prop drilling"
+    ],
     "tags": [
       "react",
       "anti-patterns",

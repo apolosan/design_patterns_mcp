@@ -4,11 +4,34 @@
     "name": "Core React Hooks (useState, useEffect, useContext)",
     "category": "React Hooks",
     "description": "Essential hooks for state, side effects, and context. Foundation of modern React.",
-    "when_to_use": "All functional components, state management, side effects, global state",
-    "benefits": "Simpler than class components, composable, reusable, better code organization",
-    "drawbacks": "Rules of hooks must be followed, learning curve for beginners",
-    "use_cases": "Component state, API calls, subscriptions, DOM manipulation, theme/auth context",
     "complexity": "Low",
+    "when_to_use": [
+      "All functional components, state management, side effects, global state",
+      "All functional components",
+      "state management",
+      "side effects",
+      "global state"
+    ],
+    "benefits": [
+      "Simpler than class components, composable, reusable, better code organization",
+      "Simpler than class components",
+      "composable",
+      "reusable",
+      "better code organization"
+    ],
+    "drawbacks": [
+      "Rules of hooks must be followed, learning curve for beginners",
+      "Rules of hooks must be followed",
+      "learning curve for beginners"
+    ],
+    "use_cases": [
+      "Component state, API calls, subscriptions, DOM manipulation, theme/auth context",
+      "Component state",
+      "API calls",
+      "subscriptions",
+      "DOM manipulation",
+      "theme/auth context"
+    ],
     "tags": [
       "react",
       "hooks",

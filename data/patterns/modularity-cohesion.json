@@ -1,0 +1,62 @@
+[
+  {
+    "id": "modularity-cohesion",
+    "name": "Modularity and Cohesion",
+    "category": "Development Principles",
+    "description": "Group related functionality together (high cohesion) while minimizing dependencies between modules (low coupling). Create focused, independent components that are easy to understand, test, and maintain.",
+    "complexity": "Medium",
+    "when_to_use": [
+      "Designing software architecture",
+      "Organizing code into modules",
+      "Planning component boundaries",
+      "Refactoring monolithic code",
+      "Building reusable libraries"
+    ],
+    "benefits": [
+      "Easier maintenance",
+      "Better testability",
+      "Improved reusability",
+      "Reduced complexity",
+      "Parallel development support"
+    ],
+    "drawbacks": [
+      "Over-modularization complexity",
+      "Interface design challenges",
+      "Dependency management overhead",
+      "Potential performance impact",
+      "Coordination between modules"
+    ],
+    "use_cases": [
+      "Microservices architecture",
+      "Library design",
+      "Plugin systems",
+      "Layered architecture",
+      "Component-based frameworks"
+    ],
+    "tags": [
+      "principle",
+      "modularity",
+      "cohesion",
+      "coupling",
+      "architecture"
+    ],
+    "examples": {
+      "typescript": {
+        "description": "Modular design with high cohesion and low coupling",
+        "code": "// HIGH COHESION: Related functionality grouped together\nclass UserAuthentication {\n  // All authentication-related methods in one place\n  async login(credentials: LoginCredentials): Promise<AuthToken> {\n    // Login logic\n  }\n  \n  async logout(token: AuthToken): Promise<void> {\n    // Logout logic\n  }\n  \n  async refreshToken(token: AuthToken): Promise<AuthToken> {\n    // Token refresh logic\n  }\n  \n  async validateToken(token: AuthToken): Promise<boolean> {\n    // Token validation logic\n  }\n}\n\nclass UserProfile {\n  // All profile-related methods together\n  async getProfile(userId: string): Promise<UserProfile> {\n    // Profile retrieval\n  }\n  \n  async updateProfile(userId: string, updates: Partial<UserProfile>): Promise<UserProfile> {\n    // Profile updates\n  }\n  \n  async uploadAvatar(userId: string, avatar: File): Promise<string> {\n    // Avatar handling\n  }\n}\n\n// LOW COUPLING: Modules depend on abstractions, not concretions\ninterface NotificationService {\n  sendWelcomeEmail(user: User): Promise<void>;\n  sendPasswordReset(user: User): Promise<void>;\n}\n\nclass UserService {\n  constructor(\n    private auth: UserAuthentication,\n    private profile: UserProfile,\n    private notifications: NotificationService\n  ) {}\n  \n  async register(userData: RegisterData): Promise<User> {\n    // User registration logic\n    const user = await this.createUser(userData);\n    \n    // Loose coupling: depends on interface, not implementation\n    await this.notifications.sendWelcomeEmail(user);\n    \n    return user;\n  }\n  \n  private async createUser(userData: RegisterData): Promise<User> {\n    // User creation logic (private, encapsulated)\n  }\n}\n\n// MODULAR FILE ORGANIZATION\n// user/\n//   ├── authentication.ts     (Authentication module)\n//   ├── profile.ts            (Profile module)\n//   ├── notifications.ts      (Notification module)\n//   ├── user-service.ts       (User service orchestrator)\n//   └── types.ts              (Shared types)\n\n// Each module has single responsibility and clear boundaries"
+      },
+      "python": {
+        "description": "Modular Python application structure",
+        "code": "# HIGH COHESION: Related functionality in focused modules\n\n# data_access.py - Data access module (cohesive)\nclass DatabaseConnection:\n    def __init__(self, connection_string):\n        self.connection_string = connection_string\n    \n    def connect(self):\n        # Connection logic\n        pass\n    \n    def execute_query(self, query, params=None):\n        # Query execution\n        pass\n    \n    def close(self):\n        # Cleanup\n        pass\n\n# business_logic.py - Business rules module (cohesive)\nclass OrderProcessor:\n    def __init__(self, db_connection):\n        self.db = db_connection\n    \n    def calculate_total(self, items):\n        # Pricing logic\n        pass\n    \n    def apply_discounts(self, order):\n        # Discount logic\n        pass\n    \n    def validate_order(self, order):\n        # Validation logic\n        pass\n    \n    def process_payment(self, order):\n        # Payment processing\n        pass\n\n# LOW COUPLING: Dependency injection with interfaces\n\nfrom abc import ABC, abstractmethod\n\nclass PaymentGateway(ABC):\n    @abstractmethod\n    def charge(self, amount, card_details):\n        pass\n\nclass StripeGateway(PaymentGateway):\n    def charge(self, amount, card_details):\n        # Stripe implementation\n        pass\n\nclass PayPalGateway(PaymentGateway):\n    def charge(self, amount, card_details):\n        # PayPal implementation\n        pass\n\n# Service depends on abstraction, not concrete implementation\nclass PaymentService:\n    def __init__(self, gateway: PaymentGateway):\n        self.gateway = gateway\n    \n    def process_payment(self, order):\n        # Use injected gateway\n        return self.gateway.charge(order.total, order.card_details)\n\n# MODULAR PACKAGE STRUCTURE\n# ecommerce/\n# ├── __init__.py\n# ├── data/\n# │   ├── __init__.py\n# │   ├── database.py\n# │   └── models.py\n# ├── business/\n# │   ├── __init__.py\n# │   ├── order_processor.py\n# │   └── payment_service.py\n# ├── interfaces/\n# │   ├── __init__.py\n# │   └── payment_gateway.py\n# └── utils/\n# │   ├── __init__.py\n# │   └── validators.py\n\n# Each module can be developed, tested, and deployed independently"
+      },
+      "java": {
+        "description": "Modular Java application with Spring",
+        "code": "// HIGH COHESION: Related functionality in focused packages\n\n// Package: com.example.user.authentication\n@Service\npublic class UserAuthenticationService {\n    // All authentication logic in one place\n    public AuthenticationResult authenticate(LoginRequest request) {\n        // Authentication logic\n    }\n    \n    public void logout(String token) {\n        // Logout logic\n    }\n    \n    public String refreshToken(String token) {\n        // Token refresh logic\n    }\n}\n\n// Package: com.example.user.profile\n@Service\npublic class UserProfileService {\n    // All profile operations together\n    public UserProfile getProfile(Long userId) {\n        // Profile retrieval\n    }\n    \n    public UserProfile updateProfile(Long userId, ProfileUpdate update) {\n        // Profile updates\n    }\n    \n    public String uploadAvatar(Long userId, MultipartFile avatar) {\n        // Avatar handling\n    }\n}\n\n// LOW COUPLING: Dependency injection with interfaces\npublic interface NotificationService {\n    void sendWelcomeEmail(User user);\n    void sendPasswordReset(User user);\n}\n\n@Service\npublic class EmailNotificationService implements NotificationService {\n    // Email implementation\n}\n\n@Service\npublic class UserService {\n    \n    private final UserAuthenticationService authService;\n    private final UserProfileService profileService;\n    private final NotificationService notificationService;\n    \n    // Constructor injection for loose coupling\n    public UserService(\n        UserAuthenticationService authService,\n        UserProfileService profileService,\n        NotificationService notificationService\n    ) {\n        this.authService = authService;\n        this.profileService = profileService;\n        this.notificationService = notificationService;\n    }\n    \n    @Transactional\n    public User register(UserRegistration registration) {\n        // Business logic orchestration\n        User user = createUser(registration);\n        \n        // Loose coupling through interface\n        notificationService.sendWelcomeEmail(user);\n        \n        return user;\n    }\n    \n    private User createUser(UserRegistration registration) {\n        // User creation logic\n    }\n}\n\n// MODULAR PROJECT STRUCTURE\n// src/main/java/com/example/\n// ├── user/\n// │   ├── authentication/\n// │   │   ├── UserAuthenticationService.java\n// │   │   └── AuthenticationResult.java\n// │   ├── profile/\n// │   │   ├── UserProfileService.java\n// │   │   └── ProfileUpdate.java\n// │   ├── notification/\n// │   │   ├── NotificationService.java\n// │   │   └── EmailNotificationService.java\n// │   ├── UserService.java\n// │   └── User.java\n// ├── order/\n// │   ├── OrderService.java\n// │   ├── OrderRepository.java\n// │   └── Order.java\n// └── common/\n//     ├── exceptions/\n//     └── utils/"
+      },
+      "csharp": {
+        "description": "Modular C# application with dependency injection",
+        "code": "// HIGH COHESION: Related functionality in focused namespaces\n\n// Namespace: ECommerce.User.Authentication\npublic class UserAuthenticationService : IUserAuthenticationService\n{\n    // All authentication logic in one place\n    public async Task<AuthenticationResult> AuthenticateAsync(LoginRequest request)\n    {\n        // Authentication logic\n    }\n    \n    public async Task LogoutAsync(string token)\n    {\n        // Logout logic\n    }\n    \n    public async Task<string> RefreshTokenAsync(string token)\n    {\n        // Token refresh logic\n    }\n}\n\n// Namespace: ECommerce.User.Profile\npublic class UserProfileService : IUserProfileService\n{\n    // All profile operations together\n    public async Task<UserProfile> GetProfileAsync(long userId)\n    {\n        // Profile retrieval\n    }\n    \n    public async Task<UserProfile> UpdateProfileAsync(long userId, ProfileUpdate update)\n    {\n        // Profile updates\n    }\n    \n    public async Task<string> UploadAvatarAsync(long userId, IFormFile avatar)\n    {\n        // Avatar handling\n    }\n}\n\n// LOW COUPLING: Dependency injection with interfaces\npublic interface INotificationService\n{\n    Task SendWelcomeEmailAsync(User user);\n    Task SendPasswordResetAsync(User user);\n}\n\npublic class EmailNotificationService : INotificationService\n{\n    // Email implementation\n}\n\npublic class UserService : IUserService\n{\n    private readonly IUserAuthenticationService _authService;\n    private readonly IUserProfileService _profileService;\n    private readonly INotificationService _notificationService;\n    \n    // Constructor injection for loose coupling\n    public UserService(\n        IUserAuthenticationService authService,\n        IUserProfileService profileService,\n        INotificationService notificationService\n    )\n    {\n        _authService = authService;\n        _profileService = profileService;\n        _notificationService = notificationService;\n    }\n    \n    public async Task<User> RegisterAsync(UserRegistration registration)\n    {\n        // Business logic orchestration\n        var user = await CreateUserAsync(registration);\n        \n        // Loose coupling through interface\n        await _notificationService.SendWelcomeEmailAsync(user);\n        \n        return user;\n    }\n    \n    private async Task<User> CreateUserAsync(UserRegistration registration)\n    {\n        // User creation logic\n    }\n}\n\n// MODULAR PROJECT STRUCTURE\n// ECommerce/\n// ├── User/\n// │   ├── Authentication/\n// │   │   ├── IUserAuthenticationService.cs\n// │   │   ├── UserAuthenticationService.cs\n// │   │   └── AuthenticationResult.cs\n// │   ├── Profile/\n// │   │   ├── IUserProfileService.cs\n// │   │   ├── UserProfileService.cs\n// │   │   └── ProfileUpdate.cs\n// │   ├── Notification/\n// │   │   ├── INotificationService.cs\n// │   │   └── EmailNotificationService.cs\n// │   ├── IUserService.cs\n// │   ├── UserService.cs\n// │   └── User.cs\n// ├── Order/\n// │   ├── IOrderService.cs\n// │   ├── OrderService.cs\n// │   ├── IOrderRepository.cs\n// │   └── Order.cs\n// └── Common/\n//     ├── Exceptions/\n//     └── Utils/\n\n// Program.cs - Service registration\nbuilder.Services.AddScoped<IUserAuthenticationService, UserAuthenticationService>();\nbuilder.Services.AddScoped<IUserProfileService, UserProfileService>();\nbuilder.Services.AddScoped<INotificationService, EmailNotificationService>();\nbuilder.Services.AddScoped<IUserService, UserService>();"
+      }
+    }
+  }
+]

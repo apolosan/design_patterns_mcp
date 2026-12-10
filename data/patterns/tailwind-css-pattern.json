@@ -4,11 +4,34 @@
     "name": "Tailwind CSS Pattern",
     "category": "React Styling",
     "description": "Utility-first CSS framework. Industry standard for React in 2024-2025.",
-    "when_to_use": "Modern React apps, rapid development, consistent design systems",
-    "benefits": "Fast development, no CSS files, great DX, tree-shakeable, consistent",
-    "drawbacks": "Learning curve, verbose HTML, requires build step",
-    "use_cases": "Component styling, responsive design, dark mode, design systems",
     "complexity": "Low",
+    "when_to_use": [
+      "Modern React apps, rapid development, consistent design systems",
+      "Modern React apps",
+      "rapid development",
+      "consistent design systems"
+    ],
+    "benefits": [
+      "Fast development, no CSS files, great DX, tree-shakeable, consistent",
+      "Fast development",
+      "no CSS files",
+      "great DX",
+      "tree-shakeable",
+      "consistent"
+    ],
+    "drawbacks": [
+      "Learning curve, verbose HTML, requires build step",
+      "Learning curve",
+      "verbose HTML",
+      "requires build step"
+    ],
+    "use_cases": [
+      "Component styling, responsive design, dark mode, design systems",
+      "Component styling",
+      "responsive design",
+      "dark mode",
+      "design systems"
+    ],
     "tags": [
       "react",
       "tailwind",

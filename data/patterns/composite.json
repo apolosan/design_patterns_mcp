@@ -4,11 +4,26 @@
     "name": "Composite",
     "category": "Structural",
     "description": "Composes objects into tree structures to represent part-whole hierarchies",
-    "when_to_use": "Tree structures\nUniform treatment\nRecursive structures",
-    "benefits": "Simplified client code\nEasy to add new components\nRecursive composition",
-    "drawbacks": "Can make design overly general\nType safety issues",
-    "use_cases": "File systems\nUI component trees\nOrganization charts",
     "complexity": "Medium",
+    "when_to_use": [
+      "Tree structures",
+      "Uniform treatment",
+      "Recursive structures"
+    ],
+    "benefits": [
+      "Simplified client code",
+      "Easy to add new components",
+      "Recursive composition"
+    ],
+    "drawbacks": [
+      "Can make design overly general",
+      "Type safety issues"
+    ],
+    "use_cases": [
+      "File systems",
+      "UI component trees",
+      "Organization charts"
+    ],
     "tags": [
       "structural",
       "tree",

@@ -4,11 +4,30 @@
     "name": "Fork Testing Pattern",
     "category": "Development & Testing",
     "description": "Test against mainnet state by forking at specific block. Real contracts, real data.",
-    "when_to_use": "DeFi protocol testing, integration testing, mainnet simulation",
-    "benefits": "Real state and contracts, realistic testing, bug discovery",
-    "drawbacks": "Slow (requires archive node), expensive RPC calls",
-    "use_cases": "Testing against Uniswap/Aave, integration tests, attack simulation",
     "complexity": "Medium",
+    "when_to_use": [
+      "DeFi protocol testing, integration testing, mainnet simulation",
+      "DeFi protocol testing",
+      "integration testing",
+      "mainnet simulation"
+    ],
+    "benefits": [
+      "Real state and contracts, realistic testing, bug discovery",
+      "Real state and contracts",
+      "realistic testing",
+      "bug discovery"
+    ],
+    "drawbacks": [
+      "Slow (requires archive node), expensive RPC calls",
+      "Slow (requires archive node)",
+      "expensive RPC calls"
+    ],
+    "use_cases": [
+      "Testing against Uniswap/Aave, integration tests, attack simulation",
+      "Testing against Uniswap/Aave",
+      "integration tests",
+      "attack simulation"
+    ],
     "tags": [
       "testing",
       "fork",

@@ -2,13 +2,33 @@
   {
     "id": "soa",
     "name": "Service-Oriented Architecture",
-    "category": "Architecture",
+    "category": "Architectural",
     "description": "Creates distributed systems with reusable and composable coarse-grained services",
-    "when_to_use": "Enterprise integration\nLegacy modernization\nCross-application functionality sharing\nHeterogeneous system integration",
-    "benefits": "Service reusability\nInteroperability\nBusiness alignment\nGovernance",
-    "drawbacks": "Complexity\nPerformance overhead\nGovernance requirements\nVersioning challenges",
-    "use_cases": "Enterprise systems\nLegacy modernization\nB2B integration\nService marketplaces",
     "complexity": "High",
+    "when_to_use": [
+      "Enterprise integration",
+      "Legacy modernization",
+      "Cross-application functionality sharing",
+      "Heterogeneous system integration"
+    ],
+    "benefits": [
+      "Service reusability",
+      "Interoperability",
+      "Business alignment",
+      "Governance"
+    ],
+    "drawbacks": [
+      "Complexity",
+      "Performance overhead",
+      "Governance requirements",
+      "Versioning challenges"
+    ],
+    "use_cases": [
+      "Enterprise systems",
+      "Legacy modernization",
+      "B2B integration",
+      "Service marketplaces"
+    ],
     "tags": [
       "architecture",
       "soa",

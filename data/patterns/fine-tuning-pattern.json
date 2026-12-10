@@ -4,11 +4,28 @@
     "name": "Fine-Tuning Pattern",
     "category": "AI/ML",
     "description": "Adapts pre-trained models to specific domains or tasks",
-    "when_to_use": "Domain-specific tasks\nImprove performance\nCustom behavior",
-    "benefits": "Better performance\nDomain adaptation\nCustom behavior\nEfficiency",
-    "drawbacks": "Requires training data\nComputational cost\nOverfitting risk",
-    "use_cases": "Domain chatbots\nClassification\nText generation",
     "complexity": "High",
+    "when_to_use": [
+      "Domain-specific tasks",
+      "Improve performance",
+      "Custom behavior"
+    ],
+    "benefits": [
+      "Better performance",
+      "Domain adaptation",
+      "Custom behavior",
+      "Efficiency"
+    ],
+    "drawbacks": [
+      "Requires training data",
+      "Computational cost",
+      "Overfitting risk"
+    ],
+    "use_cases": [
+      "Domain chatbots",
+      "Classification",
+      "Text generation"
+    ],
     "tags": [
       "fine-tuning",
       "training",

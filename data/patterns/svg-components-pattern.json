@@ -4,11 +4,36 @@
     "name": "SVG Components Pattern",
     "category": "React UI",
     "description": "Inline SVG components for icons, illustrations, and data visualizations.",
-    "when_to_use": "Icon systems, data viz, custom graphics, animations, interactive SVG",
-    "benefits": "Styleable with CSS, animatable, accessible, small bundle size",
-    "drawbacks": "Verbose for complex SVG, requires SVG knowledge",
-    "use_cases": "Icon libraries, charts, maps, logos, illustrations, progress indicators",
     "complexity": "Low",
+    "when_to_use": [
+      "Icon systems, data viz, custom graphics, animations, interactive SVG",
+      "Icon systems",
+      "data viz",
+      "custom graphics",
+      "animations",
+      "interactive SVG"
+    ],
+    "benefits": [
+      "Styleable with CSS, animatable, accessible, small bundle size",
+      "Styleable with CSS",
+      "animatable",
+      "accessible",
+      "small bundle size"
+    ],
+    "drawbacks": [
+      "Verbose for complex SVG, requires SVG knowledge",
+      "Verbose for complex SVG",
+      "requires SVG knowledge"
+    ],
+    "use_cases": [
+      "Icon libraries, charts, maps, logos, illustrations, progress indicators",
+      "Icon libraries",
+      "charts",
+      "maps",
+      "logos",
+      "illustrations",
+      "progress indicators"
+    ],
     "tags": [
       "react",
       "svg",

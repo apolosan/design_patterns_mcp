@@ -4,11 +4,31 @@
     "name": "State Channel",
     "category": "Layer 2 Scaling",
     "description": "Off-chain state updates with on-chain settlement. Lock funds, transact off-chain, settle final state.",
-    "when_to_use": "High-frequency interactions, known participants, payment channels",
-    "benefits": "Instant finality, zero gas costs for updates, privacy",
-    "drawbacks": "Capital lockup, liveness requirements, limited to participants",
-    "use_cases": "Lightning Network, Raiden, gaming state",
     "complexity": "Medium",
+    "when_to_use": [
+      "High-frequency interactions, known participants, payment channels",
+      "High-frequency interactions",
+      "known participants",
+      "payment channels"
+    ],
+    "benefits": [
+      "Instant finality, zero gas costs for updates, privacy",
+      "Instant finality",
+      "zero gas costs for updates",
+      "privacy"
+    ],
+    "drawbacks": [
+      "Capital lockup, liveness requirements, limited to participants",
+      "Capital lockup",
+      "liveness requirements",
+      "limited to participants"
+    ],
+    "use_cases": [
+      "Lightning Network, Raiden, gaming state",
+      "Lightning Network",
+      "Raiden",
+      "gaming state"
+    ],
     "tags": [
       "layer2",
       "state-channel",

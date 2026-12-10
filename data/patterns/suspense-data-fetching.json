@@ -4,11 +4,31 @@
     "name": "Suspense for Data Fetching",
     "category": "React Server Components",
     "description": "Declarative loading states with Suspense. Stream UI as data loads.",
-    "when_to_use": "Async data fetching, streaming SSR, loading states",
-    "benefits": "Declarative loading, streaming, better UX, automatic code splitting",
-    "drawbacks": "Requires Suspense-compatible data sources, React 18+",
-    "use_cases": "Server data, slow API calls, incremental rendering",
     "complexity": "Medium",
+    "when_to_use": [
+      "Async data fetching, streaming SSR, loading states",
+      "Async data fetching",
+      "streaming SSR",
+      "loading states"
+    ],
+    "benefits": [
+      "Declarative loading, streaming, better UX, automatic code splitting",
+      "Declarative loading",
+      "streaming",
+      "better UX",
+      "automatic code splitting"
+    ],
+    "drawbacks": [
+      "Requires Suspense-compatible data sources, React 18+",
+      "Requires Suspense-compatible data sources",
+      "React 18+"
+    ],
+    "use_cases": [
+      "Server data, slow API calls, incremental rendering",
+      "Server data",
+      "slow API calls",
+      "incremental rendering"
+    ],
     "tags": [
       "react",
       "suspense",

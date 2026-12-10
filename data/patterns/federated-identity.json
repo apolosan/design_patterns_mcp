@@ -4,11 +4,27 @@
     "name": "Federated Identity Pattern",
     "category": "Cloud-Native",
     "description": "Delegates authentication to external identity providers",
-    "when_to_use": "Multi-organization access\nSingle sign-on\nIdentity management",
-    "benefits": "Simplified authentication\nUser convenience\nCentralized identity",
-    "drawbacks": "External dependencies\nComplexity\nTrust relationships",
-    "use_cases": "Enterprise applications\nSaaS platforms\nPartner integration",
     "complexity": "High",
+    "when_to_use": [
+      "Multi-organization access",
+      "Single sign-on",
+      "Identity management"
+    ],
+    "benefits": [
+      "Simplified authentication",
+      "User convenience",
+      "Centralized identity"
+    ],
+    "drawbacks": [
+      "External dependencies",
+      "Complexity",
+      "Trust relationships"
+    ],
+    "use_cases": [
+      "Enterprise applications",
+      "SaaS platforms",
+      "Partner integration"
+    ],
     "tags": [
       "authentication",
       "identity",

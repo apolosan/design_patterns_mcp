@@ -1,0 +1,40 @@
+[
+  {
+    "id": "ai-governance-pattern",
+    "name": "AI Governance Pattern",
+    "category": "AI Governance",
+    "description": "Establishes comprehensive governance frameworks for AI systems",
+    "complexity": "High",
+    "when_to_use": [
+      "Large-scale AI development",
+      "High-risk applications"
+    ],
+    "benefits": [
+      "Regulatory compliance",
+      "Risk mitigation"
+    ],
+    "drawbacks": [
+      "High implementation complexity"
+    ],
+    "use_cases": [
+      "Financial AI systems",
+      "Healthcare applications"
+    ],
+    "tags": [
+      "ai-governance",
+      "ethics",
+      "compliance"
+    ],
+    "problem": "AI systems lack standardized governance",
+    "solution": "Implement governance framework with policies and monitoring",
+    "related_patterns": [
+      "bias-mitigation"
+    ],
+    "code_examples": [
+      {
+        "language": "python",
+        "code": "import datetime\n\nclass AIGovernanceFramework:\n    def __init__(self, organization_name: str):\n        self.organization_name = organization_name\n        self.policies = {}\n        self.risk_assessments = []\n\n    def define_policies(self, policies: dict):\n        self.policies = policies\n\n    def assess_risk(self, model_info: dict) -> dict:\n        risk_score = 0.0\n        if model_info.get('type') == 'deep_learning':\n            risk_score += 0.5\n        if model_info.get('critical_system'):\n            risk_score += 0.3\n\n        return {\n            'risk_score': risk_score,\n            'level': 'HIGH' if risk_score > 0.5 else 'LOW'\n        }\n\nframework = AIGovernanceFramework('AI Corp')\nframework.define_policies({\n    'data_governance': 'Encrypt sensitive data',\n    'model_monitoring': 'Track performance metrics'\n})\n\nrisk = framework.assess_risk({'type': 'deep_learning', 'critical_system': True})\nprint(f'Risk Level: {risk[\"level\"]}')"
+      }
+    ]
+  }
+]

@@ -4,11 +4,19 @@
     "name": "Coroutines Pattern",
     "category": "Concurrency",
     "description": "Lightweight threads for asynchronous programming that can be suspended and resumed",
-    "when_to_use": "Non-blocking I/O, concurrent tasks, structured concurrency, UI responsiveness",
-    "benefits": "Efficient concurrency, structured lifecycle management, cancellation support, resource efficiency",
-    "drawbacks": "Learning curve, debugging complexity, requires suspend functions",
-    "use_cases": "Network requests, background processing, data streaming, UI updates",
     "complexity": "Medium",
+    "when_to_use": [
+      "Non-blocking I/O, concurrent tasks, structured concurrency, UI responsiveness"
+    ],
+    "benefits": [
+      "Efficient concurrency, structured lifecycle management, cancellation support, resource efficiency"
+    ],
+    "drawbacks": [
+      "Learning curve, debugging complexity, requires suspend functions"
+    ],
+    "use_cases": [
+      "Network requests, background processing, data streaming, UI updates"
+    ],
     "tags": [
       "concurrency",
       "asynchronous",

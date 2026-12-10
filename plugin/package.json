@@ -1,0 +1,12 @@
+{
+  "name": "design-patterns-plugin-runtime",
+  "version": "0.8.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.25.3",
+    "sql.js": "1.13.0",
+    "onnxruntime-node": "1.14.0",
+    "onnxruntime-web": "1.14.0"
+  }
+}

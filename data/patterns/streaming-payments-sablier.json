@@ -4,11 +4,33 @@
     "name": "Streaming Payments (Sablier)",
     "category": "DAO Treasury",
     "description": "Continuous payment streams for contributors. Real-time payment by the second, cancelable.",
-    "when_to_use": "Contributor payroll, vesting schedules, grants, continuous funding",
-    "benefits": "Continuous payment, reduced trust, cancelable, fair for both parties",
-    "drawbacks": "Upfront capital lock, gas costs for withdrawals, complexity",
-    "use_cases": "DAO contributor salaries, team vesting, grant disbursement",
     "complexity": "Medium",
+    "when_to_use": [
+      "Contributor payroll, vesting schedules, grants, continuous funding",
+      "Contributor payroll",
+      "vesting schedules",
+      "grants",
+      "continuous funding"
+    ],
+    "benefits": [
+      "Continuous payment, reduced trust, cancelable, fair for both parties",
+      "Continuous payment",
+      "reduced trust",
+      "cancelable",
+      "fair for both parties"
+    ],
+    "drawbacks": [
+      "Upfront capital lock, gas costs for withdrawals, complexity",
+      "Upfront capital lock",
+      "gas costs for withdrawals",
+      "complexity"
+    ],
+    "use_cases": [
+      "DAO contributor salaries, team vesting, grant disbursement",
+      "DAO contributor salaries",
+      "team vesting",
+      "grant disbursement"
+    ],
     "tags": [
       "dao",
       "treasury",

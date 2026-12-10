@@ -4,11 +4,27 @@
     "name": "Data Access Object (DAO)",
     "category": "Data Access",
     "description": "Abstract interface to database or persistence mechanism",
-    "when_to_use": "Database abstraction\nLegacy systems\nMultiple data sources",
-    "benefits": "Database independence\nCentralized data access\nCode reusability",
-    "drawbacks": "Additional layer\nComplexity\nPerformance overhead",
-    "use_cases": "Enterprise applications\nLegacy database integration\nMulti-database systems",
     "complexity": "Medium",
+    "when_to_use": [
+      "Database abstraction",
+      "Legacy systems",
+      "Multiple data sources"
+    ],
+    "benefits": [
+      "Database independence",
+      "Centralized data access",
+      "Code reusability"
+    ],
+    "drawbacks": [
+      "Additional layer",
+      "Complexity",
+      "Performance overhead"
+    ],
+    "use_cases": [
+      "Enterprise applications",
+      "Legacy database integration",
+      "Multi-database systems"
+    ],
     "tags": [
       "data-access",
       "abstraction",

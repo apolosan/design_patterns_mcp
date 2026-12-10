@@ -4,11 +4,30 @@
     "name": "Atomic Swap (HTLC)",
     "category": "Cross-Chain",
     "description": "Hash Time-Locked Contracts for trustless cross-chain swaps. Both sides lock with same hash.",
-    "when_to_use": "Trustless exchanges, cross-chain swaps, P2P trading",
-    "benefits": "Trustless, no intermediary, atomic execution",
-    "drawbacks": "Requires both chains online, timelock delays, UX complexity",
-    "use_cases": "Bitcoin-Ethereum swaps, decentralized exchanges",
     "complexity": "Medium",
+    "when_to_use": [
+      "Trustless exchanges, cross-chain swaps, P2P trading",
+      "Trustless exchanges",
+      "cross-chain swaps",
+      "P2P trading"
+    ],
+    "benefits": [
+      "Trustless, no intermediary, atomic execution",
+      "Trustless",
+      "no intermediary",
+      "atomic execution"
+    ],
+    "drawbacks": [
+      "Requires both chains online, timelock delays, UX complexity",
+      "Requires both chains online",
+      "timelock delays",
+      "UX complexity"
+    ],
+    "use_cases": [
+      "Bitcoin-Ethereum swaps, decentralized exchanges",
+      "Bitcoin-Ethereum swaps",
+      "decentralized exchanges"
+    ],
     "tags": [
       "cross-chain",
       "atomic-swap",

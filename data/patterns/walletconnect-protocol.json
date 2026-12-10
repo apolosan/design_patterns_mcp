@@ -4,11 +4,29 @@
     "name": "WalletConnect Protocol",
     "category": "Web3 Frontend",
     "description": "Connect mobile wallets to dApps via QR code or deep link. Industry standard for mobile wallet connections.",
-    "when_to_use": "dApp mobile support, mobile wallet integration",
-    "benefits": "Industry standard, 170+ wallet support, QR code + deep link, secure",
-    "drawbacks": "Requires relay server, session management complexity",
-    "use_cases": "All dApps supporting mobile, cross-platform wallet connections",
     "complexity": "Medium",
+    "when_to_use": [
+      "dApp mobile support, mobile wallet integration",
+      "dApp mobile support",
+      "mobile wallet integration"
+    ],
+    "benefits": [
+      "Industry standard, 170+ wallet support, QR code + deep link, secure",
+      "Industry standard",
+      "170+ wallet support",
+      "QR code + deep link",
+      "secure"
+    ],
+    "drawbacks": [
+      "Requires relay server, session management complexity",
+      "Requires relay server",
+      "session management complexity"
+    ],
+    "use_cases": [
+      "All dApps supporting mobile, cross-platform wallet connections",
+      "All dApps supporting mobile",
+      "cross-platform wallet connections"
+    ],
     "tags": [
       "web3",
       "wallet",

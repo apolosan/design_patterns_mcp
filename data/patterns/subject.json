@@ -4,11 +4,28 @@
     "name": "Subject Pattern",
     "category": "Reactive",
     "description": "Acts as both observer and observable in reactive streams",
-    "when_to_use": "Multicasting\nState management\nEvent bridges",
-    "benefits": "Multicasting\nState sharing\nEvent bridging\nFlexibility",
-    "drawbacks": "Complexity\nMemory management\nSubscription handling",
-    "use_cases": "State stores\nEvent buses\nData sharing",
     "complexity": "Medium",
+    "when_to_use": [
+      "Multicasting",
+      "State management",
+      "Event bridges"
+    ],
+    "benefits": [
+      "Multicasting",
+      "State sharing",
+      "Event bridging",
+      "Flexibility"
+    ],
+    "drawbacks": [
+      "Complexity",
+      "Memory management",
+      "Subscription handling"
+    ],
+    "use_cases": [
+      "State stores",
+      "Event buses",
+      "Data sharing"
+    ],
     "tags": [
       "reactive",
       "subject",

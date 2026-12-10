@@ -4,11 +4,30 @@
     "name": "Merkle Tree Whitelist",
     "category": "NFT",
     "description": "Gas-efficient whitelist using Merkle proofs",
-    "when_to_use": "NFT allowlists, airdrops, presale access",
-    "benefits": "O(log n) verification, gas-efficient, flexible",
-    "drawbacks": "Proof generation overhead, root management",
-    "use_cases": "Allowlist minting, claim verification, access control",
     "complexity": "Medium",
+    "when_to_use": [
+      "NFT allowlists, airdrops, presale access",
+      "NFT allowlists",
+      "airdrops",
+      "presale access"
+    ],
+    "benefits": [
+      "O(log n) verification, gas-efficient, flexible",
+      "O(log n) verification",
+      "gas-efficient",
+      "flexible"
+    ],
+    "drawbacks": [
+      "Proof generation overhead, root management",
+      "Proof generation overhead",
+      "root management"
+    ],
+    "use_cases": [
+      "Allowlist minting, claim verification, access control",
+      "Allowlist minting",
+      "claim verification",
+      "access control"
+    ],
     "tags": [
       "nft",
       "merkle-tree",

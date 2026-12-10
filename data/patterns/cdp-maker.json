@@ -4,11 +4,29 @@
     "name": "Collateralized Debt Position (CDP)",
     "category": "DeFi Stablecoin",
     "description": "Lock collateral to mint stablecoin (MakerDAO model)",
-    "when_to_use": "Decentralized stablecoin creation, DAI minting",
-    "benefits": "Decentralized, over-collateralized secure",
-    "drawbacks": "Capital inefficient, liquidation risk, complex governance",
-    "use_cases": "DAI generation, stablecoin protocols, collateralized debt",
     "complexity": "High",
+    "when_to_use": [
+      "Decentralized stablecoin creation, DAI minting",
+      "Decentralized stablecoin creation",
+      "DAI minting"
+    ],
+    "benefits": [
+      "Decentralized, over-collateralized secure",
+      "Decentralized",
+      "over-collateralized secure"
+    ],
+    "drawbacks": [
+      "Capital inefficient, liquidation risk, complex governance",
+      "Capital inefficient",
+      "liquidation risk",
+      "complex governance"
+    ],
+    "use_cases": [
+      "DAI generation, stablecoin protocols, collateralized debt",
+      "DAI generation",
+      "stablecoin protocols",
+      "collateralized debt"
+    ],
     "tags": [
       "defi",
       "stablecoin",

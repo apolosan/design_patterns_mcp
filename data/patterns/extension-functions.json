@@ -4,11 +4,19 @@
     "name": "Extension Functions Pattern",
     "category": "Structural",
     "description": "Adding methods to existing classes without inheritance or modification",
-    "when_to_use": "Utility functions, DSL creation, API enhancement, retrofitting functionality",
-    "benefits": "Clean syntax, no inheritance required, composable, type-safe",
-    "drawbacks": "Discovery issues, naming conflicts, performance overhead, no override",
-    "use_cases": "String utilities, collection extensions, DSLs, API enhancements",
     "complexity": "Low",
+    "when_to_use": [
+      "Utility functions, DSL creation, API enhancement, retrofitting functionality"
+    ],
+    "benefits": [
+      "Clean syntax, no inheritance required, composable, type-safe"
+    ],
+    "drawbacks": [
+      "Discovery issues, naming conflicts, performance overhead, no override"
+    ],
+    "use_cases": [
+      "String utilities, collection extensions, DSLs, API enhancements"
+    ],
     "tags": [
       "kotlin",
       "extension",

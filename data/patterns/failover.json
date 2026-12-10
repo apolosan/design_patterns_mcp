@@ -4,11 +4,27 @@
     "name": "Failover",
     "category": "Microservices",
     "description": "Automatically switches to backup service when primary fails",
-    "when_to_use": "High availability\nService redundancy\nDisaster recovery",
-    "benefits": "High availability\nAutomatic recovery\nService continuity",
-    "drawbacks": "Resource duplication\nComplexity\nSync challenges",
-    "use_cases": "Critical services\nDatabase replicas\nLoad balancers",
     "complexity": "High",
+    "when_to_use": [
+      "High availability",
+      "Service redundancy",
+      "Disaster recovery"
+    ],
+    "benefits": [
+      "High availability",
+      "Automatic recovery",
+      "Service continuity"
+    ],
+    "drawbacks": [
+      "Resource duplication",
+      "Complexity",
+      "Sync challenges"
+    ],
+    "use_cases": [
+      "Critical services",
+      "Database replicas",
+      "Load balancers"
+    ],
     "tags": [
       "microservices",
       "resilience",

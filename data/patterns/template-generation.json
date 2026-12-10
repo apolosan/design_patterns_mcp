@@ -1,0 +1,50 @@
+[
+  {
+    "id": "template-generation",
+    "name": "Template Generation",
+    "category": "AI/ML",
+    "complexity": "Low",
+    "description": "Uses the LLM to generate reviewable templates with placeholders ahead of time, then fills them from data at runtime, so humans approve the text and no unreviewed generation happens per request.",
+    "when_to_use": [
+      "Each generated message would otherwise need human review",
+      "The content is repetitive with variable fields",
+      "Brand or legal wording must be controlled"
+    ],
+    "benefits": [
+      "Human-reviewed content at scale",
+      "Cheap and fast at inference time",
+      "Predictable output"
+    ],
+    "drawbacks": [
+      "Less personalization than free generation",
+      "Templates need maintenance",
+      "Placeholder filling must be correct"
+    ],
+    "use_cases": [
+      "Thank-you notes and notifications",
+      "Marketing email variants",
+      "Customer-service canned responses"
+    ],
+    "tags": [
+      "llm",
+      "templates",
+      "review",
+      "offline-generation"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 9, Pattern 29: Template Generation",
+    "relationships": [
+      {
+        "targetPatternId": "human-in-the-loop-pattern",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "Humans approve templates before use"
+      },
+      {
+        "targetPatternId": "template-method",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Both fix the structure and vary the details"
+      }
+    ]
+  }
+]

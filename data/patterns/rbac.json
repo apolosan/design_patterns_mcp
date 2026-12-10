@@ -4,11 +4,30 @@
     "name": "Role-Based Access Control (RBAC)",
     "category": "Smart Contract Access Control",
     "description": "Granular permissions with multiple roles Problem: Need fine-grained access control with multiple admin types",
-    "when_to_use": "Role-based system with flexible permission assignment",
-    "benefits": "Granular permissions, flexible, scalable, audit trail",
-    "drawbacks": "Complex, higher gas, role management overhead",
-    "use_cases": "Complex protocols, DAOs, enterprise apps, multi-admin",
     "complexity": "Medium",
+    "when_to_use": [
+      "Role-based system with flexible permission assignment"
+    ],
+    "benefits": [
+      "Granular permissions, flexible, scalable, audit trail",
+      "Granular permissions",
+      "flexible",
+      "scalable",
+      "audit trail"
+    ],
+    "drawbacks": [
+      "Complex, higher gas, role management overhead",
+      "Complex",
+      "higher gas",
+      "role management overhead"
+    ],
+    "use_cases": [
+      "Complex protocols, DAOs, enterprise apps, multi-admin",
+      "Complex protocols",
+      "DAOs",
+      "enterprise apps",
+      "multi-admin"
+    ],
     "tags": [
       "access-control",
       "rbac",

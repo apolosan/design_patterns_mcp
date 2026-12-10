@@ -4,11 +4,32 @@
     "name": "Real Estate Tokenization (RWA)",
     "category": "Real World Assets",
     "description": "Fractional property ownership via tokens. Global access, 24/7 liquidity, compliance layers.",
-    "when_to_use": "Property investment, fractional ownership, global real estate access",
-    "benefits": "Global access, 24/7 liquidity, fractional ownership, reduced barriers",
-    "drawbacks": "Complex legal structure, jurisdiction issues, property management",
-    "use_cases": "RealT, Propy, fractional property ownership",
     "complexity": "Very High",
+    "when_to_use": [
+      "Property investment, fractional ownership, global real estate access",
+      "Property investment",
+      "fractional ownership",
+      "global real estate access"
+    ],
+    "benefits": [
+      "Global access, 24/7 liquidity, fractional ownership, reduced barriers",
+      "Global access",
+      "24/7 liquidity",
+      "fractional ownership",
+      "reduced barriers"
+    ],
+    "drawbacks": [
+      "Complex legal structure, jurisdiction issues, property management",
+      "Complex legal structure",
+      "jurisdiction issues",
+      "property management"
+    ],
+    "use_cases": [
+      "RealT, Propy, fractional property ownership",
+      "RealT",
+      "Propy",
+      "fractional property ownership"
+    ],
     "tags": [
       "rwa",
       "real-estate",

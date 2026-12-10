@@ -4,11 +4,31 @@
     "name": "Arweave Permanent Storage",
     "category": "Storage",
     "description": "Pay-once permanent storage for critical data. Uses endowment model for perpetual availability.",
-    "when_to_use": "Historical records, legal documents, permanent NFT storage",
-    "benefits": "Permanent storage, one-time fee, immutable",
-    "drawbacks": "Higher upfront cost, limited queryability, centralization risk",
-    "use_cases": "Mirror.xyz, permanent NFTs, archival",
     "complexity": "Medium",
+    "when_to_use": [
+      "Historical records, legal documents, permanent NFT storage",
+      "Historical records",
+      "legal documents",
+      "permanent NFT storage"
+    ],
+    "benefits": [
+      "Permanent storage, one-time fee, immutable",
+      "Permanent storage",
+      "one-time fee",
+      "immutable"
+    ],
+    "drawbacks": [
+      "Higher upfront cost, limited queryability, centralization risk",
+      "Higher upfront cost",
+      "limited queryability",
+      "centralization risk"
+    ],
+    "use_cases": [
+      "Mirror.xyz, permanent NFTs, archival",
+      "Mirror.xyz",
+      "permanent NFTs",
+      "archival"
+    ],
     "tags": [
       "storage",
       "arweave",

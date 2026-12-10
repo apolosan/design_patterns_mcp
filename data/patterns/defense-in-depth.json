@@ -4,11 +4,27 @@
     "name": "Defense in Depth",
     "category": "Security",
     "description": "Implements multiple layers of security controls to protect against various threats",
-    "when_to_use": "Comprehensive security\nRisk mitigation\nCritical systems",
-    "benefits": "Multiple protection layers\nRisk mitigation\nComprehensive security",
-    "drawbacks": "Complexity\nCost overhead\nPerformance impact",
-    "use_cases": "Enterprise security\nCritical systems\nHigh-risk environments",
     "complexity": "High",
+    "when_to_use": [
+      "Comprehensive security",
+      "Risk mitigation",
+      "Critical systems"
+    ],
+    "benefits": [
+      "Multiple protection layers",
+      "Risk mitigation",
+      "Comprehensive security"
+    ],
+    "drawbacks": [
+      "Complexity",
+      "Cost overhead",
+      "Performance impact"
+    ],
+    "use_cases": [
+      "Enterprise security",
+      "Critical systems",
+      "High-risk environments"
+    ],
     "tags": [
       "security",
       "defense",

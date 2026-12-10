@@ -4,11 +4,21 @@
     "name": "Calldata Over Memory",
     "category": "Gas Optimization",
     "description": "Use calldata for read-only function parameters Problem: Memory parameters cost more gas",
-    "when_to_use": "Use calldata for external function array/struct parameters",
-    "benefits": "Cheaper than memory for external functions",
-    "drawbacks": "Read-only, only for external functions",
-    "use_cases": "External functions with array/struct parameters",
     "complexity": "Low",
+    "when_to_use": [
+      "Use calldata for external function array/struct parameters"
+    ],
+    "benefits": [
+      "Cheaper than memory for external functions"
+    ],
+    "drawbacks": [
+      "Read-only, only for external functions",
+      "Read-only",
+      "only for external functions"
+    ],
+    "use_cases": [
+      "External functions with array/struct parameters"
+    ],
     "tags": [
       "gas-optimization",
       "calldata",

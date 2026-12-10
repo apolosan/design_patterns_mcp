@@ -4,11 +4,28 @@
     "name": "Tree-of-Thought",
     "category": "AI/ML",
     "description": "Explores multiple reasoning paths simultaneously like a decision tree",
-    "when_to_use": "Complex decision making\nMultiple solution paths\nStrategic planning",
-    "benefits": "Comprehensive exploration\nBetter decisions\nMultiple perspectives\nBacktracking ability",
-    "drawbacks": "High computational cost\nComplex implementation\nExponential growth",
-    "use_cases": "Game playing\nStrategic planning\nComplex problem solving",
     "complexity": "Very High",
+    "when_to_use": [
+      "Complex decision making",
+      "Multiple solution paths",
+      "Strategic planning"
+    ],
+    "benefits": [
+      "Comprehensive exploration",
+      "Better decisions",
+      "Multiple perspectives",
+      "Backtracking ability"
+    ],
+    "drawbacks": [
+      "High computational cost",
+      "Complex implementation",
+      "Exponential growth"
+    ],
+    "use_cases": [
+      "Game playing",
+      "Strategic planning",
+      "Complex problem solving"
+    ],
     "tags": [
       "tree-search",
       "reasoning",

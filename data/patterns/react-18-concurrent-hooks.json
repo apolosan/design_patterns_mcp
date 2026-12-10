@@ -4,11 +4,35 @@
     "name": "React 18 Concurrent Hooks (useId, useTransition, useDeferredValue)",
     "category": "React Hooks",
     "description": "React 18 hooks for concurrent rendering, non-blocking updates, and unique IDs.",
-    "when_to_use": "SSR hydration, unique IDs, non-urgent updates, large lists, heavy computations",
-    "benefits": "Better UX, non-blocking UI, SSR-safe IDs, smoother interactions",
-    "drawbacks": "React 18+ only, complexity for simple cases",
-    "use_cases": "Form IDs, accessibility, search filtering, tab switching, expensive renders",
     "complexity": "Medium",
+    "when_to_use": [
+      "SSR hydration, unique IDs, non-urgent updates, large lists, heavy computations",
+      "SSR hydration",
+      "unique IDs",
+      "non-urgent updates",
+      "large lists",
+      "heavy computations"
+    ],
+    "benefits": [
+      "Better UX, non-blocking UI, SSR-safe IDs, smoother interactions",
+      "Better UX",
+      "non-blocking UI",
+      "SSR-safe IDs",
+      "smoother interactions"
+    ],
+    "drawbacks": [
+      "React 18+ only, complexity for simple cases",
+      "React 18+ only",
+      "complexity for simple cases"
+    ],
+    "use_cases": [
+      "Form IDs, accessibility, search filtering, tab switching, expensive renders",
+      "Form IDs",
+      "accessibility",
+      "search filtering",
+      "tab switching",
+      "expensive renders"
+    ],
     "tags": [
       "react",
       "hooks",

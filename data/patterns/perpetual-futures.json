@@ -4,11 +4,32 @@
     "name": "Perpetual Futures Pattern",
     "category": "DeFi Derivatives",
     "description": "Leveraged futures without expiry. Funding rate mechanism keeps price anchored to spot.",
-    "when_to_use": "Derivatives trading, leveraged exposure, perpetual contracts",
-    "benefits": "No expiry, high leverage (10-100x), capital efficient",
-    "drawbacks": "Funding rate risk, liquidation risk, complexity",
-    "use_cases": "dYdX, GMX, Perpetual Protocol, leveraged trading",
     "complexity": "Very High",
+    "when_to_use": [
+      "Derivatives trading, leveraged exposure, perpetual contracts",
+      "Derivatives trading",
+      "leveraged exposure",
+      "perpetual contracts"
+    ],
+    "benefits": [
+      "No expiry, high leverage (10-100x), capital efficient",
+      "No expiry",
+      "high leverage (10-100x)",
+      "capital efficient"
+    ],
+    "drawbacks": [
+      "Funding rate risk, liquidation risk, complexity",
+      "Funding rate risk",
+      "liquidation risk",
+      "complexity"
+    ],
+    "use_cases": [
+      "dYdX, GMX, Perpetual Protocol, leveraged trading",
+      "dYdX",
+      "GMX",
+      "Perpetual Protocol",
+      "leveraged trading"
+    ],
     "tags": [
       "defi",
       "derivatives",

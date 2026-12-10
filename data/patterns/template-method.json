@@ -4,11 +4,26 @@
     "name": "Template Method",
     "category": "Behavioral",
     "description": "Defines skeleton of algorithm in base class, subclasses override specific steps",
-    "when_to_use": "Common algorithm structure\nInvariant parts\nCode reuse",
-    "benefits": "Code reuse\nControl inversion\nFlexibility",
-    "drawbacks": "Limited by inheritance\nMaintenance issues",
-    "use_cases": "Data processing pipelines\nGame loops\nFramework hooks",
     "complexity": "Low",
+    "when_to_use": [
+      "Common algorithm structure",
+      "Invariant parts",
+      "Code reuse"
+    ],
+    "benefits": [
+      "Code reuse",
+      "Control inversion",
+      "Flexibility"
+    ],
+    "drawbacks": [
+      "Limited by inheritance",
+      "Maintenance issues"
+    ],
+    "use_cases": [
+      "Data processing pipelines",
+      "Game loops",
+      "Framework hooks"
+    ],
     "tags": [
       "behavioral",
       "inheritance",

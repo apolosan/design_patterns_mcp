@@ -4,11 +4,26 @@
     "name": "Chain of Responsibility",
     "category": "Behavioral",
     "description": "Passes requests along a chain of handlers until one handles it",
-    "when_to_use": "Multiple handlers\nDynamic handler assignment\nDecoupling",
-    "benefits": "Reduced coupling\nFlexibility\nSingle Responsibility",
-    "drawbacks": "No guarantee of handling\nPerformance concerns",
-    "use_cases": "Event handling\nMiddleware chains\nApproval workflows",
     "complexity": "Medium",
+    "when_to_use": [
+      "Multiple handlers",
+      "Dynamic handler assignment",
+      "Decoupling"
+    ],
+    "benefits": [
+      "Reduced coupling",
+      "Flexibility",
+      "Single Responsibility"
+    ],
+    "drawbacks": [
+      "No guarantee of handling",
+      "Performance concerns"
+    ],
+    "use_cases": [
+      "Event handling",
+      "Middleware chains",
+      "Approval workflows"
+    ],
     "tags": [
       "behavioral",
       "chain",

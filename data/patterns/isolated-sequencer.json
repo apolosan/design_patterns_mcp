@@ -4,6 +4,7 @@
     "name": "Isolated Sequencer",
     "category": "Data Engineering",
     "description": "Assigns monotonic sequence numbers per logical partition (key, tenant, or shard) using independent counter spaces. Avoids global contention while preserving per-partition ordering for downstream consumers.",
+    "complexity": "Medium",
     "when_to_use": [
       "Global sequencing is a contention bottleneck",
       "Per-partition ordering suffices for downstream",
@@ -24,7 +25,6 @@
       "DynamoDB per-shard sequences",
       "Multi-tenant event ordering"
     ],
-    "complexity": "Medium",
     "tags": [
       "data-engineering",
       "sequencing",

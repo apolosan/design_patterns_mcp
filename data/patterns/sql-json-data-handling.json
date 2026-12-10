@@ -4,11 +4,38 @@
     "name": "JSON Data Handling Pattern",
     "category": "Data Query",
     "description": "Stores, queries, and manipulates JSON data within relational databases. Modern SQL databases provide native JSON functions for parsing, querying, and modifying JSON documents, enabling hybrid relational-document data models. Essential for flexible schemas, API integrations, and semi-structured data.",
-    "when_to_use": "[\"Store semi-structured or variable-schema data\",\"Handle API responses in database\",\"Flexible attribute storage (EAV alternative)\",\"Audit logs and event data\",\"User preferences and settings\",\"Integrate with NoSQL-style data\"]",
-    "benefits": "[\"Flexible schema without ALTER TABLE\",\"Reduces need for many-to-many tables\",\"Native indexing on JSON paths\",\"Query and update nested data\",\"Better than serialized text/XML\",\"Maintains ACID compliance\"]",
-    "drawbacks": "[\"Can impact query performance\",\"Less efficient than normalized tables\",\"JSON validation overhead\",\"Harder to maintain data integrity\",\"Index strategy more complex\"]",
-    "use_cases": "[\"Product catalogs with variable attributes\",\"User profiles and preferences\",\"Event and audit logging\",\"API data storage\",\"Configuration and metadata\",\"Multi-tenant application data\"]",
     "complexity": "Medium",
+    "when_to_use": [
+      "Store semi-structured or variable-schema data",
+      "Handle API responses in database",
+      "Flexible attribute storage (EAV alternative)",
+      "Audit logs and event data",
+      "User preferences and settings",
+      "Integrate with NoSQL-style data"
+    ],
+    "benefits": [
+      "Flexible schema without ALTER TABLE",
+      "Reduces need for many-to-many tables",
+      "Native indexing on JSON paths",
+      "Query and update nested data",
+      "Better than serialized text/XML",
+      "Maintains ACID compliance"
+    ],
+    "drawbacks": [
+      "Can impact query performance",
+      "Less efficient than normalized tables",
+      "JSON validation overhead",
+      "Harder to maintain data integrity",
+      "Index strategy more complex"
+    ],
+    "use_cases": [
+      "Product catalogs with variable attributes",
+      "User profiles and preferences",
+      "Event and audit logging",
+      "API data storage",
+      "Configuration and metadata",
+      "Multi-tenant application data"
+    ],
     "tags": [
       "sql",
       "json",

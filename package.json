@@ -1,6 +1,6 @@
 {
   "name": "design-patterns-mcp",
-  "version": "0.7.3",
+  "version": "0.8.0",
   "description": "MCP server providing intelligent design pattern recommendations from a comprehensive catalog of 710+ patterns using semantic search, vector embeddings, TF-IDF keyword search, and blended RAG hybrid search with graph augmentation",
   "main": "dist/mcp-server.js",
   "module": "dist/mcp-server.js",
@@ -50,6 +50,8 @@
     "db:setup": "bun run build && bun run migrate && bun run seed && bun run generate-embeddings && bun run setup-relationships && rm :memory:* 2>/dev/null || true",
     "migrate": "bun run build && bun dist/cli/migrate.js",
     "seed": "bun run build && bun dist/cli/seed.js",
+    "build:plugin": "bun run build && bun scripts/build-plugin.mjs",
+    "seed:force": "bun run build && bun dist/cli/seed.js --force",
     "setup-relationships": "bun run build && bun dist/cli/setup-relationships.js",
     "generate-embeddings": "bun run build && bun dist/cli/generate-embeddings.js",
     "integrity-check": "bun run build && bun dist/cli/integrity-check.js",

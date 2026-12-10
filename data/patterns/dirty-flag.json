@@ -4,11 +4,27 @@
     "name": "Dirty Flag Pattern",
     "category": "Game Development",
     "description": "Avoids unnecessary work by tracking when objects need to be updated",
-    "when_to_use": "Expensive calculations\nTransform hierarchies\nRendering optimization",
-    "benefits": "Performance optimization\nLazy evaluation\nResource efficiency",
-    "drawbacks": "State tracking\nComplex invalidation\nMemory overhead",
-    "use_cases": "Transform matrices\nPhysics updates\nRendering systems",
     "complexity": "Medium",
+    "when_to_use": [
+      "Expensive calculations",
+      "Transform hierarchies",
+      "Rendering optimization"
+    ],
+    "benefits": [
+      "Performance optimization",
+      "Lazy evaluation",
+      "Resource efficiency"
+    ],
+    "drawbacks": [
+      "State tracking",
+      "Complex invalidation",
+      "Memory overhead"
+    ],
+    "use_cases": [
+      "Transform matrices",
+      "Physics updates",
+      "Rendering systems"
+    ],
     "tags": [
       "game",
       "optimization",

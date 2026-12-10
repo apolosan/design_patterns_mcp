@@ -4,11 +4,28 @@
     "name": "API Gateway",
     "category": "Microservices",
     "description": "Single entry point for all clients providing routing, composition, and protocol translation",
-    "when_to_use": "Multiple microservices\nClient simplification\nCross-cutting concerns",
-    "benefits": "Single entry point\nRequest routing\nProtocol translation\nCross-cutting concerns",
-    "drawbacks": "Single point of failure\nPerformance bottleneck\nDevelopment bottleneck",
-    "use_cases": "Mobile backends\nWeb applications\nThird-party integrations",
     "complexity": "Medium",
+    "when_to_use": [
+      "Multiple microservices",
+      "Client simplification",
+      "Cross-cutting concerns"
+    ],
+    "benefits": [
+      "Single entry point",
+      "Request routing",
+      "Protocol translation",
+      "Cross-cutting concerns"
+    ],
+    "drawbacks": [
+      "Single point of failure",
+      "Performance bottleneck",
+      "Development bottleneck"
+    ],
+    "use_cases": [
+      "Mobile backends",
+      "Web applications",
+      "Third-party integrations"
+    ],
     "tags": [
       "microservices",
       "communication",

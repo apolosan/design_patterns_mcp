@@ -4,11 +4,28 @@
     "name": "UUPS Proxy",
     "category": "Smart Contract Upgradeability",
     "description": "Gas-efficient proxy with upgrade logic in implementation Problem: More gas-efficient upgradeability needed",
-    "when_to_use": "Put upgrade function in implementation, not proxy",
-    "benefits": "Lower deployment cost, simpler proxy, upgrade in logic",
-    "drawbacks": "Risk of bricking, careful implementation required",
-    "use_cases": "Gas-optimized upgradeable contracts, modern protocols",
     "complexity": "High",
+    "when_to_use": [
+      "Put upgrade function in implementation, not proxy",
+      "Put upgrade function in implementation",
+      "not proxy"
+    ],
+    "benefits": [
+      "Lower deployment cost, simpler proxy, upgrade in logic",
+      "Lower deployment cost",
+      "simpler proxy",
+      "upgrade in logic"
+    ],
+    "drawbacks": [
+      "Risk of bricking, careful implementation required",
+      "Risk of bricking",
+      "careful implementation required"
+    ],
+    "use_cases": [
+      "Gas-optimized upgradeable contracts, modern protocols",
+      "Gas-optimized upgradeable contracts",
+      "modern protocols"
+    ],
     "tags": [
       "upgradeability",
       "proxy",

@@ -4,11 +4,27 @@
     "name": "Event Sourcing (IoT)",
     "category": "IoT",
     "description": "Stores all IoT device events as immutable log for replay and analysis",
-    "when_to_use": "Audit trails\nEvent replay\nHistorical analysis",
-    "benefits": "Complete history\nEvent replay\nAudit capability",
-    "drawbacks": "Storage requirements\nQuery complexity\nPerformance overhead",
-    "use_cases": "Compliance systems\nForensic analysis\nSystem debugging",
     "complexity": "High",
+    "when_to_use": [
+      "Audit trails",
+      "Event replay",
+      "Historical analysis"
+    ],
+    "benefits": [
+      "Complete history",
+      "Event replay",
+      "Audit capability"
+    ],
+    "drawbacks": [
+      "Storage requirements",
+      "Query complexity",
+      "Performance overhead"
+    ],
+    "use_cases": [
+      "Compliance systems",
+      "Forensic analysis",
+      "System debugging"
+    ],
     "tags": [
       "iot",
       "events",

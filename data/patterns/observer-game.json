@@ -4,11 +4,27 @@
     "name": "Observer Pattern (Game)",
     "category": "Game Development",
     "description": "Notifies multiple objects about events in the game without tight coupling",
-    "when_to_use": "Event systems\nAchievement systems\nUI updates",
-    "benefits": "Loose coupling\nEvent-driven architecture\nExtensible systems",
-    "drawbacks": "Performance overhead\nDebugging difficulty\nMemory leaks",
-    "use_cases": "Achievement systems\nSound triggers\nUI notifications",
     "complexity": "Medium",
+    "when_to_use": [
+      "Event systems",
+      "Achievement systems",
+      "UI updates"
+    ],
+    "benefits": [
+      "Loose coupling",
+      "Event-driven architecture",
+      "Extensible systems"
+    ],
+    "drawbacks": [
+      "Performance overhead",
+      "Debugging difficulty",
+      "Memory leaks"
+    ],
+    "use_cases": [
+      "Achievement systems",
+      "Sound triggers",
+      "UI notifications"
+    ],
     "tags": [
       "game",
       "observer",

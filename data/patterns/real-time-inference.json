@@ -1,0 +1,57 @@
+[
+  {
+    "id": "real-time-inference",
+    "name": "Real-Time Inference Pattern",
+    "category": "Performance",
+    "description": "Optimizes ML inference pipelines for low-latency, high-throughput predictions with caching, batching, and async processing",
+    "complexity": "High",
+    "when_to_use": [
+      "Real-time user-facing applications",
+      "High-frequency trading",
+      "Online advertising",
+      "Gaming AI",
+      "Autonomous systems"
+    ],
+    "benefits": [
+      "Low latency (<100ms)",
+      "High throughput",
+      "Efficient resource usage",
+      "Better user experience",
+      "Cost optimization"
+    ],
+    "drawbacks": [
+      "Complex implementation",
+      "Cache invalidation challenges",
+      "Batching delays",
+      "Monitoring overhead"
+    ],
+    "use_cases": [
+      "Recommendation engines",
+      "Fraud detection",
+      "Ad serving",
+      "Real-time translation",
+      "Game AI opponents"
+    ],
+    "tags": [
+      "inference",
+      "latency",
+      "real-time",
+      "performance",
+      "caching"
+    ],
+    "problem": "ML inference latency is too high for real-time applications, causing poor user experience or missed SLAs",
+    "solution": "Implement inference optimizations including request batching, result caching, model optimization, and async processing to minimize latency",
+    "related_patterns": [
+      "cache-aside",
+      "load-balancing",
+      "auto-scaling",
+      "circuit-breaker"
+    ],
+    "code_examples": [
+      {
+        "language": "python",
+        "code": "import asyncio\nimport torch\nimport numpy as np\nfrom collections import deque\nimport time\nfrom functools import lru_cache\nimport hashlib\n\nclass BatchedInferenceService:\n    \"\"\"Batched inference for improved throughput\"\"\"\n    \n    def __init__(self, model, max_batch_size=32, max_wait_ms=10):\n        self.model = model\n        self.model.eval()\n        self.max_batch_size = max_batch_size\n        self.max_wait_ms = max_wait_ms / 1000.0  # Convert to seconds\n        \n        self.request_queue = deque()\n        self.processing = False\n        \n        # Start batch processor\n        asyncio.create_task(self._batch_processor())\n    \n    async def predict(self, input_data):\n        \"\"\"Submit prediction request\"\"\"\n        future = asyncio.Future()\n        self.request_queue.append((input_data, future))\n        return await future\n    \n    async def _batch_processor(self):\n        \"\"\"Process requests in batches\"\"\"\n        while True:\n            if not self.request_queue:\n                await asyncio.sleep(0.001)\n                continue\n            \n            batch = []\n            futures = []\n            start_time = time.time()\n            \n            # Collect batch\n            while self.request_queue and len(batch) < self.max_batch_size:\n                data, future = self.request_queue.popleft()\n                batch.append(data)\n                futures.append(future)\n                \n                # Check if max wait time exceeded\n                if time.time() - start_time > self.max_wait_ms:\n                    break\n            \n            # Process batch\n            if batch:\n                try:\n                    batch_tensor = torch.stack(batch)\n                    with torch.no_grad():\n                        predictions = self.model(batch_tensor)\n                    \n                    # Return results\n                    for future, prediction in zip(futures, predictions):\n                        future.set_result(prediction.cpu().numpy())\n                except Exception as e:\n                    for future in futures:\n                        future.set_exception(e)\n\nclass CachedInferenceService:\n    \"\"\"Inference with result caching\"\"\"\n    \n    def __init__(self, model, cache_size=1000, ttl_seconds=300):\n        self.model = model\n        self.cache = {}\n        self.cache_size = cache_size\n        self.ttl_seconds = ttl_seconds\n        self.hits = 0\n        self.misses = 0\n    \n    def _hash_input(self, input_data):\n        \"\"\"Generate cache key from input\"\"\"\n        if isinstance(input_data, torch.Tensor):\n            input_bytes = input_data.cpu().numpy().tobytes()\n        else:\n            input_bytes = np.array(input_data).tobytes()\n        return hashlib.md5(input_bytes).hexdigest()\n    \n    def predict(self, input_data):\n        \"\"\"Predict with caching\"\"\"\n        cache_key = self._hash_input(input_data)\n        \n        # Check cache\n        if cache_key in self.cache:\n            result, timestamp = self.cache[cache_key]\n            if time.time() - timestamp < self.ttl_seconds:\n                self.hits += 1\n                return result\n        \n        # Cache miss - run inference\n        self.misses += 1\n        with torch.no_grad():\n            result = self.model(input_data)\n        \n        # Update cache (LRU eviction)\n        if len(self.cache) >= self.cache_size:\n            oldest_key = min(self.cache.keys(), key=lambda k: self.cache[k][1])\n            del self.cache[oldest_key]\n        \n        self.cache[cache_key] = (result, time.time())\n        return result\n    \n    def get_cache_stats(self):\n        total = self.hits + self.misses\n        hit_rate = self.hits / total if total > 0 else 0\n        return {\n            'hits': self.hits,\n            'misses': self.misses,\n            'hit_rate': hit_rate,\n            'cache_size': len(self.cache)\n        }\n\nclass OptimizedInferenceService:\n    \"\"\"Combined optimizations for real-time inference\"\"\"\n    \n    def __init__(self, model):\n        # Model optimization\n        self.model = self._optimize_model(model)\n        \n        # Caching\n        self.cached_service = CachedInferenceService(self.model)\n        \n        # Batching\n        self.batched_service = BatchedInferenceService(self.model)\n    \n    def _optimize_model(self, model):\n        \"\"\"Apply model optimizations\"\"\"\n        model.eval()\n        \n        # TorchScript compilation\n        example_input = torch.randn(1, 3, 224, 224)\n        traced_model = torch.jit.trace(model, example_input)\n        traced_model = torch.jit.optimize_for_inference(traced_model)\n        \n        return traced_model\n    \n    async def predict_async(self, input_data):\n        \"\"\"Async batched inference\"\"\"\n        return await self.batched_service.predict(input_data)\n    \n    def predict_sync(self, input_data):\n        \"\"\"Synchronous cached inference\"\"\"\n        return self.cached_service.predict(input_data)\n\n# Usage\nmodel = YourModel()\nservice = OptimizedInferenceService(model)\n\n# Sync inference with caching\ninput_data = torch.randn(1, 3, 224, 224)\nresult = service.predict_sync(input_data)\n\n# Async batched inference\nasync def main():\n    tasks = [\n        service.predict_async(torch.randn(1, 3, 224, 224))\n        for _ in range(100)\n    ]\n    results = await asyncio.gather(*tasks)\n    return results\n\nresults = asyncio.run(main())\nprint(f\"Processed {len(results)} requests\")\nprint(f\"Cache stats: {service.cached_service.get_cache_stats()}\")"
+      }
+    ]
+  }
+]

@@ -4,11 +4,39 @@
     "name": "Index Strategy Pattern",
     "category": "Performance",
     "description": "Strategic creation and management of database indexes to optimize query performance. Covers clustered vs non-clustered indexes, composite indexes, covering indexes, filtered indexes, and index maintenance. Proper indexing is critical for query performance but requires careful planning to avoid overhead.",
-    "when_to_use": "[\"Slow query performance on large tables\",\"Frequent queries on specific columns\",\"JOIN operations on foreign keys\",\"WHERE clause filters\",\"ORDER BY and GROUP BY operations\",\"Preventing full table scans\"]",
-    "benefits": "[\"Dramatically speeds up SELECT queries\",\"Improves JOIN performance\",\"Enables faster sorting and grouping\",\"Reduces I/O operations\",\"Supports query optimizer decisions\",\"Essential for large tables\"]",
-    "drawbacks": "[\"Slows down INSERT, UPDATE, DELETE\",\"Consumes additional disk space\",\"Requires maintenance (rebuild/reorganize)\",\"Too many indexes hurt performance\",\"Index fragmentation over time\",\"Requires ongoing monitoring\"]",
-    "use_cases": "[\"Primary and foreign key columns\",\"Frequently searched columns\",\"JOIN columns\",\"Columns in WHERE clauses\",\"ORDER BY columns\",\"High-cardinality columns\"]",
     "complexity": "High",
+    "when_to_use": [
+      "Slow query performance on large tables",
+      "Frequent queries on specific columns",
+      "JOIN operations on foreign keys",
+      "WHERE clause filters",
+      "ORDER BY and GROUP BY operations",
+      "Preventing full table scans"
+    ],
+    "benefits": [
+      "Dramatically speeds up SELECT queries",
+      "Improves JOIN performance",
+      "Enables faster sorting and grouping",
+      "Reduces I/O operations",
+      "Supports query optimizer decisions",
+      "Essential for large tables"
+    ],
+    "drawbacks": [
+      "Slows down INSERT, UPDATE, DELETE",
+      "Consumes additional disk space",
+      "Requires maintenance (rebuild/reorganize)",
+      "Too many indexes hurt performance",
+      "Index fragmentation over time",
+      "Requires ongoing monitoring"
+    ],
+    "use_cases": [
+      "Primary and foreign key columns",
+      "Frequently searched columns",
+      "JOIN columns",
+      "Columns in WHERE clauses",
+      "ORDER BY columns",
+      "High-cardinality columns"
+    ],
     "tags": [
       "sql",
       "indexing",

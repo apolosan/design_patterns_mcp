@@ -4,11 +4,31 @@
     "name": "Messaging Design Pattern (MDP)",
     "category": "Concurrency",
     "description": "Allows the interchange of information between components and applications",
-    "when_to_use": "Distributed systems\nLoose coupling\nAsynchronous communication\nScalability",
-    "benefits": "Loose coupling\nAsynchronous processing\nScalability\nReliability",
-    "drawbacks": "Message ordering\nError handling\nDebugging complexity\nLatency",
-    "use_cases": "Microservices\nEvent-driven systems\nMessage queues\nAPI integration",
     "complexity": "Medium",
+    "when_to_use": [
+      "Distributed systems",
+      "Loose coupling",
+      "Asynchronous communication",
+      "Scalability"
+    ],
+    "benefits": [
+      "Loose coupling",
+      "Asynchronous processing",
+      "Scalability",
+      "Reliability"
+    ],
+    "drawbacks": [
+      "Message ordering",
+      "Error handling",
+      "Debugging complexity",
+      "Latency"
+    ],
+    "use_cases": [
+      "Microservices",
+      "Event-driven systems",
+      "Message queues",
+      "API integration"
+    ],
     "tags": [
       "concurrency",
       "messaging",

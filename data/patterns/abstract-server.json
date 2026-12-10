@@ -4,18 +4,44 @@
     "name": "Abstract Server",
     "category": "Structural",
     "description": "Creates an abstraction layer between clients and server implementations, allowing multiple implementations without coupling the client to concrete classes. This pattern is fundamental to the Dependency Inversion Principle (DIP) and enables flexible, testable architectures in both object-oriented and functional programming.",
-    "when_to_use": "[\"Need to decouple clients from server implementations\",\"Multiple server implementations exist or may be needed\",\"Want to apply Dependency Inversion Principle\",\"Testing requires mock or stub implementations\",\"Building plugin or extensible architectures\"]",
-    "benefits": "[\"Loose coupling between client and server\",\"Easy to add new implementations\",\"Supports Dependency Inversion Principle\",\"Facilitates testing with mocks and stubs\",\"Promotes interface-based design\",\"Enables runtime implementation switching\"]",
-    "drawbacks": "[\"Adds abstraction layer complexity\",\"May introduce performance overhead\",\"Requires careful interface design\",\"Can lead to over-abstraction\"]",
-    "use_cases": "[\"Database access layers\",\"File system operations\",\"Network communication services\",\"Logging frameworks\",\"Authentication systems\",\"Data persistence layers\",\"External API integrations\"]",
     "complexity": "Medium",
+    "when_to_use": [
+      "Need to decouple clients from server implementations",
+      "Multiple server implementations exist or may be needed",
+      "Want to apply Dependency Inversion Principle",
+      "Testing requires mock or stub implementations",
+      "Building plugin or extensible architectures"
+    ],
+    "benefits": [
+      "Loose coupling between client and server",
+      "Easy to add new implementations",
+      "Supports Dependency Inversion Principle",
+      "Facilitates testing with mocks and stubs",
+      "Promotes interface-based design",
+      "Enables runtime implementation switching"
+    ],
+    "drawbacks": [
+      "Adds abstraction layer complexity",
+      "May introduce performance overhead",
+      "Requires careful interface design",
+      "Can lead to over-abstraction"
+    ],
+    "use_cases": [
+      "Database access layers",
+      "File system operations",
+      "Network communication services",
+      "Logging frameworks",
+      "Authentication systems",
+      "Data persistence layers",
+      "External API integrations"
+    ],
     "tags": [
-      "[\"structural\"",
-      "\"abstraction\"",
-      "\"dependency-inversion\"",
-      "\"SOLID\"",
-      "\"interface\"",
-      "\"functional-programming\"]"
+      "structural",
+      "abstraction",
+      "dependency-inversion",
+      "SOLID",
+      "interface",
+      "functional-programming"
     ],
     "examples": {
       "typescript": {

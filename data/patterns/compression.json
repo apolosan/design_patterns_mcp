@@ -4,11 +4,27 @@
     "name": "Compression Pattern",
     "category": "Performance",
     "description": "Reduces data size to improve transfer speed and storage efficiency",
-    "when_to_use": "Large data transfers\nStorage optimization\nBandwidth constraints",
-    "benefits": "Reduced bandwidth\nFaster transfers\nStorage savings",
-    "drawbacks": "CPU overhead\nCompression complexity\nDecompression time",
-    "use_cases": "Web assets\nFile transfers\nDatabase storage",
     "complexity": "Medium",
+    "when_to_use": [
+      "Large data transfers",
+      "Storage optimization",
+      "Bandwidth constraints"
+    ],
+    "benefits": [
+      "Reduced bandwidth",
+      "Faster transfers",
+      "Storage savings"
+    ],
+    "drawbacks": [
+      "CPU overhead",
+      "Compression complexity",
+      "Decompression time"
+    ],
+    "use_cases": [
+      "Web assets",
+      "File transfers",
+      "Database storage"
+    ],
     "tags": [
       "performance",
       "compression",

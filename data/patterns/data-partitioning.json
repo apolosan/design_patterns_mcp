@@ -1,0 +1,59 @@
+[
+  {
+    "id": "data-partitioning",
+    "name": "Data Partitioning Pattern",
+    "category": "Data Engineering",
+    "description": "Divides large datasets into smaller, manageable partitions (shards) that can be processed independently across multiple machines or storage systems",
+    "complexity": "High",
+    "when_to_use": [
+      "Dataset exceeds single machine capacity",
+      "Need parallel processing",
+      "Distributed storage required",
+      "Database sharding needed"
+    ],
+    "benefits": [
+      "Parallel processing capability",
+      "Improved query performance",
+      "Scalable storage",
+      "Fault isolation",
+      "Better resource utilization"
+    ],
+    "drawbacks": [
+      "Increased complexity",
+      "Cross-partition queries expensive",
+      "Rebalancing challenges",
+      "Hotspot risks with poor partitioning"
+    ],
+    "use_cases": [
+      "Distributed databases",
+      "Big data processing (Spark, Hadoop)",
+      "Time-series data storage",
+      "User data sharding",
+      "Log aggregation systems"
+    ],
+    "tags": [
+      "partitioning",
+      "sharding",
+      "distributed",
+      "scalability",
+      "data-engineering"
+    ],
+    "problem": "Single-machine processing bottleneck when dealing with datasets that exceed memory or computational capacity",
+    "solution": "Strategically split data using partitioning keys (hash, range, list) to distribute across multiple nodes while maintaining data locality and query efficiency",
+    "related_patterns": [
+      "data-streaming",
+      "data-sampling",
+      "distributed-training"
+    ],
+    "code_examples": [
+      {
+        "language": "python",
+        "code": "import hashlib\nimport pandas as pd\nfrom pathlib import Path\nfrom typing import List, Callable\n\nclass DataPartitioner:\n    \"\"\"Generic data partitioning utility\"\"\"\n    \n    def __init__(self, num_partitions: int = 10):\n        self.num_partitions = num_partitions\n    \n    def hash_partition(self, key: str) -> int:\n        \"\"\"Hash-based partitioning for uniform distribution\"\"\"\n        hash_val = int(hashlib.md5(str(key).encode()).hexdigest(), 16)\n        return hash_val % self.num_partitions\n    \n    def range_partition(self, value: float, ranges: List[tuple]) -> int:\n        \"\"\"Range-based partitioning for ordered data\"\"\"\n        for partition_id, (start, end) in enumerate(ranges):\n            if start <= value < end:\n                return partition_id\n        return len(ranges) - 1\n    \n    def partition_dataframe(\n        self, \n        df: pd.DataFrame, \n        partition_key: str,\n        method: str = 'hash'\n    ) -> dict:\n        \"\"\"Partition DataFrame into multiple partitions\"\"\"\n        partitions = {}\n        \n        if method == 'hash':\n            df['_partition'] = df[partition_key].apply(self.hash_partition)\n        elif method == 'modulo':\n            df['_partition'] = df[partition_key] % self.num_partitions\n        \n        for partition_id in range(self.num_partitions):\n            partition_df = df[df['_partition'] == partition_id].copy()\n            partition_df.drop('_partition', axis=1, inplace=True)\n            partitions[partition_id] = partition_df\n        \n        return partitions\n    \n    def save_partitions(\n        self, \n        partitions: dict, \n        base_path: str,\n        file_format: str = 'parquet'\n    ):\n        \"\"\"Save partitions to disk\"\"\"\n        base_path = Path(base_path)\n        base_path.mkdir(parents=True, exist_ok=True)\n        \n        for partition_id, df in partitions.items():\n            file_path = base_path / f\"partition_{partition_id}.{file_format}\"\n            \n            if file_format == 'parquet':\n                df.to_parquet(file_path)\n            elif file_format == 'csv':\n                df.to_csv(file_path, index=False)\n    \n    def load_partition(self, base_path: str, partition_id: int) -> pd.DataFrame:\n        \"\"\"Load specific partition\"\"\"\n        file_path = Path(base_path) / f\"partition_{partition_id}.parquet\"\n        return pd.read_parquet(file_path)\n\n# Usage Example\npartitioner = DataPartitioner(num_partitions=10)\n\n# Load large dataset\nlarge_df = pd.read_csv('large_dataset.csv')\n\n# Partition by user_id\npartitions = partitioner.partition_dataframe(\n    large_df, \n    partition_key='user_id',\n    method='hash'\n)\n\n# Save partitions\npartitioner.save_partitions(partitions, 'data/partitioned')\n\nprint(f\"Created {len(partitions)} partitions\")\nfor pid, df in partitions.items():\n    print(f\"Partition {pid}: {len(df)} rows\")"
+      },
+      {
+        "language": "python",
+        "code": "# PySpark partitioning example\nfrom pyspark.sql import SparkSession\nfrom pyspark.sql.functions import col, hash\n\nclass SparkPartitioner:\n    \"\"\"Spark-based data partitioning for big data\"\"\"\n    \n    def __init__(self, app_name='DataPartitioner'):\n        self.spark = SparkSession.builder \\\n            .appName(app_name) \\\n            .config('spark.sql.shuffle.partitions', '200') \\\n            .getOrCreate()\n    \n    def partition_by_hash(self, input_path, output_path, partition_key, num_partitions=100):\n        \"\"\"Hash partition using Spark\"\"\"\n        df = self.spark.read.parquet(input_path)\n        \n        # Repartition by hash of key\n        partitioned_df = df.repartition(num_partitions, partition_key)\n        \n        # Write partitioned data\n        partitioned_df.write \\\n            .partitionBy(partition_key) \\\n            .mode('overwrite') \\\n            .parquet(output_path)\n    \n    def partition_by_range(self, input_path, output_path, partition_key, num_partitions=100):\n        \"\"\"Range partition for sorted data\"\"\"\n        df = self.spark.read.parquet(input_path)\n        \n        # Repartition by range\n        partitioned_df = df.repartitionByRange(num_partitions, partition_key)\n        \n        partitioned_df.write \\\n            .mode('overwrite') \\\n            .parquet(output_path)\n    \n    def partition_time_series(self, input_path, output_path, date_column='date'):\n        \"\"\"Partition time-series data by date\"\"\"\n        df = self.spark.read.parquet(input_path)\n        \n        # Partition by year, month, day\n        df.write \\\n            .partitionBy('year', 'month', 'day') \\\n            .mode('overwrite') \\\n            .parquet(output_path)\n\n# Usage\npartitioner = SparkPartitioner()\n\n# Hash partitioning by user_id\npartitioner.partition_by_hash(\n    input_path='s3://data/raw/',\n    output_path='s3://data/partitioned/',\n    partition_key='user_id',\n    num_partitions=100\n)\n\n# Time-series partitioning\npartitioner.partition_time_series(\n    input_path='s3://data/logs/',\n    output_path='s3://data/logs_partitioned/',\n    date_column='timestamp'\n)"
+      }
+    ]
+  }
+]

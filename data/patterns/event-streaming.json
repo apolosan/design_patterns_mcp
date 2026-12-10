@@ -4,11 +4,28 @@
     "name": "Event Streaming Pattern",
     "category": "Data Management",
     "description": "Continuously processes streams of events in real-time",
-    "when_to_use": "Real-time processing\nEvent-driven architecture\nData pipelines",
-    "benefits": "Real-time processing\nScalability\nDecoupling\nReplay capability",
-    "drawbacks": "Complexity\nOrdering challenges\nError handling",
-    "use_cases": "User activity tracking\nIoT data processing\nFinancial transactions",
     "complexity": "High",
+    "when_to_use": [
+      "Real-time processing",
+      "Event-driven architecture",
+      "Data pipelines"
+    ],
+    "benefits": [
+      "Real-time processing",
+      "Scalability",
+      "Decoupling",
+      "Replay capability"
+    ],
+    "drawbacks": [
+      "Complexity",
+      "Ordering challenges",
+      "Error handling"
+    ],
+    "use_cases": [
+      "User activity tracking",
+      "IoT data processing",
+      "Financial transactions"
+    ],
     "tags": [
       "data-management",
       "streaming",

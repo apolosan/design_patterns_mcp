@@ -4,11 +4,27 @@
     "name": "Message Splitter",
     "category": "Integration",
     "description": "Breaks composite message into individual messages for separate processing",
-    "when_to_use": "Composite messages\nParallel processing\nDifferent destinations",
-    "benefits": "Parallel processing\nFlexible routing\nIndependent processing",
-    "drawbacks": "Message correlation\nOrdering issues\nComplex routing",
-    "use_cases": "Batch processing\nOrder line items\nMulti-destination routing",
     "complexity": "Medium",
+    "when_to_use": [
+      "Composite messages",
+      "Parallel processing",
+      "Different destinations"
+    ],
+    "benefits": [
+      "Parallel processing",
+      "Flexible routing",
+      "Independent processing"
+    ],
+    "drawbacks": [
+      "Message correlation",
+      "Ordering issues",
+      "Complex routing"
+    ],
+    "use_cases": [
+      "Batch processing",
+      "Order line items",
+      "Multi-destination routing"
+    ],
     "tags": [
       "integration",
       "splitting",

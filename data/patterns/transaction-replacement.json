@@ -4,11 +4,31 @@
     "name": "Transaction Replacement (RBF)",
     "category": "Web3 Frontend",
     "description": "Replace stuck transactions by resubmitting with higher gas and same nonce. Speed up or cancel.",
-    "when_to_use": "Stuck transactions, urgent operations, gas price volatility",
-    "benefits": "User control over stuck txs, prevents frustration, UX improvement",
-    "drawbacks": "Gas costs to replace, RBF complexity, not all providers support",
-    "use_cases": "Speed up transactions, cancel pending transactions, unstuck wallets",
     "complexity": "Medium",
+    "when_to_use": [
+      "Stuck transactions, urgent operations, gas price volatility",
+      "Stuck transactions",
+      "urgent operations",
+      "gas price volatility"
+    ],
+    "benefits": [
+      "User control over stuck txs, prevents frustration, UX improvement",
+      "User control over stuck txs",
+      "prevents frustration",
+      "UX improvement"
+    ],
+    "drawbacks": [
+      "Gas costs to replace, RBF complexity, not all providers support",
+      "Gas costs to replace",
+      "RBF complexity",
+      "not all providers support"
+    ],
+    "use_cases": [
+      "Speed up transactions, cancel pending transactions, unstuck wallets",
+      "Speed up transactions",
+      "cancel pending transactions",
+      "unstuck wallets"
+    ],
     "tags": [
       "web3",
       "transaction",

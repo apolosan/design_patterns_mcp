@@ -4,11 +4,28 @@
     "name": "Service Discovery",
     "category": "Microservices",
     "description": "Mechanism for services to find and communicate with each other",
-    "when_to_use": "Dynamic environments\nService location\nLoad balancing",
-    "benefits": "Dynamic location\nLoad balancing\nFault tolerance\nScalability",
-    "drawbacks": "Network complexity\nDiscovery overhead\nFailure handling",
-    "use_cases": "Client-side discovery\nServer-side discovery\nService mesh",
     "complexity": "Medium",
+    "when_to_use": [
+      "Dynamic environments",
+      "Service location",
+      "Load balancing"
+    ],
+    "benefits": [
+      "Dynamic location",
+      "Load balancing",
+      "Fault tolerance",
+      "Scalability"
+    ],
+    "drawbacks": [
+      "Network complexity",
+      "Discovery overhead",
+      "Failure handling"
+    ],
+    "use_cases": [
+      "Client-side discovery",
+      "Server-side discovery",
+      "Service mesh"
+    ],
     "tags": [
       "microservices",
       "discovery",

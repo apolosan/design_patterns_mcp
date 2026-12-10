@@ -4,11 +4,32 @@
     "name": "Native Restaking (EigenLayer)",
     "category": "Restaking",
     "description": "Reuse staked ETH to secure additional protocols (AVS). Earn additional yields, share security.",
-    "when_to_use": "Capital efficiency, securing AVSs, increased ETH yields",
-    "benefits": "Capital efficient, shared security, $20B+ TVL, additional yields",
-    "drawbacks": "Increased slashing risk, complexity, protocol dependencies",
-    "use_cases": "EigenLayer AVS, additional protocol security, yield enhancement",
     "complexity": "Very High",
+    "when_to_use": [
+      "Capital efficiency, securing AVSs, increased ETH yields",
+      "Capital efficiency",
+      "securing AVSs",
+      "increased ETH yields"
+    ],
+    "benefits": [
+      "Capital efficient, shared security, $20B+ TVL, additional yields",
+      "Capital efficient",
+      "shared security",
+      "$20B+ TVL",
+      "additional yields"
+    ],
+    "drawbacks": [
+      "Increased slashing risk, complexity, protocol dependencies",
+      "Increased slashing risk",
+      "complexity",
+      "protocol dependencies"
+    ],
+    "use_cases": [
+      "EigenLayer AVS, additional protocol security, yield enhancement",
+      "EigenLayer AVS",
+      "additional protocol security",
+      "yield enhancement"
+    ],
     "tags": [
       "restaking",
       "eigenlayer",

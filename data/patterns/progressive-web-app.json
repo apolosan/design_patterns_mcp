@@ -4,11 +4,27 @@
     "name": "Progressive Web App (PWA)",
     "category": "Mobile",
     "description": "Web application that uses modern web capabilities to provide app-like experience",
-    "when_to_use": "Cross-platform deployment\nApp store alternatives\nWeb-first approach",
-    "benefits": "Cross-platform\nNo app store dependency\nEasy updates",
-    "drawbacks": "Limited native features\nBrowser dependency\nPerformance limitations",
-    "use_cases": "Cross-platform apps\nContent-heavy apps\nBusiness applications",
     "complexity": "Medium",
+    "when_to_use": [
+      "Cross-platform deployment",
+      "App store alternatives",
+      "Web-first approach"
+    ],
+    "benefits": [
+      "Cross-platform",
+      "No app store dependency",
+      "Easy updates"
+    ],
+    "drawbacks": [
+      "Limited native features",
+      "Browser dependency",
+      "Performance limitations"
+    ],
+    "use_cases": [
+      "Cross-platform apps",
+      "Content-heavy apps",
+      "Business applications"
+    ],
     "tags": [
       "mobile",
       "pwa",

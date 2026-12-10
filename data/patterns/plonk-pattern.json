@@ -4,11 +4,30 @@
     "name": "PLONK Pattern",
     "category": "Zero-Knowledge",
     "description": "Universal trusted setup for ZK proofs. Reusable setup, supports lookup tables, updatable.",
-    "when_to_use": "Modern ZK systems, universal setup, lookup tables",
-    "benefits": "Reusable setup (one ceremony for all circuits), updatable, custom gates",
-    "drawbacks": "Larger proofs than Groth16 (~800 bytes), more complex",
-    "use_cases": "zkSync Era, Aztec, Polygon Hermez",
     "complexity": "Very High",
+    "when_to_use": [
+      "Modern ZK systems, universal setup, lookup tables",
+      "Modern ZK systems",
+      "universal setup",
+      "lookup tables"
+    ],
+    "benefits": [
+      "Reusable setup (one ceremony for all circuits), updatable, custom gates",
+      "Reusable setup (one ceremony for all circuits)",
+      "updatable",
+      "custom gates"
+    ],
+    "drawbacks": [
+      "Larger proofs than Groth16 (~800 bytes), more complex",
+      "Larger proofs than Groth16 (~800 bytes)",
+      "more complex"
+    ],
+    "use_cases": [
+      "zkSync Era, Aztec, Polygon Hermez",
+      "zkSync Era",
+      "Aztec",
+      "Polygon Hermez"
+    ],
     "tags": [
       "zero-knowledge",
       "plonk",

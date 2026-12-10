@@ -4,11 +4,33 @@
     "name": "Association Rule Mining",
     "category": "Big Data Analysis",
     "description": "Discovers frequent patterns and relationships between items in large datasets using market basket analysis techniques",
-    "when_to_use": "Market basket analysis\nRecommendation systems\nCross-selling opportunities\nFraud detection\nBiological pattern discovery",
-    "benefits": "Uncovers hidden relationships\nActionable business insights\nScalable to large datasets\nUnsupervised learning approach",
-    "drawbacks": "Computationally expensive\nMay generate too many rules\nRequires careful parameter tuning\nInterpretability challenges",
-    "use_cases": "E-commerce recommendations\nHealthcare pattern analysis\nWeb usage mining\nSupply chain optimization\nGenomic research",
     "complexity": "High",
+    "when_to_use": [
+      "Market basket analysis",
+      "Recommendation systems",
+      "Cross-selling opportunities",
+      "Fraud detection",
+      "Biological pattern discovery"
+    ],
+    "benefits": [
+      "Uncovers hidden relationships",
+      "Actionable business insights",
+      "Scalable to large datasets",
+      "Unsupervised learning approach"
+    ],
+    "drawbacks": [
+      "Computationally expensive",
+      "May generate too many rules",
+      "Requires careful parameter tuning",
+      "Interpretability challenges"
+    ],
+    "use_cases": [
+      "E-commerce recommendations",
+      "Healthcare pattern analysis",
+      "Web usage mining",
+      "Supply chain optimization",
+      "Genomic research"
+    ],
     "tags": [
       "big-data",
       "unsupervised-learning",

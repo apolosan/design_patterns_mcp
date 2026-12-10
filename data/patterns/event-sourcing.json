@@ -4,11 +4,28 @@
     "name": "Event Sourcing",
     "category": "Architectural",
     "description": "Stores all changes as a sequence of events instead of current state",
-    "when_to_use": "Audit requirements\nComplex business logic\nTime-travel debugging",
-    "benefits": "Complete audit trail\nTemporal queries\nDebugging\nScalability",
-    "drawbacks": "Storage overhead\nQuery complexity\nEvent versioning",
-    "use_cases": "Financial systems\nVersion control\nAudit-critical applications",
     "complexity": "High",
+    "when_to_use": [
+      "Audit requirements",
+      "Complex business logic",
+      "Time-travel debugging"
+    ],
+    "benefits": [
+      "Complete audit trail",
+      "Temporal queries",
+      "Debugging",
+      "Scalability"
+    ],
+    "drawbacks": [
+      "Storage overhead",
+      "Query complexity",
+      "Event versioning"
+    ],
+    "use_cases": [
+      "Financial systems",
+      "Version control",
+      "Audit-critical applications"
+    ],
     "tags": [
       "events",
       "audit",

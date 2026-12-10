@@ -4,11 +4,28 @@
     "name": "Fork-Join",
     "category": "Concurrency",
     "description": "Divides task into subtasks, processes in parallel, then combines results",
-    "when_to_use": "Parallel computation\nDivide-and-conquer\nCPU-intensive tasks",
-    "benefits": "Parallel execution\nWork stealing\nScalability\nLoad balancing",
-    "drawbacks": "Overhead for small tasks\nComplex implementation\nDebugging difficulty",
-    "use_cases": "Mathematical computations\nData processing\nParallel algorithms",
     "complexity": "High",
+    "when_to_use": [
+      "Parallel computation",
+      "Divide-and-conquer",
+      "CPU-intensive tasks"
+    ],
+    "benefits": [
+      "Parallel execution",
+      "Work stealing",
+      "Scalability",
+      "Load balancing"
+    ],
+    "drawbacks": [
+      "Overhead for small tasks",
+      "Complex implementation",
+      "Debugging difficulty"
+    ],
+    "use_cases": [
+      "Mathematical computations",
+      "Data processing",
+      "Parallel algorithms"
+    ],
     "tags": [
       "concurrency",
       "parallel",

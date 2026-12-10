@@ -4,11 +4,30 @@
     "name": "Calldata Storage Pattern",
     "category": "Storage",
     "description": "Store data in calldata instead of contract storage. Use events/calldata for historical data retrieval.",
-    "when_to_use": "Write-once data, historical logs, gas optimization",
-    "benefits": "Cheapest on-chain storage (16 gas/byte), permanent via archive nodes",
-    "drawbacks": "Not queryable from contracts, requires indexer, historical only",
-    "use_cases": "Order books, historical records, audit trails",
     "complexity": "Low",
+    "when_to_use": [
+      "Write-once data, historical logs, gas optimization",
+      "Write-once data",
+      "historical logs",
+      "gas optimization"
+    ],
+    "benefits": [
+      "Cheapest on-chain storage (16 gas/byte), permanent via archive nodes",
+      "Cheapest on-chain storage (16 gas/byte)",
+      "permanent via archive nodes"
+    ],
+    "drawbacks": [
+      "Not queryable from contracts, requires indexer, historical only",
+      "Not queryable from contracts",
+      "requires indexer",
+      "historical only"
+    ],
+    "use_cases": [
+      "Order books, historical records, audit trails",
+      "Order books",
+      "historical records",
+      "audit trails"
+    ],
     "tags": [
       "storage",
       "calldata",

@@ -4,11 +4,29 @@
     "name": "Tool Use Pattern",
     "category": "AI/ML",
     "description": "Enables AI agents to use external tools and APIs to extend capabilities",
-    "when_to_use": "Need external data\nCalculations required\nAPI integrations",
-    "benefits": "Extended capabilities\nReal-time data\nSpecialized functions\nAccurate computations",
-    "drawbacks": "Tool reliability dependency\nSecurity concerns\nComplexity",
-    "use_cases": "Code execution\nAPI calls\nData analysis\nWeb search",
     "complexity": "Medium",
+    "when_to_use": [
+      "Need external data",
+      "Calculations required",
+      "API integrations"
+    ],
+    "benefits": [
+      "Extended capabilities",
+      "Real-time data",
+      "Specialized functions",
+      "Accurate computations"
+    ],
+    "drawbacks": [
+      "Tool reliability dependency",
+      "Security concerns",
+      "Complexity"
+    ],
+    "use_cases": [
+      "Code execution",
+      "API calls",
+      "Data analysis",
+      "Web search"
+    ],
     "tags": [
       "tools",
       "apis",

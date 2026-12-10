@@ -4,11 +4,28 @@
     "name": "Query Object",
     "category": "Enterprise",
     "description": "Object that represents database query in an object-oriented way",
-    "when_to_use": "Complex queries\nDynamic queries\nQuery reuse",
-    "benefits": "Query reuse\nType safety\nDynamic building\nTestability",
-    "drawbacks": "Complex implementation\nLearning curve\nPerformance overhead",
-    "use_cases": "Complex searches\nDynamic filters\nQuery builders",
     "complexity": "Medium",
+    "when_to_use": [
+      "Complex queries",
+      "Dynamic queries",
+      "Query reuse"
+    ],
+    "benefits": [
+      "Query reuse",
+      "Type safety",
+      "Dynamic building",
+      "Testability"
+    ],
+    "drawbacks": [
+      "Complex implementation",
+      "Learning curve",
+      "Performance overhead"
+    ],
+    "use_cases": [
+      "Complex searches",
+      "Dynamic filters",
+      "Query builders"
+    ],
     "tags": [
       "enterprise",
       "query",

@@ -4,11 +4,27 @@
     "name": "Lazy Initialization",
     "category": "Performance",
     "description": "Delays initialization of expensive resources until they are actually needed",
-    "when_to_use": "Expensive object creation\nMemory optimization\nStartup performance",
-    "benefits": "Faster startup\nMemory savings\nResource efficiency",
-    "drawbacks": "First-access delay\nThread safety complexity\nUnpredictable latency",
-    "use_cases": "Database connections\nLarge objects\nExpensive computations",
     "complexity": "Medium",
+    "when_to_use": [
+      "Expensive object creation",
+      "Memory optimization",
+      "Startup performance"
+    ],
+    "benefits": [
+      "Faster startup",
+      "Memory savings",
+      "Resource efficiency"
+    ],
+    "drawbacks": [
+      "First-access delay",
+      "Thread safety complexity",
+      "Unpredictable latency"
+    ],
+    "use_cases": [
+      "Database connections",
+      "Large objects",
+      "Expensive computations"
+    ],
     "tags": [
       "performance",
       "lazy",

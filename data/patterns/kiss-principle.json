@@ -1,0 +1,61 @@
+[
+  {
+    "id": "kiss-principle",
+    "name": "KISS (Keep It Simple, Stupid)",
+    "category": "Development Principles",
+    "description": "Prioritize simplicity in code design. Write straightforward code that does one thing well. Avoid over-engineering and unnecessary complexity. Simple solutions are easier to understand, test, and maintain.",
+    "complexity": "Low",
+    "when_to_use": [
+      "Multiple solutions exist for a problem",
+      "Code becomes hard to understand",
+      "Debugging takes too long",
+      "New team members struggle with codebase",
+      "Performance requirements are not extreme"
+    ],
+    "benefits": [
+      "Easier to understand and maintain",
+      "Faster development and debugging",
+      "Reduced bug likelihood",
+      "Better team productivity",
+      "Easier testing and verification"
+    ],
+    "drawbacks": [
+      "May not scale well for complex requirements",
+      "Can lead to repeated code (balance with DRY)",
+      "Subjective interpretation of 'simple'",
+      "May require refactoring when requirements grow"
+    ],
+    "use_cases": [
+      "API endpoint design",
+      "Data structure selection",
+      "Algorithm choice",
+      "Configuration management",
+      "Error handling strategies"
+    ],
+    "tags": [
+      "principle",
+      "simplicity",
+      "maintainability",
+      "readability",
+      "productivity"
+    ],
+    "examples": {
+      "typescript": {
+        "description": "KISS principle: Simple user authentication",
+        "code": "// OVER-COMPLEX: Unnecessary abstraction layers\nclass AuthenticationService {\n  constructor(private validator: InputValidator, private hasher: PasswordHasher, private tokenizer: TokenGenerator) {}\n  \n  async authenticate(credentials: Credentials): Promise<AuthResult> {\n    const validation = await this.validator.validate(credentials);\n    if (!validation.isValid) return { success: false, errors: validation.errors };\n    \n    const user = await this.findUser(credentials.username);\n    if (!user) return { success: false, errors: ['User not found'] };\n    \n    const hashValid = await this.hasher.verify(credentials.password, user.passwordHash);\n    if (!hashValid) return { success: false, errors: ['Invalid password'] };\n    \n    const token = await this.tokenizer.generate(user.id);\n    return { success: true, token, user };\n  }\n}\n\n// SIMPLE: Direct and clear\nconst authenticateUser = async (username: string, password: string) => {\n  const user = await db.users.findOne({ username });\n  if (!user) {\n    return { success: false, error: 'User not found' };\n  }\n  \n  const isValidPassword = await bcrypt.compare(password, user.passwordHash);\n  if (!isValidPassword) {\n    return { success: false, error: 'Invalid password' };\n  }\n  \n  const token = jwt.sign({ userId: user.id }, process.env.JWT_SECRET);\n  return { success: true, token, user: { id: user.id, username: user.username } };\n};"
+      },
+      "python": {
+        "description": "KISS principle: Simple file processing",
+        "code": "# OVER-COMPLEX: Abstract factory for file readers\nclass FileReaderFactory:\n    @staticmethod\n    def create_reader(file_type):\n        if file_type == 'json':\n            return JSONFileReader()\n        elif file_type == 'csv':\n            return CSVFileReader()\n        elif file_type == 'xml':\n            return XMLFileReader()\n        else:\n            raise ValueError(f\"Unsupported file type: {file_type}\")\n\n# Usage requires factory knowledge\nfactory = FileReaderFactory()\nreader = factory.create_reader('json')\ndata = reader.read('config.json')\n\n# SIMPLE: Direct file reading\ndef read_config(file_path):\n    \"\"\"Read configuration from JSON file\"\"\"\n    with open(file_path, 'r') as f:\n        return json.load(f)\n\n# Usage is straightforward\nconfig = read_config('config.json')"
+      },
+      "go": {
+        "description": "KISS principle: Simple HTTP handler",
+        "code": "// OVER-COMPLEX: Multiple layers of abstraction\ntype RequestHandler struct {\n    validator Validator\n    processor RequestProcessor\n    responder ResponseBuilder\n}\n\nfunc (h *RequestHandler) Handle(w http.ResponseWriter, r *http.Request) {\n    if err := h.validator.Validate(r); err != nil {\n        h.responder.Error(w, err)\n        return\n    }\n    \n    result, err := h.processor.Process(r)\n    if err != nil {\n        h.responder.Error(w, err)\n        return\n    }\n    \n    h.responder.Success(w, result)\n}\n\n// SIMPLE: Direct handler\nfunction handleUser(w http.ResponseWriter, r *http.Request) {\n    var user User\n    if err := json.NewDecoder(r.Body).Decode(&user); err != nil {\n        http.Error(w, \"Invalid JSON\", http.StatusBadRequest)\n        return\n    }\n    \n    if user.Name == \"\" || user.Email == \"\" {\n        http.Error(w, \"Name and email required\", http.StatusBadRequest)\n        return\n    }\n    \n    // Save user to database\n    userID, err := saveUser(user)\n    if err != nil {\n        http.Error(w, \"Failed to save user\", http.StatusInternalServerError)\n        return\n    }\n    \n    w.Header().Set(\"Content-Type\", \"application/json\")\n    json.NewEncoder(w).Encode(map[string]interface{}{\n        \"success\": true,\n        \"user_id\": userID,\n    })\n}"
+      },
+      "rust": {
+        "description": "KISS principle: Simple configuration loading",
+        "code": "// OVER-COMPLEX: Generic configuration loader with traits\ntrait ConfigLoader<T> {\n    fn load(&self, path: &Path) -> Result<T, ConfigError>;\n    fn validate(&self, config: &T) -> Result<(), ConfigError>;\n    fn merge(&self, base: T, override_: T) -> T;\n}\n\nstruct JsonConfigLoader;\nimpl ConfigLoader<AppConfig> for JsonConfigLoader {\n    // Complex implementation...\n}\n\n// Usage requires knowledge of loader types\nlet loader = JsonConfigLoader;\nlet config = loader.load(\"config.json\")?;\nloader.validate(&config)?;\n\n// SIMPLE: Direct JSON loading\nfn load_config(path: &str) -> Result<AppConfig, Box<dyn std::error::Error>> {\n    let content = std::fs::read_to_string(path)?;\n    let config: AppConfig = serde_json::from_str(&content)?;\n    Ok(config)\n}\n\n// Usage is straightforward\nlet config = load_config(\"config.json\")?;"
+      }
+    }
+  }
+]

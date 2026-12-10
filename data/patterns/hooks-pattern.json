@@ -4,11 +4,19 @@
     "name": "Hooks Pattern",
     "category": "UI Architecture",
     "description": "Functions that let you use state and other React features in functional components",
-    "when_to_use": "Functional components, state management, side effects, component lifecycle",
-    "benefits": "Code reuse, cleaner functional components, better performance, easier testing",
-    "drawbacks": "Rules of hooks complexity, potential for misuse, learning curve",
-    "use_cases": "State management, data fetching, subscriptions, animations, form handling",
     "complexity": "Low to Medium",
+    "when_to_use": [
+      "Functional components, state management, side effects, component lifecycle"
+    ],
+    "benefits": [
+      "Code reuse, cleaner functional components, better performance, easier testing"
+    ],
+    "drawbacks": [
+      "Rules of hooks complexity, potential for misuse, learning curve"
+    ],
+    "use_cases": [
+      "State management, data fetching, subscriptions, animations, form handling"
+    ],
     "tags": [
       "react",
       "hooks",

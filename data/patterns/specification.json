@@ -4,11 +4,28 @@
     "name": "Specification Pattern",
     "category": "Domain-Driven Design",
     "description": "Encapsulates business rules that can be combined and reused",
-    "when_to_use": "Complex business rules\nRule combination\nValidation",
-    "benefits": "Rule reuse\nCombinability\nTestability\nDomain clarity",
-    "drawbacks": "Object proliferation\nComplex composition\nPerformance overhead",
-    "use_cases": "Business rule validation\nQuery filtering\nRule composition",
     "complexity": "Medium",
+    "when_to_use": [
+      "Complex business rules",
+      "Rule combination",
+      "Validation"
+    ],
+    "benefits": [
+      "Rule reuse",
+      "Combinability",
+      "Testability",
+      "Domain clarity"
+    ],
+    "drawbacks": [
+      "Object proliferation",
+      "Complex composition",
+      "Performance overhead"
+    ],
+    "use_cases": [
+      "Business rule validation",
+      "Query filtering",
+      "Rule composition"
+    ],
     "tags": [
       "ddd",
       "tactical",

@@ -4,11 +4,28 @@
     "name": "Service Mesh",
     "category": "Microservices",
     "description": "Infrastructure layer for handling service-to-service communication",
-    "when_to_use": "Complex service communication\nSecurity requirements\nObservability",
-    "benefits": "Traffic management\nSecurity\nObservability\nPolicy enforcement",
-    "drawbacks": "Complexity\nPerformance overhead\nLearning curve",
-    "use_cases": "Large microservice deployments\nSecurity compliance\nTraffic control",
     "complexity": "High",
+    "when_to_use": [
+      "Complex service communication",
+      "Security requirements",
+      "Observability"
+    ],
+    "benefits": [
+      "Traffic management",
+      "Security",
+      "Observability",
+      "Policy enforcement"
+    ],
+    "drawbacks": [
+      "Complexity",
+      "Performance overhead",
+      "Learning curve"
+    ],
+    "use_cases": [
+      "Large microservice deployments",
+      "Security compliance",
+      "Traffic control"
+    ],
     "tags": [
       "microservices",
       "infrastructure",

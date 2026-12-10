@@ -4,11 +4,33 @@
     "name": "Correlation Analysis for Big Data",
     "category": "Big Data Analysis",
     "description": "Analyzes relationships between variables in large datasets to identify patterns, dependencies, and predictive relationships",
-    "when_to_use": "Feature selection\nRisk assessment\nPortfolio analysis\nCausal inference studies\nPredictive modeling",
-    "benefits": "Identifies variable relationships\nSupports feature engineering\nHelps understand data structure\nFoundation for causal analysis",
-    "drawbacks": "Correlation ≠ causation\nSensitive to outliers\nMay miss nonlinear relationships\nRequires careful interpretation",
-    "use_cases": "Financial market analysis\nHealthcare outcome prediction\nClimate pattern analysis\nCustomer behavior modeling\nSupply chain optimization",
     "complexity": "Medium",
+    "when_to_use": [
+      "Feature selection",
+      "Risk assessment",
+      "Portfolio analysis",
+      "Causal inference studies",
+      "Predictive modeling"
+    ],
+    "benefits": [
+      "Identifies variable relationships",
+      "Supports feature engineering",
+      "Helps understand data structure",
+      "Foundation for causal analysis"
+    ],
+    "drawbacks": [
+      "Correlation ≠ causation",
+      "Sensitive to outliers",
+      "May miss nonlinear relationships",
+      "Requires careful interpretation"
+    ],
+    "use_cases": [
+      "Financial market analysis",
+      "Healthcare outcome prediction",
+      "Climate pattern analysis",
+      "Customer behavior modeling",
+      "Supply chain optimization"
+    ],
     "tags": [
       "big-data",
       "correlation",

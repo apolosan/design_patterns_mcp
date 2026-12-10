@@ -4,11 +4,29 @@
     "name": "Interest Rate Model",
     "category": "DeFi Lending",
     "description": "Dynamic rates based on utilization with kink mechanism",
-    "when_to_use": "All lending protocols, borrow/supply rate calculation",
-    "benefits": "Market-driven, incentivizes balance, automatic adjustment",
-    "drawbacks": "Can spike during high demand, complex parameters",
-    "use_cases": "Aave rates, Compound rates, optimal utilization",
     "complexity": "Medium",
+    "when_to_use": [
+      "All lending protocols, borrow/supply rate calculation",
+      "All lending protocols",
+      "borrow/supply rate calculation"
+    ],
+    "benefits": [
+      "Market-driven, incentivizes balance, automatic adjustment",
+      "Market-driven",
+      "incentivizes balance",
+      "automatic adjustment"
+    ],
+    "drawbacks": [
+      "Can spike during high demand, complex parameters",
+      "Can spike during high demand",
+      "complex parameters"
+    ],
+    "use_cases": [
+      "Aave rates, Compound rates, optimal utilization",
+      "Aave rates",
+      "Compound rates",
+      "optimal utilization"
+    ],
     "tags": [
       "defi",
       "lending",

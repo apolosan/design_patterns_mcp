@@ -1,0 +1,51 @@
+[
+  {
+    "id": "grammar",
+    "name": "Grammar",
+    "category": "AI/ML",
+    "complexity": "Medium",
+    "description": "Constrains generation to a formal grammar (JSON schema, regular expression, SQL subset) so each token is limited to what the grammar allows, producing output that downstream code can parse without validation retries.",
+    "when_to_use": [
+      "LLM output feeds a parser, API or database",
+      "The format can be described as a context-free grammar or schema",
+      "Prompt instructions like \"answer in JSON\" fail too often"
+    ],
+    "benefits": [
+      "Syntactically valid output by construction",
+      "Removes parse-and-retry loops",
+      "Supported natively by many inference frameworks and providers"
+    ],
+    "drawbacks": [
+      "Grammar support varies by provider or runtime",
+      "Valid syntax does not guarantee correct content",
+      "Complex grammars can slow decoding"
+    ],
+    "use_cases": [
+      "Structured JSON extraction",
+      "SQL or DSL generation",
+      "Function-call arguments"
+    ],
+    "tags": [
+      "llm",
+      "structured-output",
+      "grammar",
+      "json",
+      "decoding"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 2, Pattern 2: Grammar",
+    "relationships": [
+      {
+        "targetPatternId": "logits-masking",
+        "type": "extends",
+        "strength": 0.7,
+        "description": "Grammar applies logits masking automatically from a grammar definition"
+      },
+      {
+        "targetPatternId": "code-execution",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Generated DSL or SQL is safer when syntactically constrained"
+      }
+    ]
+  }
+]

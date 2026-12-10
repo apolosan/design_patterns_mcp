@@ -4,11 +4,27 @@
     "name": "Bulkhead (Microservices)",
     "category": "Microservices",
     "description": "Isolates resources to prevent total system failure",
-    "when_to_use": "Resource isolation\nFault containment\nPerformance isolation",
-    "benefits": "Fault isolation\nResource protection\nPerformance isolation",
-    "drawbacks": "Resource overhead\nComplexity\nManagement burden",
-    "use_cases": "Thread pools\nConnection pools\nService isolation",
     "complexity": "Medium",
+    "when_to_use": [
+      "Resource isolation",
+      "Fault containment",
+      "Performance isolation"
+    ],
+    "benefits": [
+      "Fault isolation",
+      "Resource protection",
+      "Performance isolation"
+    ],
+    "drawbacks": [
+      "Resource overhead",
+      "Complexity",
+      "Management burden"
+    ],
+    "use_cases": [
+      "Thread pools",
+      "Connection pools",
+      "Service isolation"
+    ],
     "tags": [
       "microservices",
       "resilience",

@@ -4,11 +4,30 @@
     "name": "Social Recovery Pattern",
     "category": "Account Abstraction",
     "description": "M-of-N guardians can recover account instead of seed phrases. User-friendly backup.",
-    "when_to_use": "Wallet recovery, seed phrase alternatives, user-friendly security",
-    "benefits": "No seed phrases needed, user-friendly, distributed trust",
-    "drawbacks": "Guardian selection critical, social engineering risk",
-    "use_cases": "Smart wallets, account recovery, guardian-based backup",
     "complexity": "High",
+    "when_to_use": [
+      "Wallet recovery, seed phrase alternatives, user-friendly security",
+      "Wallet recovery",
+      "seed phrase alternatives",
+      "user-friendly security"
+    ],
+    "benefits": [
+      "No seed phrases needed, user-friendly, distributed trust",
+      "No seed phrases needed",
+      "user-friendly",
+      "distributed trust"
+    ],
+    "drawbacks": [
+      "Guardian selection critical, social engineering risk",
+      "Guardian selection critical",
+      "social engineering risk"
+    ],
+    "use_cases": [
+      "Smart wallets, account recovery, guardian-based backup",
+      "Smart wallets",
+      "account recovery",
+      "guardian-based backup"
+    ],
     "tags": [
       "account-abstraction",
       "social-recovery",

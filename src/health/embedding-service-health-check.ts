@@ -51,10 +51,15 @@ export class EmbeddingServiceHealthCheck implements HealthCheck {
       // Get strategy info for additional details
       const strategyInfo = this.embeddingAdapter.getStrategyInfo();
 
+      // 'simple-hash' é o fallback sem modelo: a busca continua, mas só com ranking lexical/fuzzy.
+      const usingFallback = strategyInfo?.name === 'simple-hash';
+
       return {
         name: this.name,
-        status: HealthStatus.HEALTHY,
-        message: `Embedding service healthy - using ${strategyInfo?.name ?? 'unknown'} strategy`,
+        status: usingFallback ? HealthStatus.DEGRADED : HealthStatus.HEALTHY,
+        message: usingFallback
+          ? 'Semantic search degraded: embedding model unavailable, using lexical fallback (simple-hash)'
+          : `Embedding service healthy - using ${strategyInfo?.name ?? 'unknown'} strategy`,
         timestamp: new Date().toISOString(),
         duration: Date.now() - startTime,
         details: {
@@ -64,7 +69,7 @@ export class EmbeddingServiceHealthCheck implements HealthCheck {
           embeddingLength: testEmbedding.length,
           circuitBreakerStats: this.embeddingAdapter.getCircuitBreakerStats()
         },
-        severity: HealthCheckSeverity.HIGH,
+        severity: usingFallback ? HealthCheckSeverity.MEDIUM : HealthCheckSeverity.HIGH,
         tags: this.tags
       };
     } catch (error) {

@@ -4,11 +4,27 @@
     "name": "Device Registry Pattern",
     "category": "IoT",
     "description": "Maintains inventory of all devices with their metadata and capabilities",
-    "when_to_use": "Device management\nAsset tracking\nConfiguration management",
-    "benefits": "Centralized inventory\nDevice discovery\nMetadata management",
-    "drawbacks": "Registry maintenance\nSynchronization\nScale challenges",
-    "use_cases": "Fleet management\nAsset tracking\nDevice provisioning",
     "complexity": "Medium",
+    "when_to_use": [
+      "Device management",
+      "Asset tracking",
+      "Configuration management"
+    ],
+    "benefits": [
+      "Centralized inventory",
+      "Device discovery",
+      "Metadata management"
+    ],
+    "drawbacks": [
+      "Registry maintenance",
+      "Synchronization",
+      "Scale challenges"
+    ],
+    "use_cases": [
+      "Fleet management",
+      "Asset tracking",
+      "Device provisioning"
+    ],
     "tags": [
       "iot",
       "registry",

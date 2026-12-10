@@ -4,11 +4,31 @@
     "name": "Fallback Pattern",
     "category": "Resilience",
     "description": "Provides alternative behavior when primary operation fails, enabling graceful degradation",
-    "when_to_use": "Non-critical functionalities\nCacheable data\nGraceful degradation\nAlternative service routing",
-    "benefits": "Graceful degradation\nUser experience preservation\nFlexibility in failure handling\nCaching integration",
-    "drawbacks": "Fallback quality maintenance\nStale data risk\nComplexity in fallback logic\nDebugging difficulty",
-    "use_cases": "Cached data fallback\nDefault values\nAlternative service routing\nDegraded feature modes",
     "complexity": "Low",
+    "when_to_use": [
+      "Non-critical functionalities",
+      "Cacheable data",
+      "Graceful degradation",
+      "Alternative service routing"
+    ],
+    "benefits": [
+      "Graceful degradation",
+      "User experience preservation",
+      "Flexibility in failure handling",
+      "Caching integration"
+    ],
+    "drawbacks": [
+      "Fallback quality maintenance",
+      "Stale data risk",
+      "Complexity in fallback logic",
+      "Debugging difficulty"
+    ],
+    "use_cases": [
+      "Cached data fallback",
+      "Default values",
+      "Alternative service routing",
+      "Degraded feature modes"
+    ],
     "tags": [
       "resilience",
       "fallback",

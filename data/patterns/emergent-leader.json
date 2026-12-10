@@ -4,11 +4,19 @@
     "name": "Emergent Leader",
     "category": "Distributed Systems",
     "description": "A pattern where leadership emerges naturally from peer interactions rather than being assigned",
-    "when_to_use": "Peer-to-peer systems, decentralized coordination, fault-tolerant systems",
-    "benefits": "No single point of failure, automatic failover, decentralized control",
-    "drawbacks": "Potential for conflicts, slower decision making, complex implementation",
-    "use_cases": "Blockchain networks, peer-to-peer file sharing, distributed databases",
     "complexity": "High",
+    "when_to_use": [
+      "Peer-to-peer systems, decentralized coordination, fault-tolerant systems"
+    ],
+    "benefits": [
+      "No single point of failure, automatic failover, decentralized control"
+    ],
+    "drawbacks": [
+      "Potential for conflicts, slower decision making, complex implementation"
+    ],
+    "use_cases": [
+      "Blockchain networks, peer-to-peer file sharing, distributed databases"
+    ],
     "tags": [
       "distributed-systems",
       "leadership",

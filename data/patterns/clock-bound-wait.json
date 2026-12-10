@@ -4,11 +4,19 @@
     "name": "Clock-Bound Wait",
     "category": "Distributed Systems",
     "description": "A pattern for handling timeouts and delays in distributed systems using time-based conditions",
-    "when_to_use": "Timeout handling, retry logic, circuit breakers, deadline management",
-    "benefits": "Predictable behavior, prevents indefinite waiting, resource management",
-    "drawbacks": "Clock synchronization issues, potential for premature timeouts",
-    "use_cases": "Network timeouts, database query timeouts, service call timeouts",
     "complexity": "Low",
+    "when_to_use": [
+      "Timeout handling, retry logic, circuit breakers, deadline management"
+    ],
+    "benefits": [
+      "Predictable behavior, prevents indefinite waiting, resource management"
+    ],
+    "drawbacks": [
+      "Clock synchronization issues, potential for premature timeouts"
+    ],
+    "use_cases": [
+      "Network timeouts, database query timeouts, service call timeouts"
+    ],
     "tags": [
       "distributed-systems",
       "timeouts",

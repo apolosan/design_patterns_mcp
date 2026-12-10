@@ -4,11 +4,31 @@
     "name": "Command and Control Pattern",
     "category": "Edge Computing",
     "description": "Implements reliable delivery of commands to IoT devices with retry and acknowledgment",
-    "when_to_use": "Remote device management\nFirmware updates\nDevice configuration\nActivation/deactivation",
-    "benefits": "Reliable delivery\nConfirmation\nOffline queuing\nAudit trail",
-    "drawbacks": "Queue management\nLatency\nResource usage\nComplex state machine",
-    "use_cases": "Remote device management\nFirmware updates\nDevice configuration\nActivation/deactivation",
     "complexity": "Medium",
+    "when_to_use": [
+      "Remote device management",
+      "Firmware updates",
+      "Device configuration",
+      "Activation/deactivation"
+    ],
+    "benefits": [
+      "Reliable delivery",
+      "Confirmation",
+      "Offline queuing",
+      "Audit trail"
+    ],
+    "drawbacks": [
+      "Queue management",
+      "Latency",
+      "Resource usage",
+      "Complex state machine"
+    ],
+    "use_cases": [
+      "Remote device management",
+      "Firmware updates",
+      "Device configuration",
+      "Activation/deactivation"
+    ],
     "tags": [
       "iot",
       "command",

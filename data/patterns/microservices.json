@@ -4,11 +4,28 @@
     "name": "Microservices Architecture",
     "category": "Architectural",
     "description": "Decomposes application into small, independently deployable services",
-    "when_to_use": "Large teams\nIndependent deployments\nTechnology diversity",
-    "benefits": "Technology freedom\nIndependent scaling\nTeam autonomy\nFault isolation",
-    "drawbacks": "Distributed complexity\nNetwork overhead\nData consistency",
-    "use_cases": "Large-scale applications\nCloud-native systems\nDevOps environments",
     "complexity": "High",
+    "when_to_use": [
+      "Large teams",
+      "Independent deployments",
+      "Technology diversity"
+    ],
+    "benefits": [
+      "Technology freedom",
+      "Independent scaling",
+      "Team autonomy",
+      "Fault isolation"
+    ],
+    "drawbacks": [
+      "Distributed complexity",
+      "Network overhead",
+      "Data consistency"
+    ],
+    "use_cases": [
+      "Large-scale applications",
+      "Cloud-native systems",
+      "DevOps environments"
+    ],
     "tags": [
       "distributed",
       "services",

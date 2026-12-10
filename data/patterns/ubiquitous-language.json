@@ -4,11 +4,28 @@
     "name": "Ubiquitous Language",
     "category": "Domain-Driven Design",
     "description": "Common language shared by domain experts and developers within bounded context",
-    "when_to_use": "Domain modeling\nTeam communication\nKnowledge sharing",
-    "benefits": "Clear communication\nShared understanding\nAccurate modeling\nReduced ambiguity",
-    "drawbacks": "Establishment effort\nMaintenance overhead\nCultural resistance",
-    "use_cases": "Domain modeling\nDocumentation\nCode naming",
     "complexity": "Medium",
+    "when_to_use": [
+      "Domain modeling",
+      "Team communication",
+      "Knowledge sharing"
+    ],
+    "benefits": [
+      "Clear communication",
+      "Shared understanding",
+      "Accurate modeling",
+      "Reduced ambiguity"
+    ],
+    "drawbacks": [
+      "Establishment effort",
+      "Maintenance overhead",
+      "Cultural resistance"
+    ],
+    "use_cases": [
+      "Domain modeling",
+      "Documentation",
+      "Code naming"
+    ],
     "tags": [
       "ddd",
       "strategic",

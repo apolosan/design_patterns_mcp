@@ -4,11 +4,31 @@
     "name": "On-Chain AI Inference (zkML/opML)",
     "category": "AI & Blockchain",
     "description": "Verifiable AI execution on-chain using zero-knowledge or optimistic machine learning.",
-    "when_to_use": "Trustless AI, verifiable computation, autonomous agents",
-    "benefits": "Trustless AI execution, verifiable, decentralized intelligence",
-    "drawbacks": "Computational limits, high costs, early tech",
-    "use_cases": "zkML (Modulus Labs), opML, verifiable AI agents",
     "complexity": "Very High",
+    "when_to_use": [
+      "Trustless AI, verifiable computation, autonomous agents",
+      "Trustless AI",
+      "verifiable computation",
+      "autonomous agents"
+    ],
+    "benefits": [
+      "Trustless AI execution, verifiable, decentralized intelligence",
+      "Trustless AI execution",
+      "verifiable",
+      "decentralized intelligence"
+    ],
+    "drawbacks": [
+      "Computational limits, high costs, early tech",
+      "Computational limits",
+      "high costs",
+      "early tech"
+    ],
+    "use_cases": [
+      "zkML (Modulus Labs), opML, verifiable AI agents",
+      "zkML (Modulus Labs)",
+      "opML",
+      "verifiable AI agents"
+    ],
     "tags": [
       "ai",
       "zkml",

@@ -1,0 +1,43 @@
+[
+  {
+    "id": "normalizer",
+    "name": "Normalizer",
+    "category": "Data Engineering",
+    "description": "Transforms records that arrive in different formats, units or schemas into one canonical representation before downstream processing.",
+    "complexity": "Low",
+    "when_to_use": [
+      "Multiple sources describe the same entity differently",
+      "Downstream consumers need one schema",
+      "Cleaning data before joins or aggregation"
+    ],
+    "benefits": [
+      "One canonical format for consumers",
+      "Isolates source quirks in one place",
+      "Simplifies downstream logic"
+    ],
+    "drawbacks": [
+      "Mapping rules need maintenance",
+      "Lossy if the canonical model is too narrow",
+      "Adds a processing stage"
+    ],
+    "use_cases": [
+      "Unifying vendor feeds",
+      "Standardising timestamps and units",
+      "Integration hubs"
+    ],
+    "tags": [
+      "normalization",
+      "canonical-model",
+      "integration",
+      "etl"
+    ],
+    "relationships": [
+      {
+        "targetPatternId": "metadata-enhancer",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Enrichment runs on normalised records"
+      }
+    ]
+  }
+]

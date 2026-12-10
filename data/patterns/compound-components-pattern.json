@@ -4,11 +4,35 @@
     "name": "Compound Components Pattern",
     "category": "React Components",
     "description": "Components that work together to form a complete UI, sharing implicit state.",
-    "when_to_use": "Component libraries, complex UI controls, flexible APIs, reusable components",
-    "benefits": "Flexible API, separation of concerns, implicit state sharing, composable",
-    "drawbacks": "More complex implementation, requires Context",
-    "use_cases": "Tabs, accordions, dropdowns, menus, select components, modals",
     "complexity": "Medium",
+    "when_to_use": [
+      "Component libraries, complex UI controls, flexible APIs, reusable components",
+      "Component libraries",
+      "complex UI controls",
+      "flexible APIs",
+      "reusable components"
+    ],
+    "benefits": [
+      "Flexible API, separation of concerns, implicit state sharing, composable",
+      "Flexible API",
+      "separation of concerns",
+      "implicit state sharing",
+      "composable"
+    ],
+    "drawbacks": [
+      "More complex implementation, requires Context",
+      "More complex implementation",
+      "requires Context"
+    ],
+    "use_cases": [
+      "Tabs, accordions, dropdowns, menus, select components, modals",
+      "Tabs",
+      "accordions",
+      "dropdowns",
+      "menus",
+      "select components",
+      "modals"
+    ],
     "tags": [
       "react",
       "compound-components",

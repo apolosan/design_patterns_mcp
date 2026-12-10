@@ -4,11 +4,28 @@
     "name": "Actor Model",
     "category": "Concurrency",
     "description": "Concurrent computation based on isolated actors communicating via messages",
-    "when_to_use": "Distributed systems\nFault tolerance\nScalable concurrency",
-    "benefits": "Isolation\nFault tolerance\nScalability\nNo shared state",
-    "drawbacks": "Learning curve\nMessage overhead\nComplex debugging",
-    "use_cases": "Distributed systems\nReal-time systems\nIoT applications",
     "complexity": "High",
+    "when_to_use": [
+      "Distributed systems",
+      "Fault tolerance",
+      "Scalable concurrency"
+    ],
+    "benefits": [
+      "Isolation",
+      "Fault tolerance",
+      "Scalability",
+      "No shared state"
+    ],
+    "drawbacks": [
+      "Learning curve",
+      "Message overhead",
+      "Complex debugging"
+    ],
+    "use_cases": [
+      "Distributed systems",
+      "Real-time systems",
+      "IoT applications"
+    ],
     "tags": [
       "concurrency",
       "actors",

@@ -4,11 +4,27 @@
     "name": "ERC-721A (Azuki)",
     "category": "NFT",
     "description": "Gas-optimized ERC-721 for batch minting",
-    "when_to_use": "NFT collections with batch minting, gas optimization",
-    "benefits": "87% gas savings on batch mint, sequential IDs",
-    "drawbacks": "More complex, slight overhead on transfers",
-    "use_cases": "10k PFP collections, batch mint optimization",
     "complexity": "Medium",
+    "when_to_use": [
+      "NFT collections with batch minting, gas optimization",
+      "NFT collections with batch minting",
+      "gas optimization"
+    ],
+    "benefits": [
+      "87% gas savings on batch mint, sequential IDs",
+      "87% gas savings on batch mint",
+      "sequential IDs"
+    ],
+    "drawbacks": [
+      "More complex, slight overhead on transfers",
+      "More complex",
+      "slight overhead on transfers"
+    ],
+    "use_cases": [
+      "10k PFP collections, batch mint optimization",
+      "10k PFP collections",
+      "batch mint optimization"
+    ],
     "tags": [
       "nft",
       "erc721a",

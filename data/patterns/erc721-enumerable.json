@@ -4,11 +4,29 @@
     "name": "ERC-721 Enumerable",
     "category": "NFT",
     "description": "Full on-chain enumeration of tokens",
-    "when_to_use": "Portfolio displays, marketplace listings, on-chain queries",
-    "benefits": "Full enumeration capability, query all tokens",
-    "drawbacks": "Significantly higher gas (+30-50%), storage overhead",
-    "use_cases": "Token galleries, ownership tracking, full enumeration",
     "complexity": "Medium",
+    "when_to_use": [
+      "Portfolio displays, marketplace listings, on-chain queries",
+      "Portfolio displays",
+      "marketplace listings",
+      "on-chain queries"
+    ],
+    "benefits": [
+      "Full enumeration capability, query all tokens",
+      "Full enumeration capability",
+      "query all tokens"
+    ],
+    "drawbacks": [
+      "Significantly higher gas (+30-50%), storage overhead",
+      "Significantly higher gas (+30-50%)",
+      "storage overhead"
+    ],
+    "use_cases": [
+      "Token galleries, ownership tracking, full enumeration",
+      "Token galleries",
+      "ownership tracking",
+      "full enumeration"
+    ],
     "tags": [
       "nft",
       "erc721",

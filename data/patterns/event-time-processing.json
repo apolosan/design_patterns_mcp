@@ -4,11 +4,31 @@
     "name": "Event Time Processing Pattern",
     "category": "Stream Processing",
     "description": "Processes events based on when they occurred rather than when they were received",
-    "when_to_use": "Real-time analytics\nFinancial event systems\nOrder-sensitive processing\nDistributed systems with out-of-order events",
-    "benefits": "Correct ordering\nTemporal accuracy\nOut-of-order handling\nAudit compliance",
-    "drawbacks": "Watermark complexity\nLate event handling\nBuffer requirements\nLatency vs correctness trade-off",
-    "use_cases": "Financial transactions\nIoT sensor data\nClickstream analysis\nAudit logging",
     "complexity": "High",
+    "when_to_use": [
+      "Real-time analytics",
+      "Financial event systems",
+      "Order-sensitive processing",
+      "Distributed systems with out-of-order events"
+    ],
+    "benefits": [
+      "Correct ordering",
+      "Temporal accuracy",
+      "Out-of-order handling",
+      "Audit compliance"
+    ],
+    "drawbacks": [
+      "Watermark complexity",
+      "Late event handling",
+      "Buffer requirements",
+      "Latency vs correctness trade-off"
+    ],
+    "use_cases": [
+      "Financial transactions",
+      "IoT sensor data",
+      "Clickstream analysis",
+      "Audit logging"
+    ],
     "tags": [
       "stream-processing",
       "event-time",

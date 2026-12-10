@@ -4,11 +4,29 @@
     "name": "Ownable",
     "category": "Smart Contract Access Control",
     "description": "Single owner with admin privileges Problem: Need restricted access to admin functions",
-    "when_to_use": "Owner address with onlyOwner modifier",
-    "benefits": "Simple, gas-efficient, standard, wide support",
-    "drawbacks": "Single point of failure, centralization, key loss risk",
-    "use_cases": "Contract administration, upgrades, emergency functions",
     "complexity": "Low",
+    "when_to_use": [
+      "Owner address with onlyOwner modifier"
+    ],
+    "benefits": [
+      "Simple, gas-efficient, standard, wide support",
+      "Simple",
+      "gas-efficient",
+      "standard",
+      "wide support"
+    ],
+    "drawbacks": [
+      "Single point of failure, centralization, key loss risk",
+      "Single point of failure",
+      "centralization",
+      "key loss risk"
+    ],
+    "use_cases": [
+      "Contract administration, upgrades, emergency functions",
+      "Contract administration",
+      "upgrades",
+      "emergency functions"
+    ],
     "tags": [
       "access-control",
       "admin",

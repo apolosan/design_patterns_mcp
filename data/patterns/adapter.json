@@ -4,11 +4,26 @@
     "name": "Adapter",
     "category": "Structural",
     "description": "Allows incompatible interfaces to work together",
-    "when_to_use": "Legacy code integration\nThird-party library integration\nInterface mismatch",
-    "benefits": "Reuse existing code\nDecoupling\nFlexibility",
-    "drawbacks": "Code complexity\nPerformance overhead",
-    "use_cases": "API integration\nLegacy system wrapping\nData format conversion",
     "complexity": "Low",
+    "when_to_use": [
+      "Legacy code integration",
+      "Third-party library integration",
+      "Interface mismatch"
+    ],
+    "benefits": [
+      "Reuse existing code",
+      "Decoupling",
+      "Flexibility"
+    ],
+    "drawbacks": [
+      "Code complexity",
+      "Performance overhead"
+    ],
+    "use_cases": [
+      "API integration",
+      "Legacy system wrapping",
+      "Data format conversion"
+    ],
     "tags": [
       "structural",
       "wrapper",

@@ -4,11 +4,31 @@
     "name": "Flash Loan",
     "category": "DeFi Lending",
     "description": "Uncollateralized loan repaid in same transaction Problem: Need capital without upfront collateral",
-    "when_to_use": "Loan and repayment atomic, reverts if not repaid",
-    "benefits": "No capital needed, instant liquidity, atomic",
-    "drawbacks": "Same-transaction repayment, complex logic, exploit risk",
-    "use_cases": "Arbitrage, collateral swaps, liquidations, refinancing",
     "complexity": "High",
+    "when_to_use": [
+      "Loan and repayment atomic, reverts if not repaid",
+      "Loan and repayment atomic",
+      "reverts if not repaid"
+    ],
+    "benefits": [
+      "No capital needed, instant liquidity, atomic",
+      "No capital needed",
+      "instant liquidity",
+      "atomic"
+    ],
+    "drawbacks": [
+      "Same-transaction repayment, complex logic, exploit risk",
+      "Same-transaction repayment",
+      "complex logic",
+      "exploit risk"
+    ],
+    "use_cases": [
+      "Arbitrage, collateral swaps, liquidations, refinancing",
+      "Arbitrage",
+      "collateral swaps",
+      "liquidations",
+      "refinancing"
+    ],
     "tags": [
       "defi",
       "flash-loan",

@@ -4,11 +4,27 @@
     "name": "Buffer Pattern",
     "category": "Reactive",
     "description": "Collects emissions in bundles and emits them as arrays",
-    "when_to_use": "Batch processing\nPerformance optimization\nGrouping events",
-    "benefits": "Batch processing\nPerformance optimization\nEvent grouping",
-    "drawbacks": "Memory usage\nTiming complexity\nDelayed processing",
-    "use_cases": "Data analytics\nBatch operations\nEvent aggregation",
     "complexity": "Medium",
+    "when_to_use": [
+      "Batch processing",
+      "Performance optimization",
+      "Grouping events"
+    ],
+    "benefits": [
+      "Batch processing",
+      "Performance optimization",
+      "Event grouping"
+    ],
+    "drawbacks": [
+      "Memory usage",
+      "Timing complexity",
+      "Delayed processing"
+    ],
+    "use_cases": [
+      "Data analytics",
+      "Batch operations",
+      "Event aggregation"
+    ],
     "tags": [
       "reactive",
       "buffer",

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "solid-principles",
+    "name": "SOLID Principles",
+    "category": "Development Principles",
+    "description": "Five fundamental principles for object-oriented design: Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion. These guide the creation of maintainable, extensible software systems.",
+    "complexity": "High",
+    "when_to_use": [
+      "Designing class hierarchies",
+      "Planning software architecture",
+      "Refactoring legacy code",
+      "Building large-scale applications",
+      "Creating reusable components"
+    ],
+    "benefits": [
+      "Improved maintainability",
+      "Enhanced testability",
+      "Better code organization",
+      "Reduced coupling",
+      "Increased extensibility"
+    ],
+    "drawbacks": [
+      "Can lead to over-design",
+      "Requires experience to apply correctly",
+      "May increase number of classes",
+      "Learning curve for newcomers",
+      "Not always applicable to small projects"
+    ],
+    "use_cases": [
+      "Enterprise application design",
+      "Framework development",
+      "Large codebase organization",
+      "API design",
+      "Plugin system architecture"
+    ],
+    "tags": [
+      "principles",
+      "object-oriented",
+      "design",
+      "architecture",
+      "maintainability"
+    ],
+    "examples": {
+      "typescript": {
+        "description": "SOLID Principles: All five applied to a notification system",
+        "code": "// Single Responsibility: Each class has one reason to change\nclass EmailSender {\n  send(to: string, subject: string, body: string): void {\n    // Email sending logic only\n  }\n}\n\nclass UserRepository {\n  save(user: User): void {\n    // User persistence logic only\n  }\n}\n\n// Open-Closed: Open for extension, closed for modification\ninterface NotificationSender {\n  send(message: string): void;\n}\n\nclass EmailNotification implements NotificationSender {\n  send(message: string): void {\n    // Email implementation\n  }\n}\n\nclass SMSNotification implements NotificationSender {\n  send(message: string): void {\n    // SMS implementation\n  }\n}\n\n// Liskov Substitution: Subtypes are substitutable for base types\nclass Rectangle {\n  protected width: number;\n  protected height: number;\n  \n  setWidth(width: number): void {\n    this.width = width;\n  }\n  \n  setHeight(height: number): void {\n    this.height = height;\n  }\n  \n  getArea(): number {\n    return this.width * this.height;\n  }\n}\n\nclass Square extends Rectangle {\n  setWidth(width: number): void {\n    this.width = width;\n    this.height = width; // Maintain square properties\n  }\n  \n  setHeight(height: number): void {\n    this.width = height;\n    this.height = height;\n  }\n}\n\n// Interface Segregation: Clients depend only on methods they use\ninterface Readable {\n  read(): string;\n}\n\ninterface Writable {\n  write(data: string): void;\n}\n\ninterface Seekable {\n  seek(position: number): void;\n}\n\nclass File implements Readable, Writable, Seekable {\n  read(): string { /* ... */ }\n  write(data: string): void { /* ... */ }\n  seek(position: number): void { /* ... */ }\n}\n\nclass ReadOnlyFile implements Readable {\n  read(): string { /* ... */ }\n}\n\n// Dependency Inversion: Depend on abstractions, not concretions\ninterface Database {\n  save(data: any): void;\n}\n\nclass UserService {\n  constructor(private db: Database) {}\n  \n  saveUser(user: User): void {\n    this.db.save(user);\n  }\n}"
+      },
+      "python": {
+        "description": "SOLID Principles in Python",
+        "code": "# Single Responsibility Principle\nclass UserValidator:\n    def validate(self, user_data):\n        \"\"\"Only responsible for validation\"\"\"\n        if not user_data.get('name') or len(user_data['name']) < 2:\n            raise ValueError('Name must be at least 2 characters')\n        if not user_data.get('email') or '@' not in user_data['email']:\n            raise ValueError('Valid email required')\n\nclass UserRepository:\n    def save(self, user):\n        \"\"\"Only responsible for persistence\"\"\"\n        # Database save logic\n        pass\n\n# Open-Closed Principle\nclass Shape:\n    def area(self):\n        raise NotImplementedError\n\nclass Rectangle(Shape):\n    def __init__(self, width, height):\n        self.width = width\n        self.height = height\n    \n    def area(self):\n        return self.width * self.height\n\nclass Circle(Shape):\n    def __init__(self, radius):\n        self.radius = radius\n    \n    def area(self):\n        return 3.14 * self.radius * self.radius\n\n# Liskov Substitution Principle\nclass Bird:\n    def fly(self):\n        return \"Flying\"\n\nclass Sparrow(Bird):\n    def fly(self):\n        return \"Sparrow flying\"\n\nclass Ostrich(Bird):\n    def fly(self):\n        raise NotImplementedError(\"Ostriches can't fly\")\n\n# Interface Segregation Principle\nfrom abc import ABC, abstractmethod\n\nclass Workable(ABC):\n    @abstractmethod\n    def work(self):\n        pass\n\nclass Eatable(ABC):\n    @abstractmethod\n    def eat(self):\n        pass\n\nclass HumanWorker(Workable, Eatable):\n    def work(self):\n        return \"Working\"\n    \n    def eat(self):\n        return \"Eating\"\n\nclass RobotWorker(Workable):\n    def work(self):\n        return \"Working\"\n\n# Dependency Inversion Principle\nclass Database(ABC):\n    @abstractmethod\n    def save(self, data):\n        pass\n\nclass UserService:\n    def __init__(self, database: Database):\n        self.database = database\n    \n    def save_user(self, user):\n        self.database.save(user)"
+      },
+      "java": {
+        "description": "SOLID Principles in Java enterprise application",
+        "code": "// Single Responsibility Principle\npublic class UserValidator {\n    public void validate(User user) throws ValidationException {\n        // Only validation logic\n        if (user.getName() == null || user.getName().length() < 2) {\n            throw new ValidationException(\"Name too short\");\n        }\n    }\n}\n\npublic class UserRepository {\n    public void save(User user) {\n        // Only persistence logic\n        // JPA/Hibernate code here\n    }\n}\n\n// Open-Closed Principle\npublic interface PaymentProcessor {\n    void process(Payment payment);\n}\n\npublic class CreditCardProcessor implements PaymentProcessor {\n    public void process(Payment payment) {\n        // Credit card processing\n    }\n}\n\npublic class PayPalProcessor implements PaymentProcessor {\n    public void process(Payment payment) {\n        // PayPal processing\n    }\n}\n\n// Liskov Substitution Principle\npublic class Rectangle {\n    protected int width, height;\n    \n    public void setWidth(int width) { this.width = width; }\n    public void setHeight(int height) { this.height = height; }\n    public int getArea() { return width * height; }\n}\n\npublic class Square extends Rectangle {\n    @Override\n    public void setWidth(int width) {\n        this.width = width;\n        this.height = width;\n    }\n    \n    @Override\n    public void setHeight(int height) {\n        this.width = height;\n        this.height = height;\n    }\n}\n\n// Interface Segregation Principle\npublic interface Readable {\n    String read();\n}\n\npublic interface Writable {\n    void write(String data);\n}\n\npublic interface FileOperations extends Readable, Writable {\n    void delete();\n}\n\npublic class ReadOnlyFile implements Readable {\n    public String read() { /* implementation */ }\n}\n\n// Dependency Inversion Principle\npublic interface DataAccess {\n    void save(Object data);\n}\n\npublic class UserService {\n    private final DataAccess dataAccess;\n    \n    public UserService(DataAccess dataAccess) {\n        this.dataAccess = dataAccess;\n    }\n    \n    public void saveUser(User user) {\n        dataAccess.save(user);\n    }\n}"
+      }
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "fairness-pattern",
+    "name": "Fairness Pattern",
+    "category": "AI Governance",
+    "description": "Ensures AI systems provide equitable outcomes across demographic groups",
+    "complexity": "High",
+    "when_to_use": [
+      "Building decision-making AI systems"
+    ],
+    "benefits": [
+      "Equitable treatment",
+      "Regulatory compliance"
+    ],
+    "drawbacks": [
+      "Accuracy-fairness trade-offs"
+    ],
+    "use_cases": [
+      "Automated hiring",
+      "Credit scoring"
+    ],
+    "tags": [
+      "ai-governance",
+      "ethics",
+      "fairness"
+    ],
+    "problem": "AI systems can perpetuate societal inequalities",
+    "solution": "Integrate fairness metrics and constraints into ML pipelines",
+    "related_patterns": [
+      "bias-mitigation"
+    ],
+    "code_examples": [
+      {
+        "language": "python",
+        "code": "import numpy as np\n\ndef calculate_fairness_metrics(y_true, y_pred, sensitive_features):\n    metrics = {}\n    \n    for group in sensitive_features.unique():\n        mask = sensitive_features == group\n        group_metrics = {\n            'selection_rate': y_pred[mask].mean(),\n            'accuracy': (y_true[mask] == y_pred[mask]).mean()\n        }\n        metrics[str(group)] = group_metrics\n    \n    if len(metrics) >= 2:\n        selection_rates = [metrics[g]['selection_rate'] for g in metrics]\n        metrics['selection_rate_disparity'] = max(selection_rates) - min(selection_rates)\n    \n    return metrics\n\nfairness_metrics = calculate_fairness_metrics(y_test, predictions, test_data['gender'])\nprint(f'Selection Rate Disparity: {fairness_metrics.get(\"selection_rate_disparity\", 0):.3f}')"
+      }
+    ]
+  }
+]

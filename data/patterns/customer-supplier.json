@@ -4,11 +4,27 @@
     "name": "Customer/Supplier",
     "category": "Domain-Driven Design",
     "description": "Relationship where upstream team acts as supplier to downstream customer team",
-    "when_to_use": "Clear dependencies\nService provision\nTeam relationships",
-    "benefits": "Clear responsibilities\nService orientation\nDefined interfaces",
-    "drawbacks": "Dependency management\nCommunication overhead\nPower imbalance",
-    "use_cases": "Service relationships\nAPI provision\nData feeds",
     "complexity": "Medium",
+    "when_to_use": [
+      "Clear dependencies",
+      "Service provision",
+      "Team relationships"
+    ],
+    "benefits": [
+      "Clear responsibilities",
+      "Service orientation",
+      "Defined interfaces"
+    ],
+    "drawbacks": [
+      "Dependency management",
+      "Communication overhead",
+      "Power imbalance"
+    ],
+    "use_cases": [
+      "Service relationships",
+      "API provision",
+      "Data feeds"
+    ],
     "tags": [
       "ddd",
       "strategic",

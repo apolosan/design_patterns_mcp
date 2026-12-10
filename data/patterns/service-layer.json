@@ -4,11 +4,28 @@
     "name": "Service Layer",
     "category": "Enterprise",
     "description": "Defines application's boundary with layer of services that establishes a set of available operations",
-    "when_to_use": "Remote interface\nTransaction control\nSecurity boundaries",
-    "benefits": "Clear boundaries\nTransaction control\nSecurity enforcement\nRemote access",
-    "drawbacks": "Additional complexity\nPerformance overhead\nInterface proliferation",
-    "use_cases": "Web services\nAPI endpoints\nBusiness facades",
     "complexity": "Medium",
+    "when_to_use": [
+      "Remote interface",
+      "Transaction control",
+      "Security boundaries"
+    ],
+    "benefits": [
+      "Clear boundaries",
+      "Transaction control",
+      "Security enforcement",
+      "Remote access"
+    ],
+    "drawbacks": [
+      "Additional complexity",
+      "Performance overhead",
+      "Interface proliferation"
+    ],
+    "use_cases": [
+      "Web services",
+      "API endpoints",
+      "Business facades"
+    ],
     "tags": [
       "enterprise",
       "service",

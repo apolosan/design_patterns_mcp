@@ -4,11 +4,31 @@
     "name": "Zero Trust Architecture",
     "category": "Security",
     "description": "Protects systems where no user or service is implicitly trusted, requiring authentication for every request",
-    "when_to_use": "Cloud environments\nRemote work scenarios\nSensitive data protection\nCompliance requirements",
-    "benefits": "Enhanced security posture\nReduced attack surface\nContinuous validation\nMicro-segmentation",
-    "drawbacks": "Complexity\nUser experience impact\nImplementation cost\nManagement overhead",
-    "use_cases": "Enterprise security\nCloud migration\nRemote access\nData protection",
     "complexity": "High",
+    "when_to_use": [
+      "Cloud environments",
+      "Remote work scenarios",
+      "Sensitive data protection",
+      "Compliance requirements"
+    ],
+    "benefits": [
+      "Enhanced security posture",
+      "Reduced attack surface",
+      "Continuous validation",
+      "Micro-segmentation"
+    ],
+    "drawbacks": [
+      "Complexity",
+      "User experience impact",
+      "Implementation cost",
+      "Management overhead"
+    ],
+    "use_cases": [
+      "Enterprise security",
+      "Cloud migration",
+      "Remote access",
+      "Data protection"
+    ],
     "tags": [
       "security",
       "zero-trust",

@@ -4,15 +4,40 @@
     "name": "Cache-Aside Pattern",
     "category": "Caching",
     "description": "Application manages cache directly alongside data store",
-    "when_to_use": "Read-heavy workloads\nCache control needed\nSimple caching",
-    "benefits": "Simple implementation\nCache control\nFailure handling",
-    "drawbacks": "Cache management overhead\nPotential inconsistency\nApplication complexity",
-    "use_cases": "Database caching\nAPI response caching\nComputed results",
     "complexity": "Medium",
+    "when_to_use": [
+      "Read-heavy workloads",
+      "Cache control needed",
+      "Simple caching",
+      "Data caching",
+      "Performance optimization"
+    ],
+    "benefits": [
+      "Simple implementation",
+      "Cache control",
+      "Failure handling",
+      "Application control",
+      "Cache efficiency",
+      "Data consistency"
+    ],
+    "drawbacks": [
+      "Cache management overhead",
+      "Potential inconsistency",
+      "Application complexity",
+      "Cache management",
+      "Consistency challenges"
+    ],
+    "use_cases": [
+      "Database caching",
+      "API response caching",
+      "Computed results",
+      "API responses"
+    ],
     "tags": [
       "caching",
       "performance",
-      "data-access"
+      "data-access",
+      "data"
     ]
   }
 ]

@@ -4,11 +4,31 @@
     "name": "Parallel Lists Pattern",
     "category": "Functional",
     "description": "Processes lists in parallel while preserving order and handling errors gracefully",
-    "when_to_use": "Batch processing\nParallel IO\nScatter-gather patterns\nConcurrent operations",
-    "benefits": "Parallel processing\nOrder preservation\nError aggregation\nComposability",
-    "drawbacks": "Resource usage\nOverhead for small lists\nMemory consumption\nCoordination complexity",
-    "use_cases": "Batch API calls\nParallel file processing\nConcurrent data fetching\nMap-reduce operations",
     "complexity": "Medium",
+    "when_to_use": [
+      "Batch processing",
+      "Parallel IO",
+      "Scatter-gather patterns",
+      "Concurrent operations"
+    ],
+    "benefits": [
+      "Parallel processing",
+      "Order preservation",
+      "Error aggregation",
+      "Composability"
+    ],
+    "drawbacks": [
+      "Resource usage",
+      "Overhead for small lists",
+      "Memory consumption",
+      "Coordination complexity"
+    ],
+    "use_cases": [
+      "Batch API calls",
+      "Parallel file processing",
+      "Concurrent data fetching",
+      "Map-reduce operations"
+    ],
     "tags": [
       "functional",
       "parallel",
@@ -23,12 +43,12 @@
     },
     "relationships": [
       {
-        "target_pattern_id": "promise-all",
+        "target_pattern_id": "future-promise",
         "type": "uses",
         "description": "Parallel lists uses Promise.all for concurrency"
       },
       {
-        "target_pattern_id": "result-type",
+        "target_pattern_id": "result-type-pattern",
         "type": "complements",
         "description": "Parallel results can be wrapped in Result type"
       }

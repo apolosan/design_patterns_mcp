@@ -4,11 +4,30 @@
     "name": "Quadratic Voting",
     "category": "DAO Governance",
     "description": "Vote cost = votes² to reduce whale dominance",
-    "when_to_use": "Democratic outcomes, funding decisions, Gitcoin grants",
-    "benefits": "More democratic, reduces whale power, preference intensity",
-    "drawbacks": "Requires Sybil resistance, complex, gas intensive",
-    "use_cases": "Public goods funding, preference intensity signaling",
     "complexity": "High",
+    "when_to_use": [
+      "Democratic outcomes, funding decisions, Gitcoin grants",
+      "Democratic outcomes",
+      "funding decisions",
+      "Gitcoin grants"
+    ],
+    "benefits": [
+      "More democratic, reduces whale power, preference intensity",
+      "More democratic",
+      "reduces whale power",
+      "preference intensity"
+    ],
+    "drawbacks": [
+      "Requires Sybil resistance, complex, gas intensive",
+      "Requires Sybil resistance",
+      "complex",
+      "gas intensive"
+    ],
+    "use_cases": [
+      "Public goods funding, preference intensity signaling",
+      "Public goods funding",
+      "preference intensity signaling"
+    ],
     "tags": [
       "governance",
       "dao",

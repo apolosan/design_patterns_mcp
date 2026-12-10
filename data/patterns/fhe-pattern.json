@@ -4,11 +4,31 @@
     "name": "Fully Homomorphic Encryption (FHE)",
     "category": "Privacy",
     "description": "Compute on encrypted data without decryption. True confidential smart contracts.",
-    "when_to_use": "Private smart contracts, confidential DeFi, encrypted computation",
-    "benefits": "True computation on encrypted data, maximum privacy",
-    "drawbacks": "Very high computational overhead, early stage, slow",
-    "use_cases": "Inco Network, Fhenix, confidential auctions, private voting",
     "complexity": "Very High",
+    "when_to_use": [
+      "Private smart contracts, confidential DeFi, encrypted computation",
+      "Private smart contracts",
+      "confidential DeFi",
+      "encrypted computation"
+    ],
+    "benefits": [
+      "True computation on encrypted data, maximum privacy",
+      "True computation on encrypted data",
+      "maximum privacy"
+    ],
+    "drawbacks": [
+      "Very high computational overhead, early stage, slow",
+      "Very high computational overhead",
+      "early stage",
+      "slow"
+    ],
+    "use_cases": [
+      "Inco Network, Fhenix, confidential auctions, private voting",
+      "Inco Network",
+      "Fhenix",
+      "confidential auctions",
+      "private voting"
+    ],
     "tags": [
       "privacy",
       "fhe",

@@ -4,11 +4,27 @@
     "name": "Gatekeeper Pattern",
     "category": "Cloud-Native",
     "description": "Dedicated host acts as broker between clients and services",
-    "when_to_use": "Security layer\nProtocol translation\nValidation",
-    "benefits": "Security enforcement\nProtocol flexibility\nCentralized validation",
-    "drawbacks": "Single point of failure\nPerformance bottleneck\nAdditional complexity",
-    "use_cases": "API gateways\nLegacy integration\nSecurity enforcement",
     "complexity": "High",
+    "when_to_use": [
+      "Security layer",
+      "Protocol translation",
+      "Validation"
+    ],
+    "benefits": [
+      "Security enforcement",
+      "Protocol flexibility",
+      "Centralized validation"
+    ],
+    "drawbacks": [
+      "Single point of failure",
+      "Performance bottleneck",
+      "Additional complexity"
+    ],
+    "use_cases": [
+      "API gateways",
+      "Legacy integration",
+      "Security enforcement"
+    ],
     "tags": [
       "security",
       "gateway",

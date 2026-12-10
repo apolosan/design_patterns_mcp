@@ -4,11 +4,29 @@
     "name": "MEV-Boost Pattern",
     "category": "MEV",
     "description": "Separate block building from proposing. Validators use relays to source blocks from builders.",
-    "when_to_use": "Validator revenue optimization post-Merge, MEV extraction",
-    "benefits": "Increased validator rewards (30-50%), competitive builder market",
-    "drawbacks": "Builder centralization risk, relay trust, censorship potential",
-    "use_cases": "Ethereum validators, MEV optimization, block building",
     "complexity": "Very High",
+    "when_to_use": [
+      "Validator revenue optimization post-Merge, MEV extraction",
+      "Validator revenue optimization post-Merge",
+      "MEV extraction"
+    ],
+    "benefits": [
+      "Increased validator rewards (30-50%), competitive builder market",
+      "Increased validator rewards (30-50%)",
+      "competitive builder market"
+    ],
+    "drawbacks": [
+      "Builder centralization risk, relay trust, censorship potential",
+      "Builder centralization risk",
+      "relay trust",
+      "censorship potential"
+    ],
+    "use_cases": [
+      "Ethereum validators, MEV optimization, block building",
+      "Ethereum validators",
+      "MEV optimization",
+      "block building"
+    ],
     "tags": [
       "mev",
       "mev-boost",

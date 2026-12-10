@@ -4,11 +4,37 @@
     "name": "useRef and forwardRef Pattern",
     "category": "React Hooks",
     "description": "Direct DOM access and ref forwarding for component libraries and imperative operations.",
-    "when_to_use": "DOM manipulation, focus management, animations, third-party libraries, component libraries",
-    "benefits": "Direct DOM access, persistent values, no re-renders, component library APIs",
-    "drawbacks": "Imperative (vs declarative), can bypass React, easy to misuse",
-    "use_cases": "Auto-focus, scroll position, media players, canvas, measuring elements, imperative API",
     "complexity": "Medium",
+    "when_to_use": [
+      "DOM manipulation, focus management, animations, third-party libraries, component libraries",
+      "DOM manipulation",
+      "focus management",
+      "animations",
+      "third-party libraries",
+      "component libraries"
+    ],
+    "benefits": [
+      "Direct DOM access, persistent values, no re-renders, component library APIs",
+      "Direct DOM access",
+      "persistent values",
+      "no re-renders",
+      "component library APIs"
+    ],
+    "drawbacks": [
+      "Imperative (vs declarative), can bypass React, easy to misuse",
+      "Imperative (vs declarative)",
+      "can bypass React",
+      "easy to misuse"
+    ],
+    "use_cases": [
+      "Auto-focus, scroll position, media players, canvas, measuring elements, imperative API",
+      "Auto-focus",
+      "scroll position",
+      "media players",
+      "canvas",
+      "measuring elements",
+      "imperative API"
+    ],
     "tags": [
       "react",
       "hooks",

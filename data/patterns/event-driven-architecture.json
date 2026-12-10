@@ -4,11 +4,28 @@
     "name": "Event-Driven Architecture",
     "category": "Architectural",
     "description": "Uses events to trigger and communicate between decoupled services",
-    "when_to_use": "Microservices\nReal-time systems\nScalable applications",
-    "benefits": "Loose coupling\nScalability\nFlexibility\nReal-time processing",
-    "drawbacks": "Complexity\nEventual consistency\nDebugging difficulty",
-    "use_cases": "E-commerce platforms\nIoT systems\nReactive applications",
     "complexity": "High",
+    "when_to_use": [
+      "Microservices",
+      "Real-time systems",
+      "Scalable applications"
+    ],
+    "benefits": [
+      "Loose coupling",
+      "Scalability",
+      "Flexibility",
+      "Real-time processing"
+    ],
+    "drawbacks": [
+      "Complexity",
+      "Eventual consistency",
+      "Debugging difficulty"
+    ],
+    "use_cases": [
+      "E-commerce platforms",
+      "IoT systems",
+      "Reactive applications"
+    ],
     "tags": [
       "events",
       "decoupling",

@@ -4,11 +4,31 @@
     "name": "Soulbound Token (SBT)",
     "category": "NFT",
     "description": "Non-transferable tokens for credentials",
-    "when_to_use": "Diplomas, POAPs, reputation, KYC credentials",
-    "benefits": "Cannot be bought/sold, true merit-based, decentralized ID",
-    "drawbacks": "Wallet loss = credential loss, privacy concerns",
-    "use_cases": "Education certificates, attendance proofs, identity",
     "complexity": "Low",
+    "when_to_use": [
+      "Diplomas, POAPs, reputation, KYC credentials",
+      "Diplomas",
+      "POAPs",
+      "reputation",
+      "KYC credentials"
+    ],
+    "benefits": [
+      "Cannot be bought/sold, true merit-based, decentralized ID",
+      "Cannot be bought/sold",
+      "true merit-based",
+      "decentralized ID"
+    ],
+    "drawbacks": [
+      "Wallet loss = credential loss, privacy concerns",
+      "Wallet loss = credential loss",
+      "privacy concerns"
+    ],
+    "use_cases": [
+      "Education certificates, attendance proofs, identity",
+      "Education certificates",
+      "attendance proofs",
+      "identity"
+    ],
     "tags": [
       "nft",
       "soulbound",

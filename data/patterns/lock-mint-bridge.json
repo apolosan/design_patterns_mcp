@@ -4,11 +4,30 @@
     "name": "Lock-and-Mint Bridge",
     "category": "Cross-Chain",
     "description": "Lock assets on source chain, mint wrapped version on destination. Burn to unlock.",
-    "when_to_use": "Cross-chain token transfers, wrapped assets, multi-chain protocols",
-    "benefits": "Simple model, preserves total supply, reversible",
-    "drawbacks": "Custodial risk on lock contract, bridge security critical",
-    "use_cases": "WBTC, Polygon bridge, Multichain (Anyswap)",
     "complexity": "Medium",
+    "when_to_use": [
+      "Cross-chain token transfers, wrapped assets, multi-chain protocols",
+      "Cross-chain token transfers",
+      "wrapped assets",
+      "multi-chain protocols"
+    ],
+    "benefits": [
+      "Simple model, preserves total supply, reversible",
+      "Simple model",
+      "preserves total supply",
+      "reversible"
+    ],
+    "drawbacks": [
+      "Custodial risk on lock contract, bridge security critical",
+      "Custodial risk on lock contract",
+      "bridge security critical"
+    ],
+    "use_cases": [
+      "WBTC, Polygon bridge, Multichain (Anyswap)",
+      "WBTC",
+      "Polygon bridge",
+      "Multichain (Anyswap)"
+    ],
     "tags": [
       "cross-chain",
       "bridge",

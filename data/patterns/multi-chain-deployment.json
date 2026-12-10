@@ -4,11 +4,31 @@
     "name": "Multi-Chain Deployment Pattern",
     "category": "Development & Deployment",
     "description": "Deploy to multiple chains with consistent addresses using CREATE2. Reduces errors, enables cross-chain.",
-    "when_to_use": "Multi-chain protocols, consistent addressing, cross-chain apps",
-    "benefits": "Consistent addresses, reduced errors, cross-chain compatibility",
-    "drawbacks": "Different gas markets, chain-specific issues, coordination",
-    "use_cases": "Omnichain protocols, multi-chain bridges, cross-chain dApps",
     "complexity": "High",
+    "when_to_use": [
+      "Multi-chain protocols, consistent addressing, cross-chain apps",
+      "Multi-chain protocols",
+      "consistent addressing",
+      "cross-chain apps"
+    ],
+    "benefits": [
+      "Consistent addresses, reduced errors, cross-chain compatibility",
+      "Consistent addresses",
+      "reduced errors",
+      "cross-chain compatibility"
+    ],
+    "drawbacks": [
+      "Different gas markets, chain-specific issues, coordination",
+      "Different gas markets",
+      "chain-specific issues",
+      "coordination"
+    ],
+    "use_cases": [
+      "Omnichain protocols, multi-chain bridges, cross-chain dApps",
+      "Omnichain protocols",
+      "multi-chain bridges",
+      "cross-chain dApps"
+    ],
     "tags": [
       "deployment",
       "multi-chain",

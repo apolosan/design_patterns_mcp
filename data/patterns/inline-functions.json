@@ -4,11 +4,19 @@
     "name": "Inline Functions Pattern",
     "category": "Performance",
     "description": "Zero-cost abstractions through compile-time inlining of function calls",
-    "when_to_use": "Performance-critical code, higher-order functions, generics, lambdas",
-    "benefits": "Zero overhead, type safety, performance, reified generics",
-    "drawbacks": "Code size increase, debugging complexity, cannot be overridden",
-    "use_cases": "Generic functions, lambdas, performance optimization, type checking",
     "complexity": "Medium",
+    "when_to_use": [
+      "Performance-critical code, higher-order functions, generics, lambdas"
+    ],
+    "benefits": [
+      "Zero overhead, type safety, performance, reified generics"
+    ],
+    "drawbacks": [
+      "Code size increase, debugging complexity, cannot be overridden"
+    ],
+    "use_cases": [
+      "Generic functions, lambdas, performance optimization, type checking"
+    ],
     "tags": [
       "kotlin",
       "performance",

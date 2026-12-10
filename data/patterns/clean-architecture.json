@@ -4,11 +4,28 @@
     "name": "Clean Architecture",
     "category": "Architectural",
     "description": "Separates concerns by organizing code into layers with dependencies flowing inward",
-    "when_to_use": "Complex business logic\nLong-term maintainability\nFramework independence",
-    "benefits": "Testability\nFramework independence\nDatabase independence\nClear separation of concerns",
-    "drawbacks": "Increased complexity\nOver-engineering for simple apps\nLearning curve",
-    "use_cases": "Enterprise applications\nMicroservices\nDomain-rich applications",
     "complexity": "High",
+    "when_to_use": [
+      "Complex business logic",
+      "Long-term maintainability",
+      "Framework independence"
+    ],
+    "benefits": [
+      "Testability",
+      "Framework independence",
+      "Database independence",
+      "Clear separation of concerns"
+    ],
+    "drawbacks": [
+      "Increased complexity",
+      "Over-engineering for simple apps",
+      "Learning curve"
+    ],
+    "use_cases": [
+      "Enterprise applications",
+      "Microservices",
+      "Domain-rich applications"
+    ],
     "tags": [
       "clean",
       "layered",

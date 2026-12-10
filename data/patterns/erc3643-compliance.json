@@ -4,11 +4,30 @@
     "name": "RWA Compliance Pattern (ERC-3643)",
     "category": "Real World Assets",
     "description": "On-chain regulatory compliance for security tokens. Automated transfer restrictions, identity verification.",
-    "when_to_use": "Regulated token transfers, security tokens, compliance automation",
-    "benefits": "Automated compliance, transparent, jurisdiction-aware",
-    "drawbacks": "Complex implementation, jurisdiction-specific rules",
-    "use_cases": "Security tokens, RWA tokens, regulated DeFi",
     "complexity": "Very High",
+    "when_to_use": [
+      "Regulated token transfers, security tokens, compliance automation",
+      "Regulated token transfers",
+      "security tokens",
+      "compliance automation"
+    ],
+    "benefits": [
+      "Automated compliance, transparent, jurisdiction-aware",
+      "Automated compliance",
+      "transparent",
+      "jurisdiction-aware"
+    ],
+    "drawbacks": [
+      "Complex implementation, jurisdiction-specific rules",
+      "Complex implementation",
+      "jurisdiction-specific rules"
+    ],
+    "use_cases": [
+      "Security tokens, RWA tokens, regulated DeFi",
+      "Security tokens",
+      "RWA tokens",
+      "regulated DeFi"
+    ],
     "tags": [
       "rwa",
       "compliance",

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "data-sampling",
+    "name": "Data Sampling Pattern",
+    "category": "Data Engineering",
+    "description": "Selects a representative subset of a large dataset for analysis or model training while preserving statistical properties and diversity",
+    "complexity": "Low",
+    "when_to_use": [
+      "Dataset too large to fit in memory",
+      "Rapid prototyping and experimentation needed",
+      "Exploratory data analysis on massive datasets",
+      "Testing pipelines before full-scale processing"
+    ],
+    "benefits": [
+      "Reduced memory footprint",
+      "Faster iteration cycles",
+      "Enable local development",
+      "Maintain statistical properties",
+      "Cost-effective analysis"
+    ],
+    "drawbacks": [
+      "Risk of sampling bias",
+      "May miss rare patterns",
+      "Sample size determination critical",
+      "Not suitable for final production models"
+    ],
+    "use_cases": [
+      "Customer behavior analysis on millions of transactions",
+      "Sensor data analysis from IoT devices",
+      "Social media sentiment analysis",
+      "A/B testing with large user bases"
+    ],
+    "tags": [
+      "data-engineering",
+      "sampling",
+      "scalability",
+      "preprocessing",
+      "big-data"
+    ],
+    "problem": "Large datasets consume excessive memory and processing time, making exploratory analysis and rapid prototyping infeasible",
+    "solution": "Apply statistical sampling techniques (random, stratified, systematic) to create smaller representative subsets that maintain the dataset's characteristics",
+    "related_patterns": [
+      "data-partitioning",
+      "data-streaming",
+      "feature-engineering-pipeline"
+    ],
+    "code_examples": [
+      {
+        "language": "python",
+        "code": "import pandas as pd\nimport numpy as np\n\n# Random Sampling\ndef random_sample(data: pd.DataFrame, fraction: float = 0.1) -> pd.DataFrame:\n    \"\"\"Sample random fraction of dataset\"\"\"\n    return data.sample(frac=fraction, random_state=42)\n\n# Stratified Sampling\ndef stratified_sample(\n    data: pd.DataFrame, \n    strata_column: str, \n    fraction: float = 0.1\n) -> pd.DataFrame:\n    \"\"\"Maintain class distribution in sample\"\"\"\n    return data.groupby(strata_column, group_keys=False).apply(\n        lambda x: x.sample(frac=fraction, random_state=42)\n    )\n\n# Reservoir Sampling for Streams\ndef reservoir_sample(stream_iterator, sample_size: int):\n    \"\"\"Sample from data stream of unknown size\"\"\"\n    reservoir = []\n    for i, item in enumerate(stream_iterator):\n        if i < sample_size:\n            reservoir.append(item)\n        else:\n            j = np.random.randint(0, i + 1)\n            if j < sample_size:\n                reservoir[j] = item\n    return reservoir\n\n# Usage Example\ndata = pd.read_csv('large_dataset.csv')\n\n# 10% random sample\nsampled_data = random_sample(data, fraction=0.1)\n\n# Stratified sample maintaining category distribution\nstratified_data = stratified_sample(data, 'category', fraction=0.05)\n\nprint(f\"Original: {len(data):,} rows\")\nprint(f\"Sampled: {len(sampled_data):,} rows\")"
+      },
+      {
+        "language": "python",
+        "code": "from sklearn.model_selection import train_test_split\n\nclass DataSampler:\n    \"\"\"Reusable sampling utility for ML workflows\"\"\"\n    \n    def __init__(self, sampling_strategy='random', sample_size=0.1):\n        self.sampling_strategy = sampling_strategy\n        self.sample_size = sample_size\n        \n    def fit_sample(self, X, y=None):\n        if self.sampling_strategy == 'random':\n            if y is not None:\n                X_sample, _, y_sample, _ = train_test_split(\n                    X, y, train_size=self.sample_size, \n                    stratify=y, random_state=42\n                )\n                return X_sample, y_sample\n            return X.sample(frac=self.sample_size)\n        \n        elif self.sampling_strategy == 'systematic':\n            step = int(1 / self.sample_size)\n            return X.iloc[::step]\n        \n        return X\n\n# Usage\nsampler = DataSampler(sampling_strategy='random', sample_size=0.1)\nX_train_sample, y_train_sample = sampler.fit_sample(X_train, y_train)"
+      }
+    ]
+  }
+]

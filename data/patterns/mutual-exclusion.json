@@ -1,0 +1,57 @@
+[
+  {
+    "id": "mutual-exclusion",
+    "name": "Mutual Exclusion",
+    "category": "Concurrency",
+    "complexity": "Medium",
+    "description": "Protects a shared resource by letting only one thread at a time execute the code that touches it (the critical region), using a mutex or lock that threads acquire before and release after.",
+    "when_to_use": [
+      "Several threads read and modify the same data",
+      "Race conditions can corrupt shared state",
+      "The critical region is short and well defined"
+    ],
+    "benefits": [
+      "Prevents race conditions on shared data",
+      "Simple mental model",
+      "Available in every threading library"
+    ],
+    "drawbacks": [
+      "Contention reduces parallelism",
+      "Forgetting to release causes hangs",
+      "Can lead to deadlock when several locks are used"
+    ],
+    "use_cases": [
+      "Updating a shared counter or cache",
+      "Writing to a shared file or log",
+      "Protecting a connection or buffer"
+    ],
+    "tags": [
+      "concurrency",
+      "mutex",
+      "lock",
+      "critical-region",
+      "threads"
+    ],
+    "source": "Mak, Software Design for Python Programmers (Manning), Chapter 16, A mutex enforces mutual exclusion",
+    "relationships": [
+      {
+        "targetPatternId": "read-write-lock",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Read-write locks relax exclusion for readers"
+      },
+      {
+        "targetPatternId": "monitor-object",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "A monitor packages a lock with the data it protects"
+      },
+      {
+        "targetPatternId": "double-checked-locking",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "A related locking optimization"
+      }
+    ]
+  }
+]

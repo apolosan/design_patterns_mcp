@@ -4,11 +4,26 @@
     "name": "Memento",
     "category": "Behavioral",
     "description": "Captures and restores object state without violating encapsulation",
-    "when_to_use": "Undo/redo\nSnapshots\nState rollback",
-    "benefits": "Encapsulation preserved\nSimple undo\nState recovery",
-    "drawbacks": "Memory overhead\nCaretaker complexity",
-    "use_cases": "Text editors\nGame save states\nTransaction rollback",
     "complexity": "Medium",
+    "when_to_use": [
+      "Undo/redo",
+      "Snapshots",
+      "State rollback"
+    ],
+    "benefits": [
+      "Encapsulation preserved",
+      "Simple undo",
+      "State recovery"
+    ],
+    "drawbacks": [
+      "Memory overhead",
+      "Caretaker complexity"
+    ],
+    "use_cases": [
+      "Text editors",
+      "Game save states",
+      "Transaction rollback"
+    ],
     "tags": [
       "behavioral",
       "state",

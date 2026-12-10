@@ -4,11 +4,27 @@
     "name": "Anti-Corruption Layer",
     "category": "Cloud-Native",
     "description": "Isolates different subsystems by translating between their models",
-    "when_to_use": "Legacy integration\nDifferent models\nSystem isolation",
-    "benefits": "System isolation\nModel protection\nIntegration flexibility",
-    "drawbacks": "Additional complexity\nPerformance overhead\nMaintenance",
-    "use_cases": "Legacy system integration\nThird-party APIs\nSystem modernization",
     "complexity": "High",
+    "when_to_use": [
+      "Legacy integration",
+      "Different models",
+      "System isolation"
+    ],
+    "benefits": [
+      "System isolation",
+      "Model protection",
+      "Integration flexibility"
+    ],
+    "drawbacks": [
+      "Additional complexity",
+      "Performance overhead",
+      "Maintenance"
+    ],
+    "use_cases": [
+      "Legacy system integration",
+      "Third-party APIs",
+      "System modernization"
+    ],
     "tags": [
       "integration",
       "isolation",

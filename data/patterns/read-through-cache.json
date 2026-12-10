@@ -4,15 +4,43 @@
     "name": "Read-Through Cache",
     "category": "Caching",
     "description": "Cache automatically loads data from store on cache miss",
-    "when_to_use": "Transparent caching\nRead optimization\nCache warming",
-    "benefits": "Transparent caching\nAutomatic loading\nSimplified application",
-    "drawbacks": "Initial load latency\nCache complexity\nError handling",
-    "use_cases": "Reference data\nProduct catalogs\nUser sessions",
     "complexity": "Medium",
+    "when_to_use": [
+      "Transparent caching",
+      "Read optimization",
+      "Cache warming",
+      "Frequent data access",
+      "Performance optimization",
+      "Reduced database load"
+    ],
+    "benefits": [
+      "Transparent caching",
+      "Automatic loading",
+      "Simplified application",
+      "Simplified client code",
+      "Performance improvement"
+    ],
+    "drawbacks": [
+      "Initial load latency",
+      "Cache complexity",
+      "Error handling",
+      "Potential inconsistency",
+      "Memory usage"
+    ],
+    "use_cases": [
+      "Reference data",
+      "Product catalogs",
+      "User sessions",
+      "High-read applications",
+      "Database performance optimization",
+      "Content delivery"
+    ],
     "tags": [
       "caching",
       "transparency",
-      "loading"
+      "loading",
+      "data-access",
+      "performance"
     ]
   }
 ]

@@ -4,11 +4,27 @@
     "name": "Property-Based Testing",
     "category": "Testing",
     "description": "Tests properties that should hold for all valid inputs rather than specific examples",
-    "when_to_use": "Algorithm testing\nInvariant verification\nEdge case discovery",
-    "benefits": "Edge case discovery\nComprehensive testing\nProperty verification",
-    "drawbacks": "Complex property definition\nDebugging difficulty\nTool requirements",
-    "use_cases": "Algorithm validation\nInvariant testing\nMathematical functions",
     "complexity": "High",
+    "when_to_use": [
+      "Algorithm testing",
+      "Invariant verification",
+      "Edge case discovery"
+    ],
+    "benefits": [
+      "Edge case discovery",
+      "Comprehensive testing",
+      "Property verification"
+    ],
+    "drawbacks": [
+      "Complex property definition",
+      "Debugging difficulty",
+      "Tool requirements"
+    ],
+    "use_cases": [
+      "Algorithm validation",
+      "Invariant testing",
+      "Mathematical functions"
+    ],
     "tags": [
       "testing",
       "property-based",

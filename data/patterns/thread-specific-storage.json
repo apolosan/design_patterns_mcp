@@ -4,11 +4,27 @@
     "name": "Thread-Specific Storage",
     "category": "Concurrency",
     "description": "Provides separate instance of data for each thread",
-    "when_to_use": "Thread isolation\nContext preservation\nLegacy code",
-    "benefits": "Thread isolation\nNo synchronization\nContext preservation",
-    "drawbacks": "Memory overhead\nCleanup complexity\nHidden dependencies",
-    "use_cases": "User contexts\nTransaction state\nError handling",
     "complexity": "Medium",
+    "when_to_use": [
+      "Thread isolation",
+      "Context preservation",
+      "Legacy code"
+    ],
+    "benefits": [
+      "Thread isolation",
+      "No synchronization",
+      "Context preservation"
+    ],
+    "drawbacks": [
+      "Memory overhead",
+      "Cleanup complexity",
+      "Hidden dependencies"
+    ],
+    "use_cases": [
+      "User contexts",
+      "Transaction state",
+      "Error handling"
+    ],
     "tags": [
       "concurrency",
       "isolation",

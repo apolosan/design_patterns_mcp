@@ -4,11 +4,31 @@
     "name": "Fuzzing Pattern",
     "category": "Development & Testing",
     "description": "Property-based testing with random inputs. Discovers edge cases automatically.",
-    "when_to_use": "Security testing, input validation, edge case discovery",
-    "benefits": "Finds unexpected bugs, automated, comprehensive coverage",
-    "drawbacks": "Requires good invariants, slow, needs interpretation",
-    "use_cases": "DeFi invariant testing, overflow detection, edge cases",
     "complexity": "High",
+    "when_to_use": [
+      "Security testing, input validation, edge case discovery",
+      "Security testing",
+      "input validation",
+      "edge case discovery"
+    ],
+    "benefits": [
+      "Finds unexpected bugs, automated, comprehensive coverage",
+      "Finds unexpected bugs",
+      "automated",
+      "comprehensive coverage"
+    ],
+    "drawbacks": [
+      "Requires good invariants, slow, needs interpretation",
+      "Requires good invariants",
+      "slow",
+      "needs interpretation"
+    ],
+    "use_cases": [
+      "DeFi invariant testing, overflow detection, edge cases",
+      "DeFi invariant testing",
+      "overflow detection",
+      "edge cases"
+    ],
     "tags": [
       "testing",
       "fuzzing",

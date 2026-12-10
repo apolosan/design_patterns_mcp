@@ -1,0 +1,60 @@
+[
+  {
+    "id": "fault-tolerance",
+    "name": "Fault Tolerance Pattern",
+    "category": "Reliability",
+    "description": "Builds system resilience through redundancy, failover mechanisms, and graceful degradation to maintain availability despite component failures",
+    "complexity": "Very High",
+    "when_to_use": [
+      "High availability requirements (>99.9%)",
+      "Mission-critical applications",
+      "Distributed systems",
+      "Long-running computations"
+    ],
+    "benefits": [
+      "Improved system availability",
+      "Automatic recovery",
+      "Data preservation",
+      "Reduced downtime",
+      "Better user experience"
+    ],
+    "drawbacks": [
+      "Increased complexity",
+      "Higher infrastructure costs",
+      "Consistency challenges",
+      "Monitoring overhead"
+    ],
+    "use_cases": [
+      "ML training job checkpointing",
+      "Database replication",
+      "Microservices resilience",
+      "Distributed caching",
+      "Message queue reliability"
+    ],
+    "tags": [
+      "fault-tolerance",
+      "reliability",
+      "availability",
+      "resilience",
+      "redundancy"
+    ],
+    "problem": "Hardware failures, network issues, or software bugs cause system downtime and data loss",
+    "solution": "Implement redundancy (active-passive, active-active), automatic failover, checkpointing, and circuit breakers to detect and recover from failures",
+    "related_patterns": [
+      "circuit-breaker",
+      "retry-pattern",
+      "health-check",
+      "load-balancing"
+    ],
+    "code_examples": [
+      {
+        "language": "python",
+        "code": "import time\nimport pickle\nfrom pathlib import Path\nfrom typing import Callable, Any\nimport functools\n\nclass Checkpointer:\n    \"\"\"Checkpointing for fault-tolerant long-running tasks\"\"\"\n    \n    def __init__(self, checkpoint_dir: str = './checkpoints'):\n        self.checkpoint_dir = Path(checkpoint_dir)\n        self.checkpoint_dir.mkdir(parents=True, exist_ok=True)\n    \n    def save_checkpoint(self, state: dict, checkpoint_name: str):\n        \"\"\"Save checkpoint to disk\"\"\"\n        checkpoint_path = self.checkpoint_dir / f\"{checkpoint_name}.pkl\"\n        with open(checkpoint_path, 'wb') as f:\n            pickle.dump(state, f)\n        print(f\"Checkpoint saved: {checkpoint_path}\")\n    \n    def load_checkpoint(self, checkpoint_name: str) -> dict:\n        \"\"\"Load checkpoint from disk\"\"\"\n        checkpoint_path = self.checkpoint_dir / f\"{checkpoint_name}.pkl\"\n        if checkpoint_path.exists():\n            with open(checkpoint_path, 'rb') as f:\n                return pickle.load(f)\n        return None\n    \n    def checkpoint_exists(self, checkpoint_name: str) -> bool:\n        checkpoint_path = self.checkpoint_dir / f\"{checkpoint_name}.pkl\"\n        return checkpoint_path.exists()\n\ndef with_retry(max_attempts=3, delay=1, exponential_backoff=True):\n    \"\"\"Decorator for automatic retry on failure\"\"\"\n    def decorator(func):\n        @functools.wraps(func)\n        def wrapper(*args, **kwargs):\n            attempts = 0\n            current_delay = delay\n            \n            while attempts < max_attempts:\n                try:\n                    return func(*args, **kwargs)\n                except Exception as e:\n                    attempts += 1\n                    if attempts >= max_attempts:\n                        raise\n                    \n                    print(f\"Attempt {attempts} failed: {e}\")\n                    print(f\"Retrying in {current_delay} seconds...\")\n                    time.sleep(current_delay)\n                    \n                    if exponential_backoff:\n                        current_delay *= 2\n        return wrapper\n    return decorator\n\nclass FaultTolerantTrainer:\n    \"\"\"Fault-tolerant ML training with checkpointing\"\"\"\n    \n    def __init__(self, model, checkpoint_interval=100):\n        self.model = model\n        self.checkpoint_interval = checkpoint_interval\n        self.checkpointer = Checkpointer()\n    \n    @with_retry(max_attempts=3, delay=2)\n    def train_epoch(self, epoch, data_loader):\n        \"\"\"Train single epoch with retry\"\"\"\n        self.model.train()\n        total_loss = 0\n        \n        for batch_idx, (data, target) in enumerate(data_loader):\n            loss = self.model.train_step(data, target)\n            total_loss += loss\n            \n            # Checkpoint periodically\n            if batch_idx % self.checkpoint_interval == 0:\n                self.save_checkpoint(epoch, batch_idx, total_loss)\n        \n        return total_loss / len(data_loader)\n    \n    def save_checkpoint(self, epoch, batch_idx, loss):\n        state = {\n            'epoch': epoch,\n            'batch_idx': batch_idx,\n            'model_state': self.model.state_dict(),\n            'loss': loss\n        }\n        self.checkpointer.save_checkpoint(state, f\"epoch_{epoch}_batch_{batch_idx}\")\n    \n    def resume_from_checkpoint(self, checkpoint_name):\n        \"\"\"Resume training from checkpoint\"\"\"\n        state = self.checkpointer.load_checkpoint(checkpoint_name)\n        if state:\n            self.model.load_state_dict(state['model_state'])\n            print(f\"Resumed from epoch {state['epoch']}, batch {state['batch_idx']}\")\n            return state['epoch'], state['batch_idx']\n        return 0, 0\n\n# Usage\ntrainer = FaultTolerantTrainer(model, checkpoint_interval=100)\n\n# Resume if checkpoint exists\nstart_epoch, start_batch = trainer.resume_from_checkpoint('latest')\n\nfor epoch in range(start_epoch, num_epochs):\n    try:\n        loss = trainer.train_epoch(epoch, train_loader)\n        print(f\"Epoch {epoch}: Loss = {loss:.4f}\")\n    except Exception as e:\n        print(f\"Training failed at epoch {epoch}: {e}\")\n        print(\"Checkpoint saved, can resume later\")\n        break"
+      },
+      {
+        "language": "python",
+        "code": "# Circuit Breaker Pattern for fault tolerance\nfrom enum import Enum\nimport time\nfrom datetime import datetime, timedelta\n\nclass CircuitState(Enum):\n    CLOSED = \"closed\"  # Normal operation\n    OPEN = \"open\"      # Failing, reject requests\n    HALF_OPEN = \"half_open\"  # Testing if recovered\n\nclass CircuitBreaker:\n    \"\"\"Circuit breaker for fault-tolerant service calls\"\"\"\n    \n    def __init__(\n        self,\n        failure_threshold=5,\n        timeout=60,\n        retry_timeout=30\n    ):\n        self.failure_threshold = failure_threshold\n        self.timeout = timeout\n        self.retry_timeout = retry_timeout\n        \n        self.failure_count = 0\n        self.last_failure_time = None\n        self.state = CircuitState.CLOSED\n    \n    def call(self, func, *args, **kwargs):\n        \"\"\"Execute function with circuit breaker protection\"\"\"\n        if self.state == CircuitState.OPEN:\n            if self._should_attempt_reset():\n                self.state = CircuitState.HALF_OPEN\n            else:\n                raise Exception(\"Circuit breaker is OPEN\")\n        \n        try:\n            result = func(*args, **kwargs)\n            self._on_success()\n            return result\n        except Exception as e:\n            self._on_failure()\n            raise\n    \n    def _on_success(self):\n        self.failure_count = 0\n        self.state = CircuitState.CLOSED\n    \n    def _on_failure(self):\n        self.failure_count += 1\n        self.last_failure_time = datetime.now()\n        \n        if self.failure_count >= self.failure_threshold:\n            self.state = CircuitState.OPEN\n            print(f\"Circuit breaker opened after {self.failure_count} failures\")\n    \n    def _should_attempt_reset(self):\n        return (\n            self.last_failure_time and\n            datetime.now() - self.last_failure_time > timedelta(seconds=self.retry_timeout)\n        )\n\n# Usage with ML inference service\nclass ResilientMLService:\n    def __init__(self):\n        self.circuit_breaker = CircuitBreaker(\n            failure_threshold=3,\n            timeout=30,\n            retry_timeout=60\n        )\n    \n    @with_retry(max_attempts=2)\n    def predict(self, data):\n        \"\"\"Make prediction with circuit breaker and retry\"\"\"\n        return self.circuit_breaker.call(self._call_model, data)\n    \n    def _call_model(self, data):\n        # Actual model inference\n        response = requests.post(\n            'http://ml-service/predict',\n            json=data,\n            timeout=5\n        )\n        response.raise_for_status()\n        return response.json()\n\nservice = ResilientMLService()\ntry:\n    result = service.predict({'features': [1, 2, 3]})\nexcept Exception as e:\n    print(f\"Service unavailable: {e}\")\n    # Fallback to cached result or default response"
+      }
+    ]
+  }
+]

@@ -4,11 +4,33 @@
     "name": "Wagmi Hooks Pattern",
     "category": "Web3 Frontend",
     "description": "React hooks for Web3 interactions. TypeScript-first, composable, with built-in caching.",
-    "when_to_use": "React dApps, TypeScript projects, modern Web3 frontends",
-    "benefits": "React-friendly, TypeScript support, auto-caching, composable, battle-tested",
-    "drawbacks": "React-specific, learning curve, opinionated patterns",
-    "use_cases": "Reading contracts, sending transactions, wallet management",
     "complexity": "Low",
+    "when_to_use": [
+      "React dApps, TypeScript projects, modern Web3 frontends",
+      "React dApps",
+      "TypeScript projects",
+      "modern Web3 frontends"
+    ],
+    "benefits": [
+      "React-friendly, TypeScript support, auto-caching, composable, battle-tested",
+      "React-friendly",
+      "TypeScript support",
+      "auto-caching",
+      "composable",
+      "battle-tested"
+    ],
+    "drawbacks": [
+      "React-specific, learning curve, opinionated patterns",
+      "React-specific",
+      "learning curve",
+      "opinionated patterns"
+    ],
+    "use_cases": [
+      "Reading contracts, sending transactions, wallet management",
+      "Reading contracts",
+      "sending transactions",
+      "wallet management"
+    ],
     "tags": [
       "web3",
       "react",

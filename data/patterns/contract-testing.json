@@ -1,0 +1,57 @@
+[
+  {
+    "id": "contract-testing",
+    "name": "Contract Testing",
+    "category": "Testing",
+    "complexity": "Medium",
+    "description": "Verifies that a service provider and its consumers agree on the API contract (requests, responses, schemas) using shared, executable contracts, so each side can be tested alone without running the other.",
+    "when_to_use": [
+      "Several services or teams evolve APIs independently",
+      "End-to-end tests for integration are slow or flaky",
+      "Breaking changes must be caught before deployment"
+    ],
+    "benefits": [
+      "Detects breaking API changes early",
+      "Consumers and providers test independently",
+      "Cheaper than full integration environments"
+    ],
+    "drawbacks": [
+      "Contracts must be kept up to date",
+      "Covers interface shape, not business correctness",
+      "Needs tooling and pipeline integration"
+    ],
+    "use_cases": [
+      "Microservice integrations",
+      "Consumer-driven contracts with a broker",
+      "Public API versioning checks"
+    ],
+    "tags": [
+      "testing",
+      "contracts",
+      "api",
+      "microservices",
+      "consumer-driven"
+    ],
+    "source": "Saini, Mastering Design Patterns for Layered Testing (Orange Education), Chapter 6, Contract Testing",
+    "relationships": [
+      {
+        "targetPatternId": "layered-testing",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Contract tests sit at the API layer"
+      },
+      {
+        "targetPatternId": "api-versioning",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Contracts reveal when a change needs a new API version"
+      },
+      {
+        "targetPatternId": "mock-object",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Provider mocks are generated from the contract"
+      }
+    ]
+  }
+]

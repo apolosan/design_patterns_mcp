@@ -4,6 +4,7 @@
     "name": "Single Runner",
     "category": "Data Engineering",
     "description": "Executes a pipeline with strict single-instance semantics, ensuring only one runner processes a given record or job at a time. Prevents duplicate side effects when multiple runners might otherwise pick up the same work.",
+    "complexity": "Medium",
     "when_to_use": [
       "Work items must be processed exactly once per attempt",
       "Multiple schedulers compete for jobs",
@@ -24,7 +25,6 @@
       "Kafka compacted log with consumer-group coordination",
       "Database row-level locks for batch updates"
     ],
-    "complexity": "Medium",
     "tags": [
       "data-engineering",
       "concurrency",
@@ -45,7 +45,7 @@
         "strength": 0.8
       },
       {
-        "target_pattern_id": "idempotency",
+        "target_pattern_id": "keyed-idempotency",
         "type": "complements",
         "strength": 0.6
       }

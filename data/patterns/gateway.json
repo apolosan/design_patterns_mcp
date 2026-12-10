@@ -4,11 +4,28 @@
     "name": "Gateway Pattern",
     "category": "Enterprise",
     "description": "Object that encapsulates access to external system or resource",
-    "when_to_use": "External system access\nAPI wrapping\nProtocol translation",
-    "benefits": "Encapsulation\nProtocol abstraction\nError handling\nTesting",
-    "drawbacks": "Additional layer\nPerformance overhead\nMaintenance",
-    "use_cases": "External APIs\nDatabase access\nFile systems",
     "complexity": "Medium",
+    "when_to_use": [
+      "External system access",
+      "API wrapping",
+      "Protocol translation"
+    ],
+    "benefits": [
+      "Encapsulation",
+      "Protocol abstraction",
+      "Error handling",
+      "Testing"
+    ],
+    "drawbacks": [
+      "Additional layer",
+      "Performance overhead",
+      "Maintenance"
+    ],
+    "use_cases": [
+      "External APIs",
+      "Database access",
+      "File systems"
+    ],
     "tags": [
       "enterprise",
       "gateway",

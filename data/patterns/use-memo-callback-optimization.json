@@ -4,11 +4,34 @@
     "name": "useMemo and useCallback Optimization Pattern",
     "category": "React Hooks",
     "description": "Memoization hooks to prevent unnecessary re-renders and expensive recalculations.",
-    "when_to_use": "Performance optimization, expensive calculations, callback stability, React.memo",
-    "benefits": "Better performance, prevents unnecessary renders, stable references",
-    "drawbacks": "Premature optimization risk, memory overhead, complexity",
-    "use_cases": "Heavy computations, large lists, callback props, derived state, object/array deps",
     "complexity": "Medium",
+    "when_to_use": [
+      "Performance optimization, expensive calculations, callback stability, React.memo",
+      "Performance optimization",
+      "expensive calculations",
+      "callback stability",
+      "React.memo"
+    ],
+    "benefits": [
+      "Better performance, prevents unnecessary renders, stable references",
+      "Better performance",
+      "prevents unnecessary renders",
+      "stable references"
+    ],
+    "drawbacks": [
+      "Premature optimization risk, memory overhead, complexity",
+      "Premature optimization risk",
+      "memory overhead",
+      "complexity"
+    ],
+    "use_cases": [
+      "Heavy computations, large lists, callback props, derived state, object/array deps",
+      "Heavy computations",
+      "large lists",
+      "callback props",
+      "derived state",
+      "object/array deps"
+    ],
     "tags": [
       "react",
       "hooks",

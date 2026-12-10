@@ -4,11 +4,26 @@
     "name": "EIP-2981 Standard Royalties",
     "category": "NFT Royalty",
     "description": "Standard interface for NFT royalty information. Marketplaces can query royalty receiver and amount.",
-    "when_to_use": "All NFTs wanting creator royalties with marketplace support",
-    "benefits": "Standard interface, transparent, marketplace compatible",
-    "drawbacks": "Not enforceable (voluntary compliance), marketplaces can ignore",
-    "use_cases": "NFT collections with creator royalties, artist platforms",
     "complexity": "Low",
+    "when_to_use": [
+      "All NFTs wanting creator royalties with marketplace support"
+    ],
+    "benefits": [
+      "Standard interface, transparent, marketplace compatible",
+      "Standard interface",
+      "transparent",
+      "marketplace compatible"
+    ],
+    "drawbacks": [
+      "Not enforceable (voluntary compliance), marketplaces can ignore",
+      "Not enforceable (voluntary compliance)",
+      "marketplaces can ignore"
+    ],
+    "use_cases": [
+      "NFT collections with creator royalties, artist platforms",
+      "NFT collections with creator royalties",
+      "artist platforms"
+    ],
     "tags": [
       "nft",
       "royalty",

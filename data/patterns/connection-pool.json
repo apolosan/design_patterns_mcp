@@ -4,11 +4,27 @@
     "name": "Connection Pool",
     "category": "Data Access",
     "description": "Maintains cache of database connections to improve performance and resource utilization",
-    "when_to_use": "High-traffic applications\nPerformance optimization\nResource management",
-    "benefits": "Performance improvement\nResource efficiency\nConnection reuse",
-    "drawbacks": "Configuration complexity\nMemory overhead\nConnection leaks",
-    "use_cases": "Web applications\nEnterprise systems\nHigh-concurrency applications",
     "complexity": "Medium",
+    "when_to_use": [
+      "High-traffic applications",
+      "Performance optimization",
+      "Resource management"
+    ],
+    "benefits": [
+      "Performance improvement",
+      "Resource efficiency",
+      "Connection reuse"
+    ],
+    "drawbacks": [
+      "Configuration complexity",
+      "Memory overhead",
+      "Connection leaks"
+    ],
+    "use_cases": [
+      "Web applications",
+      "Enterprise systems",
+      "High-concurrency applications"
+    ],
     "tags": [
       "data-access",
       "performance",

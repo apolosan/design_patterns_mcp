@@ -4,11 +4,37 @@
     "name": "Common Table Expression (CTE) Pattern",
     "category": "Data Query",
     "description": "Defines temporary named result sets using WITH clause that can be referenced within SELECT, INSERT, UPDATE, or DELETE statements. CTEs improve query readability, enable recursive queries, and help break complex queries into manageable logical steps. Particularly powerful for hierarchical data traversal.",
-    "when_to_use": "[\"Simplify complex queries with multiple subqueries\",\"Improve query readability and maintainability\",\"Process hierarchical or recursive data\",\"Reuse same subquery multiple times\",\"Create step-by-step query logic\",\"Replace derived tables for better clarity\"]",
-    "benefits": "[\"Greatly improves code readability\",\"Can be referenced multiple times in query\",\"Enables recursive queries for hierarchical data\",\"Easier to debug than nested subqueries\",\"Supports forward references between CTEs\",\"Better performance than multiple subqueries in some cases\"]",
-    "drawbacks": "[\"May not be materialized (re-executed each time)\",\"Can impact performance if not optimized\",\"Recursive CTEs need termination conditions\",\"Not all databases optimize CTEs equally\"]",
-    "use_cases": "[\"Organizational hierarchies (manager-employee)\",\"Bill of materials (BOM) structures\",\"File system directory traversal\",\"Social network graph traversal\",\"Breaking complex reports into steps\",\"Recursive calculations (Fibonacci, factorials)\"]",
     "complexity": "Medium",
+    "when_to_use": [
+      "Simplify complex queries with multiple subqueries",
+      "Improve query readability and maintainability",
+      "Process hierarchical or recursive data",
+      "Reuse same subquery multiple times",
+      "Create step-by-step query logic",
+      "Replace derived tables for better clarity"
+    ],
+    "benefits": [
+      "Greatly improves code readability",
+      "Can be referenced multiple times in query",
+      "Enables recursive queries for hierarchical data",
+      "Easier to debug than nested subqueries",
+      "Supports forward references between CTEs",
+      "Better performance than multiple subqueries in some cases"
+    ],
+    "drawbacks": [
+      "May not be materialized (re-executed each time)",
+      "Can impact performance if not optimized",
+      "Recursive CTEs need termination conditions",
+      "Not all databases optimize CTEs equally"
+    ],
+    "use_cases": [
+      "Organizational hierarchies (manager-employee)",
+      "Bill of materials (BOM) structures",
+      "File system directory traversal",
+      "Social network graph traversal",
+      "Breaking complex reports into steps",
+      "Recursive calculations (Fibonacci, factorials)"
+    ],
     "tags": [
       "sql",
       "cte",

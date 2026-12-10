@@ -4,11 +4,27 @@
     "name": "CombineLatest Pattern",
     "category": "Reactive",
     "description": "Combines latest values from multiple observables when any emits",
-    "when_to_use": "Form validation\nState combination\nReal-time updates",
-    "benefits": "Latest values\nReal-time combination\nState tracking",
-    "drawbacks": "Frequent emissions\nMemory usage\nTiming sensitivity",
-    "use_cases": "Form validation\nReal-time dashboards\nState management",
     "complexity": "Medium",
+    "when_to_use": [
+      "Form validation",
+      "State combination",
+      "Real-time updates"
+    ],
+    "benefits": [
+      "Latest values",
+      "Real-time combination",
+      "State tracking"
+    ],
+    "drawbacks": [
+      "Frequent emissions",
+      "Memory usage",
+      "Timing sensitivity"
+    ],
+    "use_cases": [
+      "Form validation",
+      "Real-time dashboards",
+      "State management"
+    ],
     "tags": [
       "reactive",
       "combine",

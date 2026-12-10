@@ -4,11 +4,27 @@
     "name": "BehaviorSubject Pattern",
     "category": "Reactive",
     "description": "Subject that requires initial value and emits current value to new subscribers",
-    "when_to_use": "State management\nCurrent value access\nInitial state",
-    "benefits": "Current value access\nState preservation\nImmediate emission",
-    "drawbacks": "Memory overhead\nState management complexity\nInitial value requirement",
-    "use_cases": "Application state\nUser preferences\nConfiguration",
     "complexity": "Medium",
+    "when_to_use": [
+      "State management",
+      "Current value access",
+      "Initial state"
+    ],
+    "benefits": [
+      "Current value access",
+      "State preservation",
+      "Immediate emission"
+    ],
+    "drawbacks": [
+      "Memory overhead",
+      "State management complexity",
+      "Initial value requirement"
+    ],
+    "use_cases": [
+      "Application state",
+      "User preferences",
+      "Configuration"
+    ],
     "tags": [
       "reactive",
       "state",

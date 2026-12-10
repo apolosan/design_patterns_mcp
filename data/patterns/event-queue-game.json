@@ -4,11 +4,27 @@
     "name": "Event Queue (Game)",
     "category": "Game Development",
     "description": "Queues events for processing to decouple game systems and manage timing",
-    "when_to_use": "Decoupled systems\nEvent management\nAudio systems",
-    "benefits": "System decoupling\nEvent ordering\nPerformance control",
-    "drawbacks": "Memory usage\nEvent management\nProcessing delays",
-    "use_cases": "Audio systems\nAnimation triggers\nGame events",
     "complexity": "Medium",
+    "when_to_use": [
+      "Decoupled systems",
+      "Event management",
+      "Audio systems"
+    ],
+    "benefits": [
+      "System decoupling",
+      "Event ordering",
+      "Performance control"
+    ],
+    "drawbacks": [
+      "Memory usage",
+      "Event management",
+      "Processing delays"
+    ],
+    "use_cases": [
+      "Audio systems",
+      "Animation triggers",
+      "Game events"
+    ],
     "tags": [
       "game",
       "events",

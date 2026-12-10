@@ -10,12 +10,13 @@
  *    skipped and reported. The seeder's own default relationship type
  *    ('related') must pass validate().
  */
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
 import fs from 'fs';
 import os from 'os';
 import path from 'path';
 import { DatabaseManager } from '../../src/services/database-manager.js';
 import { MigrationManager } from '../../src/services/migrations.js';
+import { logger } from '../../src/services/logger.js';
 import { createPatternSeeder } from '../../src/services/pattern-seeder.js';
 import { createTempDatabasePath } from '../helpers/test-db.js';
 
@@ -69,6 +70,20 @@ describe('PatternSeeder robustness', () => {
       )?.count ?? -1
     );
   }
+
+  it('treats a missing patterns directory as "nothing to seed" without logging an error (plugin ships only the DB)', async () => {
+    const errorSpy = vi.spyOn(logger, 'error');
+    const seeder = createPatternSeeder(db, {
+      patternsPath: path.join(patternsDir, 'does-not-exist'),
+      skipExisting: true,
+    });
+
+    const result = await seeder.seedAll();
+
+    expect(result.success).toBe(true);
+    expect(errorSpy).not.toHaveBeenCalled();
+    errorSpy.mockRestore();
+  });
 
   it('does not duplicate implementations when seeding twice with skipExisting', async () => {
     const seeder = createPatternSeeder(db, { patternsPath: patternsDir, skipExisting: true });

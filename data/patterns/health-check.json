@@ -4,11 +4,27 @@
     "name": "Health Check Pattern",
     "category": "Cloud-Native",
     "description": "Provides endpoints to monitor service health and availability",
-    "when_to_use": "Service monitoring\nLoad balancer integration\nDeployment validation",
-    "benefits": "Service visibility\nAutomated recovery\nLoad balancer integration",
-    "drawbacks": "Additional endpoints\nHealth check overhead\nFalse positives",
-    "use_cases": "Kubernetes probes\nLoad balancers\nService discovery",
     "complexity": "Low",
+    "when_to_use": [
+      "Service monitoring",
+      "Load balancer integration",
+      "Deployment validation"
+    ],
+    "benefits": [
+      "Service visibility",
+      "Automated recovery",
+      "Load balancer integration"
+    ],
+    "drawbacks": [
+      "Additional endpoints",
+      "Health check overhead",
+      "False positives"
+    ],
+    "use_cases": [
+      "Kubernetes probes",
+      "Load balancers",
+      "Service discovery"
+    ],
     "tags": [
       "monitoring",
       "health",

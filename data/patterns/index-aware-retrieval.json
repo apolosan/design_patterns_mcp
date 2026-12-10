@@ -1,0 +1,52 @@
+[
+  {
+    "id": "index-aware-retrieval",
+    "name": "Index-Aware Retrieval",
+    "category": "AI/ML",
+    "complexity": "High",
+    "description": "Improves RAG retrieval by using what is known about how chunks were indexed: hypothetical answer embeddings, query expansion, hybrid keyword plus semantic search, and graph-based retrieval to bridge the gap between questions and chunks.",
+    "when_to_use": [
+      "The question is not literally in the knowledge base",
+      "The corpus uses technical vocabulary users do not use",
+      "Answers need several chunks interpreted together"
+    ],
+    "benefits": [
+      "Retrieves chunks that naive similarity misses",
+      "Components can be added one at a time",
+      "Fits different content types"
+    ],
+    "drawbacks": [
+      "More LLM calls and latency",
+      "Each technique needs evaluation to prove it helps",
+      "Graph and hybrid indexes add infrastructure"
+    ],
+    "use_cases": [
+      "Searching technical manuals with layperson questions",
+      "Questions spanning multiple documents",
+      "Domain-specific jargon corpora"
+    ],
+    "tags": [
+      "rag",
+      "retrieval",
+      "hyde",
+      "query-expansion",
+      "hybrid-search",
+      "graphrag"
+    ],
+    "source": "Lakshmanan & Hapke, Generative AI Design Patterns (O'Reilly), Chapter 4, Pattern 9: Index-Aware Retrieval",
+    "relationships": [
+      {
+        "targetPatternId": "rag-pattern",
+        "type": "extends",
+        "strength": 0.7,
+        "description": "Improves the retrieval step of basic RAG"
+      },
+      {
+        "targetPatternId": "vector-search",
+        "type": "uses",
+        "strength": 0.7,
+        "description": "Builds on semantic similarity search"
+      }
+    ]
+  }
+]

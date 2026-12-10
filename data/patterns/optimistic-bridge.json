@@ -4,11 +4,30 @@
     "name": "Optimistic Bridge",
     "category": "Cross-Chain",
     "description": "Assume relayer messages valid, allow fraud proof challenges. Gas-efficient but delayed finality.",
-    "when_to_use": "Cost-sensitive bridges, high-value transfers, acceptable latency",
-    "benefits": "Low gas costs, simple relayers, scales well",
-    "drawbacks": "7-day challenge period, fraud proof complexity, liveness assumptions",
-    "use_cases": "Optimism/Arbitrum native bridges, Nomad (legacy)",
     "complexity": "High",
+    "when_to_use": [
+      "Cost-sensitive bridges, high-value transfers, acceptable latency",
+      "Cost-sensitive bridges",
+      "high-value transfers",
+      "acceptable latency"
+    ],
+    "benefits": [
+      "Low gas costs, simple relayers, scales well",
+      "Low gas costs",
+      "simple relayers",
+      "scales well"
+    ],
+    "drawbacks": [
+      "7-day challenge period, fraud proof complexity, liveness assumptions",
+      "7-day challenge period",
+      "fraud proof complexity",
+      "liveness assumptions"
+    ],
+    "use_cases": [
+      "Optimism/Arbitrum native bridges, Nomad (legacy)",
+      "Optimism/Arbitrum native bridges",
+      "Nomad (legacy)"
+    ],
     "tags": [
       "cross-chain",
       "optimistic",

@@ -4,11 +4,33 @@
     "name": "React 19 New Features",
     "category": "React Modern",
     "description": "React 19 features: use hook, form actions, useOptimistic, useFormStatus.",
-    "when_to_use": "React 19+ apps, async data, form handling, optimistic updates",
-    "benefits": "Better DX, built-in form handling, optimistic updates, simpler async",
-    "drawbacks": "React 19 only (cutting edge), ecosystem catching up",
-    "use_cases": "Form submissions, async resources, optimistic UI, loading states",
     "complexity": "Medium",
+    "when_to_use": [
+      "React 19+ apps, async data, form handling, optimistic updates",
+      "React 19+ apps",
+      "async data",
+      "form handling",
+      "optimistic updates"
+    ],
+    "benefits": [
+      "Better DX, built-in form handling, optimistic updates, simpler async",
+      "Better DX",
+      "built-in form handling",
+      "optimistic updates",
+      "simpler async"
+    ],
+    "drawbacks": [
+      "React 19 only (cutting edge), ecosystem catching up",
+      "React 19 only (cutting edge)",
+      "ecosystem catching up"
+    ],
+    "use_cases": [
+      "Form submissions, async resources, optimistic UI, loading states",
+      "Form submissions",
+      "async resources",
+      "optimistic UI",
+      "loading states"
+    ],
     "tags": [
       "react",
       "react-19",

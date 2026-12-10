@@ -4,6 +4,7 @@
     "name": "FIFO Orderer",
     "category": "Data Engineering",
     "description": "Preserves first-in-first-out ordering of records through a pipeline by assigning monotonic sequence numbers and reordering out-of-order arrivals before downstream emission. Guarantees per-key or global order depending on partitioning.",
+    "complexity": "Medium",
     "when_to_use": [
       "Downstream systems require strict order (e.g., financial ledgers)",
       "Upstream may emit records out of order due to retries or parallelism",
@@ -24,7 +25,6 @@
       "Event sourcing sequence numbers",
       "CDC stream ordering per partition"
     ],
-    "complexity": "Medium",
     "tags": [
       "data-engineering",
       "ordering",

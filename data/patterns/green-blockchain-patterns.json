@@ -4,11 +4,30 @@
     "name": "Green Blockchain Patterns",
     "category": "Sustainable Blockchain",
     "description": "Carbon-neutral or carbon-negative blockchain operations. Built-in offset mechanisms.",
-    "when_to_use": "Sustainable crypto, green NFTs, climate-positive protocols",
-    "benefits": "Net zero or negative emissions, positive branding, sustainable",
-    "drawbacks": "Ongoing offset costs, verification overhead",
-    "use_cases": "Algorand (carbon negative), Tezos (green), Celo",
     "complexity": "Medium",
+    "when_to_use": [
+      "Sustainable crypto, green NFTs, climate-positive protocols",
+      "Sustainable crypto",
+      "green NFTs",
+      "climate-positive protocols"
+    ],
+    "benefits": [
+      "Net zero or negative emissions, positive branding, sustainable",
+      "Net zero or negative emissions",
+      "positive branding",
+      "sustainable"
+    ],
+    "drawbacks": [
+      "Ongoing offset costs, verification overhead",
+      "Ongoing offset costs",
+      "verification overhead"
+    ],
+    "use_cases": [
+      "Algorand (carbon negative), Tezos (green), Celo",
+      "Algorand (carbon negative)",
+      "Tezos (green)",
+      "Celo"
+    ],
     "tags": [
       "sustainable",
       "green",

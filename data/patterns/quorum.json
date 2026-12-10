@@ -4,11 +4,19 @@
     "name": "Quorum",
     "category": "Distributed Systems",
     "description": "A pattern requiring a majority or minimum number of nodes to agree on an operation",
-    "when_to_use": "Distributed consensus, data consistency, fault tolerance",
-    "benefits": "Fault tolerance, data consistency, prevents split-brain scenarios",
-    "drawbacks": "Latency increase, complexity, potential for unavailability",
-    "use_cases": "Distributed databases, consensus algorithms, leader election",
     "complexity": "High",
+    "when_to_use": [
+      "Distributed consensus, data consistency, fault tolerance"
+    ],
+    "benefits": [
+      "Fault tolerance, data consistency, prevents split-brain scenarios"
+    ],
+    "drawbacks": [
+      "Latency increase, complexity, potential for unavailability"
+    ],
+    "use_cases": [
+      "Distributed databases, consensus algorithms, leader election"
+    ],
     "tags": [
       "distributed-systems",
       "consensus",

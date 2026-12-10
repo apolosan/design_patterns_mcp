@@ -4,11 +4,31 @@
     "name": "Stealth Address Pattern",
     "category": "Privacy",
     "description": "Generate one-time addresses from master public key. Recipient privacy, unlinkable transactions.",
-    "when_to_use": "Private payments, anonymous airdrops, unlinkable transactions",
-    "benefits": "Unlinkable transactions, recipient privacy, no address reuse",
-    "drawbacks": "Requires scanning, complex key management, UX challenges",
-    "use_cases": "Umbra protocol, private transfers, anonymous recipients",
     "complexity": "Very High",
+    "when_to_use": [
+      "Private payments, anonymous airdrops, unlinkable transactions",
+      "Private payments",
+      "anonymous airdrops",
+      "unlinkable transactions"
+    ],
+    "benefits": [
+      "Unlinkable transactions, recipient privacy, no address reuse",
+      "Unlinkable transactions",
+      "recipient privacy",
+      "no address reuse"
+    ],
+    "drawbacks": [
+      "Requires scanning, complex key management, UX challenges",
+      "Requires scanning",
+      "complex key management",
+      "UX challenges"
+    ],
+    "use_cases": [
+      "Umbra protocol, private transfers, anonymous recipients",
+      "Umbra protocol",
+      "private transfers",
+      "anonymous recipients"
+    ],
     "tags": [
       "privacy",
       "stealth-address",

@@ -4,11 +4,28 @@
     "name": "Command Query Responsibility Segregation",
     "category": "Architectural",
     "description": "Separates read and write operations using different models",
-    "when_to_use": "Complex read/write patterns\nPerformance optimization\nEvent sourcing",
-    "benefits": "Performance\nScalability\nFlexibility\nOptimized models",
-    "drawbacks": "Increased complexity\nEventual consistency\nCode duplication",
-    "use_cases": "High-performance systems\nEvent sourcing\nComplex reporting",
     "complexity": "High",
+    "when_to_use": [
+      "Complex read/write patterns",
+      "Performance optimization",
+      "Event sourcing"
+    ],
+    "benefits": [
+      "Performance",
+      "Scalability",
+      "Flexibility",
+      "Optimized models"
+    ],
+    "drawbacks": [
+      "Increased complexity",
+      "Eventual consistency",
+      "Code duplication"
+    ],
+    "use_cases": [
+      "High-performance systems",
+      "Event sourcing",
+      "Complex reporting"
+    ],
     "tags": [
       "command-query",
       "performance",

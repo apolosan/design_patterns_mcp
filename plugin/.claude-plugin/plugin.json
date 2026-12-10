@@ -1,0 +1,12 @@
+{
+  "name": "design-patterns",
+  "version": "0.8.0",
+  "description": "Recomenda e detalha design patterns a partir de um catálogo de 700+ padrões (GoF, arquitetura, cloud-native, IA/agentes, dados, concorrência, segurança), com busca semântica local.",
+  "keywords": [
+    "design-patterns",
+    "architecture",
+    "mcp",
+    "patterns"
+  ],
+  "license": "MIT"
+}

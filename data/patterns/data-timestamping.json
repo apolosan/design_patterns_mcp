@@ -4,11 +4,31 @@
     "name": "Data Timestamping Pattern",
     "category": "Blockchain",
     "description": "Creates cryptographic proof that data existed at a specific time using blockchain anchoring",
-    "when_to_use": "Proof of existence\nIntellectual property protection\nCompliance requirements\nDocument timestamping",
-    "benefits": "Tamper-proof timestamp\nLegal evidence\nAudit trail\nIntegrity verification",
-    "drawbacks": "Cost considerations\nPrivacy concerns\nBlockchain dependency\nVerification complexity",
-    "use_cases": "IP protection\nLegal evidence\nAudit compliance\nDocument timestamping",
     "complexity": "Medium",
+    "when_to_use": [
+      "Proof of existence",
+      "Intellectual property protection",
+      "Compliance requirements",
+      "Document timestamping"
+    ],
+    "benefits": [
+      "Tamper-proof timestamp",
+      "Legal evidence",
+      "Audit trail",
+      "Integrity verification"
+    ],
+    "drawbacks": [
+      "Cost considerations",
+      "Privacy concerns",
+      "Blockchain dependency",
+      "Verification complexity"
+    ],
+    "use_cases": [
+      "IP protection",
+      "Legal evidence",
+      "Audit compliance",
+      "Document timestamping"
+    ],
     "tags": [
       "blockchain",
       "timestamping",

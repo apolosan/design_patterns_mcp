@@ -4,11 +4,28 @@
     "name": "Transfer Learning",
     "category": "AI/ML",
     "description": "Leverages knowledge from pre-trained models for new tasks",
-    "when_to_use": "Limited training data\nSimilar domains\nFaster training",
-    "benefits": "Faster training\nBetter performance\nLess data needed\nKnowledge reuse",
-    "drawbacks": "Domain similarity required\nPotential negative transfer\nModel selection",
-    "use_cases": "Image classification\nNLP tasks\nDomain adaptation",
     "complexity": "Medium",
+    "when_to_use": [
+      "Limited training data",
+      "Similar domains",
+      "Faster training"
+    ],
+    "benefits": [
+      "Faster training",
+      "Better performance",
+      "Less data needed",
+      "Knowledge reuse"
+    ],
+    "drawbacks": [
+      "Domain similarity required",
+      "Potential negative transfer",
+      "Model selection"
+    ],
+    "use_cases": [
+      "Image classification",
+      "NLP tasks",
+      "Domain adaptation"
+    ],
     "tags": [
       "transfer",
       "pre-trained",

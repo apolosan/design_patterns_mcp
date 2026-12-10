@@ -4,6 +4,7 @@
     "name": "Metadata Enhancer",
     "category": "Data Engineering",
     "description": "Augments records with computed metadata derived from the payload itself (e.g., inferred types, normalized fields, statistical summaries). Unlike the Metadata Decorator, the enhancer inspects record content.",
+    "complexity": "Medium",
     "when_to_use": [
       "Schema is loose or unknown (semi-structured data)",
       "Downstream indexing benefits from precomputed stats",
@@ -24,7 +25,6 @@
       "PII detection tagging",
       "Geo-coordinate enrichment"
     ],
-    "complexity": "Medium",
     "tags": [
       "data-engineering",
       "metadata",

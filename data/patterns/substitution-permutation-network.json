@@ -4,11 +4,35 @@
     "name": "Substitution-Permutation Network (SPN)",
     "category": "Security",
     "description": "Block cipher construction using alternating layers of substitution (S-boxes) and permutation (P-boxes). Each bit of output depends on all input bits, providing confusion and diffusion. Round keys are XORed at each round.",
-    "when_to_use": "[\"High-performance block ciphers\",\"Parallel processing applications\",\"Modern CPU architectures\",\"Speed-critical applications\"]",
-    "benefits": "[\"Inherently parallel\",\"Fast on modern CPUs\",\"Proven security properties\",\"High throughput\"]",
-    "drawbacks": "[\"Complex S-box design requirements\",\"Vulnerable to side-channel attacks\",\"Requires invertible components\",\"Higher implementation complexity\"]",
-    "use_cases": "[\"AES (Rijndael)\",\"3-Way\",\"Kalyna\",\"Kuznyechik\",\"PRESENT\",\"SAFER\",\"SHARK\",\"Square\"]",
     "complexity": "Very High",
+    "when_to_use": [
+      "High-performance block ciphers",
+      "Parallel processing applications",
+      "Modern CPU architectures",
+      "Speed-critical applications"
+    ],
+    "benefits": [
+      "Inherently parallel",
+      "Fast on modern CPUs",
+      "Proven security properties",
+      "High throughput"
+    ],
+    "drawbacks": [
+      "Complex S-box design requirements",
+      "Vulnerable to side-channel attacks",
+      "Requires invertible components",
+      "Higher implementation complexity"
+    ],
+    "use_cases": [
+      "AES (Rijndael)",
+      "3-Way",
+      "Kalyna",
+      "Kuznyechik",
+      "PRESENT",
+      "SAFER",
+      "SHARK",
+      "Square"
+    ],
     "tags": [
       "cryptography",
       "block-cipher",

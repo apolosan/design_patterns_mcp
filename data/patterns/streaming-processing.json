@@ -4,11 +4,27 @@
     "name": "Streaming Processing",
     "category": "Performance",
     "description": "Processes data in streams to handle large datasets without loading everything into memory",
-    "when_to_use": "Large datasets\nMemory constraints\nReal-time processing",
-    "benefits": "Memory efficiency\nReal-time processing\nScalable data handling",
-    "drawbacks": "Complex implementation\nState management\nError handling",
-    "use_cases": "Big data processing\nReal-time analytics\nFile processing",
     "complexity": "High",
+    "when_to_use": [
+      "Large datasets",
+      "Memory constraints",
+      "Real-time processing"
+    ],
+    "benefits": [
+      "Memory efficiency",
+      "Real-time processing",
+      "Scalable data handling"
+    ],
+    "drawbacks": [
+      "Complex implementation",
+      "State management",
+      "Error handling"
+    ],
+    "use_cases": [
+      "Big data processing",
+      "Real-time analytics",
+      "File processing"
+    ],
     "tags": [
       "performance",
       "streaming",

@@ -4,11 +4,27 @@
     "name": "Page Controller",
     "category": "Enterprise",
     "description": "Object that acts as an interface to page system for specific page or action",
-    "when_to_use": "Simple web applications\nPage-specific logic\nDirect mapping",
-    "benefits": "Simple implementation\nDirect mapping\nEasy to understand",
-    "drawbacks": "Code duplication\nLimited reuse\nMaintenance overhead",
-    "use_cases": "Simple web pages\nForm handling\nPage-specific operations",
     "complexity": "Low",
+    "when_to_use": [
+      "Simple web applications",
+      "Page-specific logic",
+      "Direct mapping"
+    ],
+    "benefits": [
+      "Simple implementation",
+      "Direct mapping",
+      "Easy to understand"
+    ],
+    "drawbacks": [
+      "Code duplication",
+      "Limited reuse",
+      "Maintenance overhead"
+    ],
+    "use_cases": [
+      "Simple web pages",
+      "Form handling",
+      "Page-specific operations"
+    ],
     "tags": [
       "enterprise",
       "web",

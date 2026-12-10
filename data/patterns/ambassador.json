@@ -4,11 +4,27 @@
     "name": "Ambassador",
     "category": "Microservices",
     "description": "Helper service that sends network requests on behalf of main service",
-    "when_to_use": "Network abstraction\nProtocol translation\nConnection management",
-    "benefits": "Network abstraction\nConnection pooling\nProtocol handling",
-    "drawbacks": "Network overhead\nAdditional complexity\nLatency",
-    "use_cases": "Database connections\nExternal APIs\nProtocol translation",
     "complexity": "Medium",
+    "when_to_use": [
+      "Network abstraction",
+      "Protocol translation",
+      "Connection management"
+    ],
+    "benefits": [
+      "Network abstraction",
+      "Connection pooling",
+      "Protocol handling"
+    ],
+    "drawbacks": [
+      "Network overhead",
+      "Additional complexity",
+      "Latency"
+    ],
+    "use_cases": [
+      "Database connections",
+      "External APIs",
+      "Protocol translation"
+    ],
     "tags": [
       "microservices",
       "networking",

@@ -4,11 +4,27 @@
     "name": "Strangler Fig",
     "category": "Microservices",
     "description": "Gradually replaces legacy system by redirecting traffic to new services",
-    "when_to_use": "Legacy migration\nGradual replacement\nRisk mitigation",
-    "benefits": "Gradual migration\nRisk reduction\nParallel operation",
-    "drawbacks": "Complex routing\nExtended timeline\nResource duplication",
-    "use_cases": "Legacy modernization\nSystem migration\nPhased replacements",
     "complexity": "High",
+    "when_to_use": [
+      "Legacy migration",
+      "Gradual replacement",
+      "Risk mitigation"
+    ],
+    "benefits": [
+      "Gradual migration",
+      "Risk reduction",
+      "Parallel operation"
+    ],
+    "drawbacks": [
+      "Complex routing",
+      "Extended timeline",
+      "Resource duplication"
+    ],
+    "use_cases": [
+      "Legacy modernization",
+      "System migration",
+      "Phased replacements"
+    ],
     "tags": [
       "microservices",
       "migration",

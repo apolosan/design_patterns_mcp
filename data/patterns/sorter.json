@@ -1,0 +1,51 @@
+[
+  {
+    "id": "sorter",
+    "name": "Sorter",
+    "category": "Data Storage",
+    "complexity": "Low",
+    "description": "Declares sort columns on a table so the engine stores rows in that order and keeps min/max metadata per block, letting queries on those columns skip blocks that cannot match.",
+    "when_to_use": [
+      "Queries repeatedly filter or sort by the same columns",
+      "Partitioning and bucketing are already in place but scans are still slow",
+      "The storage format keeps per-block statistics (Parquet, ORC, Delta, Iceberg)"
+    ],
+    "benefits": [
+      "Cheap to declare and maintained by the engine",
+      "Reduces data read for range and equality filters",
+      "Combines with partitioning and bucketing"
+    ],
+    "drawbacks": [
+      "Only benefits queries on the leading sort columns",
+      "Writes cost more because data must be ordered",
+      "Order degrades over time unless compaction rewrites files"
+    ],
+    "use_cases": [
+      "Time-range queries on event tables",
+      "Lookups by id in sorted Parquet files",
+      "Z-order or clustering in lakehouse tables"
+    ],
+    "tags": [
+      "sorting",
+      "clustering",
+      "data-skipping",
+      "query-performance",
+      "lakehouse"
+    ],
+    "source": "Konieczny, Data Engineering Design Patterns (O'Reilly), Chapter 8, Pattern: Sorter",
+    "relationships": [
+      {
+        "targetPatternId": "bucket",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Bucketing colocates groups of rows; sorting orders rows within them"
+      },
+      {
+        "targetPatternId": "fast-metadata-cleaner",
+        "type": "relates-to",
+        "strength": 0.7,
+        "description": "Both are storage-layout optimizations for tables"
+      }
+    ]
+  }
+]

@@ -4,11 +4,31 @@
     "name": "Outbox Pattern",
     "category": "Event-Driven",
     "description": "Guarantees reliable event delivery by storing events in the same transaction as data changes",
-    "when_to_use": "Event-driven systems\nReliable messaging\nDual-write prevention\nTransactional outbox",
-    "benefits": "Reliable delivery\nDual-write solution\nTransactional integrity\nSimple implementation",
-    "drawbacks": "Message relay complexity\nEvent ordering\nDuplicate handling\nImplementation overhead",
-    "use_cases": "Microservices events\nDatabase-triggered messaging\nReliable publish/subscribe\nTransactional messaging",
     "complexity": "Medium",
+    "when_to_use": [
+      "Event-driven systems",
+      "Reliable messaging",
+      "Dual-write prevention",
+      "Transactional outbox"
+    ],
+    "benefits": [
+      "Reliable delivery",
+      "Dual-write solution",
+      "Transactional integrity",
+      "Simple implementation"
+    ],
+    "drawbacks": [
+      "Message relay complexity",
+      "Event ordering",
+      "Duplicate handling",
+      "Implementation overhead"
+    ],
+    "use_cases": [
+      "Microservices events",
+      "Database-triggered messaging",
+      "Reliable publish/subscribe",
+      "Transactional messaging"
+    ],
     "tags": [
       "event-driven",
       "outbox",

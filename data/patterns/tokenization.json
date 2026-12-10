@@ -4,11 +4,32 @@
     "name": "Tokenization Pattern",
     "category": "Blockchain",
     "description": "Represents real-world assets as blockchain tokens enabling fractional ownership and programmability",
-    "when_to_use": "Real estate tokenization\nArt and collectibles\nSecurities (with compliance)\nLoyalty points",
-    "benefits": "Fractional ownership\nLiquidity\nProgrammability\nTransparency\nGlobal access",
-    "drawbacks": "Regulatory complexity\nCustody concerns\nValuation challenges\nLegal integration",
-    "use_cases": "Real estate\nArt investment\nSecurities tokenization\nSupply chain",
     "complexity": "High",
+    "when_to_use": [
+      "Real estate tokenization",
+      "Art and collectibles",
+      "Securities (with compliance)",
+      "Loyalty points"
+    ],
+    "benefits": [
+      "Fractional ownership",
+      "Liquidity",
+      "Programmability",
+      "Transparency",
+      "Global access"
+    ],
+    "drawbacks": [
+      "Regulatory complexity",
+      "Custody concerns",
+      "Valuation challenges",
+      "Legal integration"
+    ],
+    "use_cases": [
+      "Real estate",
+      "Art investment",
+      "Securities tokenization",
+      "Supply chain"
+    ],
     "tags": [
       "blockchain",
       "tokenization",

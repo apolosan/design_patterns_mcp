@@ -4,11 +4,27 @@
     "name": "Correlation Identifier",
     "category": "Integration",
     "description": "Tracks related messages across multiple processing steps",
-    "when_to_use": "Message correlation\nRequest tracking\nDistributed processing",
-    "benefits": "Message tracking\nRequest correlation\nDebugging support",
-    "drawbacks": "Identifier management\nStorage overhead\nPropagation complexity",
-    "use_cases": "Request tracking\nDistributed transactions\nAudit trails",
     "complexity": "Medium",
+    "when_to_use": [
+      "Message correlation",
+      "Request tracking",
+      "Distributed processing"
+    ],
+    "benefits": [
+      "Message tracking",
+      "Request correlation",
+      "Debugging support"
+    ],
+    "drawbacks": [
+      "Identifier management",
+      "Storage overhead",
+      "Propagation complexity"
+    ],
+    "use_cases": [
+      "Request tracking",
+      "Distributed transactions",
+      "Audit trails"
+    ],
     "tags": [
       "integration",
       "correlation",

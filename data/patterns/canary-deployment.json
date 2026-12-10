@@ -4,11 +4,27 @@
     "name": "Canary Deployment",
     "category": "Microservices",
     "description": "Gradually rolls out changes to subset of users before full deployment",
-    "when_to_use": "Risk reduction\nGradual rollout\nA/B testing",
-    "benefits": "Risk reduction\nGradual rollout\nReal-world testing",
-    "drawbacks": "Complex routing\nMonitoring overhead\nPartial rollbacks",
-    "use_cases": "Feature rollouts\nRisk mitigation\nPerformance testing",
     "complexity": "Medium",
+    "when_to_use": [
+      "Risk reduction",
+      "Gradual rollout",
+      "A/B testing"
+    ],
+    "benefits": [
+      "Risk reduction",
+      "Gradual rollout",
+      "Real-world testing"
+    ],
+    "drawbacks": [
+      "Complex routing",
+      "Monitoring overhead",
+      "Partial rollbacks"
+    ],
+    "use_cases": [
+      "Feature rollouts",
+      "Risk mitigation",
+      "Performance testing"
+    ],
     "tags": [
       "microservices",
       "deployment",

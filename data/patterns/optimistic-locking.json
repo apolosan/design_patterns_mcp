@@ -4,11 +4,27 @@
     "name": "Optimistic Locking",
     "category": "Data Access",
     "description": "Assumes conflicts are rare and checks for conflicts at commit time",
-    "when_to_use": "Low conflict scenarios\nPerformance requirements\nScalable systems",
-    "benefits": "Better performance\nNo deadlocks\nHigh concurrency",
-    "drawbacks": "Conflict handling\nRetry logic\nVersion management",
-    "use_cases": "Web applications\nDistributed systems\nHigh-concurrency scenarios",
     "complexity": "Medium",
+    "when_to_use": [
+      "Low conflict scenarios",
+      "Performance requirements",
+      "Scalable systems"
+    ],
+    "benefits": [
+      "Better performance",
+      "No deadlocks",
+      "High concurrency"
+    ],
+    "drawbacks": [
+      "Conflict handling",
+      "Retry logic",
+      "Version management"
+    ],
+    "use_cases": [
+      "Web applications",
+      "Distributed systems",
+      "High-concurrency scenarios"
+    ],
     "tags": [
       "data-access",
       "concurrency",

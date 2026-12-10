@@ -4,11 +4,27 @@
     "name": "Message Store",
     "category": "Integration",
     "description": "Persistent storage for messages to ensure delivery and recovery",
-    "when_to_use": "Message persistence\nReliability\nRecovery scenarios",
-    "benefits": "Message persistence\nReliability\nRecovery capability",
-    "drawbacks": "Storage overhead\nPerformance impact\nMaintenance complexity",
-    "use_cases": "Critical messaging\nAudit trails\nMessage recovery",
     "complexity": "Medium",
+    "when_to_use": [
+      "Message persistence",
+      "Reliability",
+      "Recovery scenarios"
+    ],
+    "benefits": [
+      "Message persistence",
+      "Reliability",
+      "Recovery capability"
+    ],
+    "drawbacks": [
+      "Storage overhead",
+      "Performance impact",
+      "Maintenance complexity"
+    ],
+    "use_cases": [
+      "Critical messaging",
+      "Audit trails",
+      "Message recovery"
+    ],
     "tags": [
       "integration",
       "persistence",

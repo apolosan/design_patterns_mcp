@@ -4,11 +4,36 @@
     "name": "Circular Buffer",
     "category": "Embedded Systems",
     "description": "Fixed-size buffer that wraps around when full, providing efficient FIFO storage with constant-time operations for embedded systems with limited memory",
-    "when_to_use": "Streaming data processing\nInterrupt-driven data collection\nProducer-consumer scenarios\nLimited memory environments\nReal-time data buffering\nUART/SPI communication buffers",
-    "benefits": "Constant time complexity O(1)\nFixed memory usage\nNo dynamic allocation\nThread-safe with proper implementation\nEfficient for embedded systems",
-    "drawbacks": "Fixed size limitation\nData loss on overflow\nComplexity with multiple producers/consumers\nPointer management required",
-    "use_cases": "Serial communication buffers\nAudio/video streaming\nSensor data collection\nEvent logging\nNetwork packet buffering\nReal-time data acquisition",
     "complexity": "Medium",
+    "when_to_use": [
+      "Streaming data processing",
+      "Interrupt-driven data collection",
+      "Producer-consumer scenarios",
+      "Limited memory environments",
+      "Real-time data buffering",
+      "UART/SPI communication buffers"
+    ],
+    "benefits": [
+      "Constant time complexity O(1)",
+      "Fixed memory usage",
+      "No dynamic allocation",
+      "Thread-safe with proper implementation",
+      "Efficient for embedded systems"
+    ],
+    "drawbacks": [
+      "Fixed size limitation",
+      "Data loss on overflow",
+      "Complexity with multiple producers/consumers",
+      "Pointer management required"
+    ],
+    "use_cases": [
+      "Serial communication buffers",
+      "Audio/video streaming",
+      "Sensor data collection",
+      "Event logging",
+      "Network packet buffering",
+      "Real-time data acquisition"
+    ],
     "tags": [
       "embedded",
       "data-structure",

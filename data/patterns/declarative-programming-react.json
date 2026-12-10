@@ -4,11 +4,30 @@
     "name": "Declarative Programming Pattern",
     "category": "React Fundamentals",
     "description": "Paradigm shift from imperative DOM manipulation to declarative UI description. React handles the how, you specify the what.",
-    "when_to_use": "All React applications, UI state management, component rendering",
-    "benefits": "Easier to understand and maintain, predictable state management, less boilerplate",
-    "drawbacks": "Learning curve for imperative developers, abstraction overhead",
-    "use_cases": "Building UIs, state-driven interfaces, component composition",
     "complexity": "Low",
+    "when_to_use": [
+      "All React applications, UI state management, component rendering",
+      "All React applications",
+      "UI state management",
+      "component rendering"
+    ],
+    "benefits": [
+      "Easier to understand and maintain, predictable state management, less boilerplate",
+      "Easier to understand and maintain",
+      "predictable state management",
+      "less boilerplate"
+    ],
+    "drawbacks": [
+      "Learning curve for imperative developers, abstraction overhead",
+      "Learning curve for imperative developers",
+      "abstraction overhead"
+    ],
+    "use_cases": [
+      "Building UIs, state-driven interfaces, component composition",
+      "Building UIs",
+      "state-driven interfaces",
+      "component composition"
+    ],
     "tags": [
       "react",
       "declarative",

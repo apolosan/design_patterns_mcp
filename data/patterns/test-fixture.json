@@ -4,11 +4,27 @@
     "name": "Test Fixture",
     "category": "Testing",
     "description": "Fixed state of software under test used as baseline for running tests",
-    "when_to_use": "Consistent test environment\nSetup/teardown\nShared state",
-    "benefits": "Consistent environment\nShared setup\nReliable tests",
-    "drawbacks": "Test coupling\nSetup complexity\nState management",
-    "use_cases": "Database setup\nFile systems\nConfiguration",
     "complexity": "Medium",
+    "when_to_use": [
+      "Consistent test environment",
+      "Setup/teardown",
+      "Shared state"
+    ],
+    "benefits": [
+      "Consistent environment",
+      "Shared setup",
+      "Reliable tests"
+    ],
+    "drawbacks": [
+      "Test coupling",
+      "Setup complexity",
+      "State management"
+    ],
+    "use_cases": [
+      "Database setup",
+      "File systems",
+      "Configuration"
+    ],
     "tags": [
       "testing",
       "fixture",

@@ -4,11 +4,30 @@
     "name": "ReAct Pattern",
     "category": "Agentic AI",
     "description": "Integrates reasoning (Thought) and action (Action) in an iterative cycle for complex problem solving",
-    "when_to_use": "Multi-step problem resolution\nQA with external knowledge\nInteractive dialogue\nComplex task planning",
-    "benefits": "Balanced reasoning and action\nHandles uncertainty well\nTransparent thought process\nAdaptable to changing environments",
-    "drawbacks": "Increased token usage\nMay over-think simple problems\nComplex orchestration",
-    "use_cases": "Question answering systems\nResearch assistants\nInteractive chatbots\nAutonomous agents",
     "complexity": "Medium",
+    "when_to_use": [
+      "Multi-step problem resolution",
+      "QA with external knowledge",
+      "Interactive dialogue",
+      "Complex task planning"
+    ],
+    "benefits": [
+      "Balanced reasoning and action",
+      "Handles uncertainty well",
+      "Transparent thought process",
+      "Adaptable to changing environments"
+    ],
+    "drawbacks": [
+      "Increased token usage",
+      "May over-think simple problems",
+      "Complex orchestration"
+    ],
+    "use_cases": [
+      "Question answering systems",
+      "Research assistants",
+      "Interactive chatbots",
+      "Autonomous agents"
+    ],
     "tags": [
       "agentic-ai",
       "reasoning",

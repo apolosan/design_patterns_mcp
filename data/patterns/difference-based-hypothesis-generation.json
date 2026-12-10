@@ -4,11 +4,33 @@
     "name": "Difference-Based Hypothesis Generation",
     "category": "Big Data Analysis",
     "description": "Generates hypotheses by analyzing differences between datasets, time periods, or conceptual spaces to identify patterns and anomalies",
-    "when_to_use": "Time series analysis\nSpatial data comparison\nAnomaly detection\nTrend identification\nBefore-after analysis",
-    "benefits": "Reveals hidden patterns\nQuantifies changes\nSupports evidence-based decisions\nApplicable to various data types",
-    "drawbacks": "Requires comparable datasets\nMay miss gradual changes\nNoise sensitivity\nComputational complexity",
-    "use_cases": "Market trend analysis\nMedical diagnosis comparison\nEnvironmental monitoring\nQuality control\nPolicy impact assessment",
     "complexity": "Medium",
+    "when_to_use": [
+      "Time series analysis",
+      "Spatial data comparison",
+      "Anomaly detection",
+      "Trend identification",
+      "Before-after analysis"
+    ],
+    "benefits": [
+      "Reveals hidden patterns",
+      "Quantifies changes",
+      "Supports evidence-based decisions",
+      "Applicable to various data types"
+    ],
+    "drawbacks": [
+      "Requires comparable datasets",
+      "May miss gradual changes",
+      "Noise sensitivity",
+      "Computational complexity"
+    ],
+    "use_cases": [
+      "Market trend analysis",
+      "Medical diagnosis comparison",
+      "Environmental monitoring",
+      "Quality control",
+      "Policy impact assessment"
+    ],
     "tags": [
       "big-data",
       "hypothesis-generation",

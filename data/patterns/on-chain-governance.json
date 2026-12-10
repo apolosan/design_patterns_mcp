@@ -4,11 +4,32 @@
     "name": "On-Chain Governance",
     "category": "DAO Governance",
     "description": "Trustless governance with automatic on-chain execution. Proposals execute automatically after passing.",
-    "when_to_use": "Protocol parameters, upgrades, trustless execution requirements",
-    "benefits": "Transparent, automatic execution, censorship-resistant, fully trustless",
-    "drawbacks": "Higher gas costs, slower decisions, complex implementation",
-    "use_cases": "Compound, Uniswap governance, protocol parameter changes",
     "complexity": "High",
+    "when_to_use": [
+      "Protocol parameters, upgrades, trustless execution requirements",
+      "Protocol parameters",
+      "upgrades",
+      "trustless execution requirements"
+    ],
+    "benefits": [
+      "Transparent, automatic execution, censorship-resistant, fully trustless",
+      "Transparent",
+      "automatic execution",
+      "censorship-resistant",
+      "fully trustless"
+    ],
+    "drawbacks": [
+      "Higher gas costs, slower decisions, complex implementation",
+      "Higher gas costs",
+      "slower decisions",
+      "complex implementation"
+    ],
+    "use_cases": [
+      "Compound, Uniswap governance, protocol parameter changes",
+      "Compound",
+      "Uniswap governance",
+      "protocol parameter changes"
+    ],
     "tags": [
       "dao",
       "governance",

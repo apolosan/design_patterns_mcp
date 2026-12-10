@@ -1,0 +1,39 @@
+[
+  {
+    "id": "bias-mitigation",
+    "name": "Bias Mitigation Pattern",
+    "category": "AI Governance",
+    "description": "Systematically identifies, measures, and reduces bias in AI systems",
+    "complexity": "High",
+    "when_to_use": [
+      "Training AI models for decision-making systems"
+    ],
+    "benefits": [
+      "Fair outcomes",
+      "Regulatory compliance"
+    ],
+    "drawbacks": [
+      "Increased complexity"
+    ],
+    "use_cases": [
+      "Hiring systems",
+      "Loan approval"
+    ],
+    "tags": [
+      "ai-governance",
+      "ethics",
+      "bias"
+    ],
+    "problem": "AI models trained on biased data produce discriminatory outcomes",
+    "solution": "Implement bias detection and mitigation strategies",
+    "related_patterns": [
+      "fairness-pattern"
+    ],
+    "code_examples": [
+      {
+        "language": "python",
+        "code": "import pandas as pd\nimport numpy as np\n\nclass BiasDetector:\n    def __init__(self, protected_attribute='gender'):\n        self.protected_attr = protected_attribute\n\n    def detect_bias(self, X, y, protected_attributes):\n        privileged_mask = (protected_attributes[self.protected_attr] == 1)\n        unprivileged_mask = (protected_attributes[self.protected_attr] == 0)\n        \n        privileged_rate = y[privileged_mask].mean()\n        unprivileged_rate = y[unprivileged_mask].mean()\n        \n        disparate_impact = unprivileged_rate / privileged_rate if privileged_rate > 0 else 0\n        \n        return {\n            'disparate_impact': disparate_impact,\n            'privileged_rate': privileged_rate,\n            'unprivileged_rate': unprivileged_rate\n        }\n\ndetector = BiasDetector()\nbias_metrics = detector.detect_bias(X, y, protected_data)\nprint(f'Disparate Impact: {bias_metrics[\"disparate_impact\"]:.3f}')"
+      }
+    ]
+  }
+]

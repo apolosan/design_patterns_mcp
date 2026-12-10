@@ -4,11 +4,26 @@
     "name": "Strategy",
     "category": "Behavioral",
     "description": "Defines family of algorithms and makes them interchangeable",
-    "when_to_use": "Multiple algorithms\nRuntime selection\nAvoid conditionals",
-    "benefits": "Algorithm families\nRuntime switching\nOpen/Closed",
-    "drawbacks": "Client awareness\nIncreased objects",
-    "use_cases": "Sorting algorithms\nPayment processing\nCompression strategies",
     "complexity": "Low",
+    "when_to_use": [
+      "Multiple algorithms",
+      "Runtime selection",
+      "Avoid conditionals"
+    ],
+    "benefits": [
+      "Algorithm families",
+      "Runtime switching",
+      "Open/Closed"
+    ],
+    "drawbacks": [
+      "Client awareness",
+      "Increased objects"
+    ],
+    "use_cases": [
+      "Sorting algorithms",
+      "Payment processing",
+      "Compression strategies"
+    ],
     "tags": [
       "behavioral",
       "algorithm",

@@ -4,11 +4,28 @@
     "name": "Modular Monolith",
     "category": "Architectural",
     "description": "Single deployable unit with well-defined internal module boundaries",
-    "when_to_use": "Medium-sized applications\nTeam coordination\nGradual evolution",
-    "benefits": "Simplicity\nPerformance\nEasy debugging\nConsistent transactions",
-    "drawbacks": "Scaling limitations\nTechnology constraints\nDeployment coupling",
-    "use_cases": "Growing applications\nTeam-sized projects\nMicroservices preparation",
     "complexity": "Medium",
+    "when_to_use": [
+      "Medium-sized applications",
+      "Team coordination",
+      "Gradual evolution"
+    ],
+    "benefits": [
+      "Simplicity",
+      "Performance",
+      "Easy debugging",
+      "Consistent transactions"
+    ],
+    "drawbacks": [
+      "Scaling limitations",
+      "Technology constraints",
+      "Deployment coupling"
+    ],
+    "use_cases": [
+      "Growing applications",
+      "Team-sized projects",
+      "Microservices preparation"
+    ],
     "tags": [
       "monolith",
       "modular",

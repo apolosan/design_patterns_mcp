@@ -1,0 +1,58 @@
+[
+  {
+    "id": "rule-of-three",
+    "name": "Rule of Three",
+    "category": "Development Principles",
+    "description": "Refactor duplicated code only after seeing it repeated three times. This prevents premature abstraction while ensuring that genuine duplication is addressed. Wait for patterns to emerge before consolidating.",
+    "complexity": "Low",
+    "when_to_use": [
+      "Considering refactoring for code duplication",
+      "Writing similar code for the second time",
+      "Planning to extract common functionality",
+      "Debating between duplication and abstraction"
+    ],
+    "benefits": [
+      "Avoids premature abstraction",
+      "Ensures abstractions are justified",
+      "Reduces unnecessary complexity",
+      "Better judgment on consolidation timing"
+    ],
+    "drawbacks": [
+      "May lead to temporary duplication",
+      "Requires discipline to refactor at the right time",
+      "Subjective judgment on what constitutes 'similar'",
+      "May miss consolidation opportunities"
+    ],
+    "use_cases": [
+      "Code review decisions",
+      "Refactoring planning",
+      "Abstraction timing",
+      "Pattern recognition in legacy code"
+    ],
+    "tags": [
+      "principle",
+      "refactoring",
+      "duplication",
+      "timing",
+      "judgment"
+    ],
+    "examples": {
+      "typescript": {
+        "description": "Rule of Three: Wait for genuine duplication",
+        "code": "// FIRST INSTANCE: Simple user creation\napp.post('/api/users', async (req, res) => {\n  try {\n    const user = await User.create(req.body);\n    res.json({ success: true, user });\n  } catch (error) {\n    res.status(400).json({ success: false, error: error.message });\n  }\n});\n\n// SECOND INSTANCE: Similar pattern for products\napp.post('/api/products', async (req, res) => {\n  try {\n    const product = await Product.create(req.body);\n    res.json({ success: true, product });\n  } catch (error) {\n    res.status(400).json({ success: false, error: error.message });\n  }\n});\n\n// THIRD INSTANCE: Now refactor (Rule of Three)\nconst handleCreate = async (Model, data, res) => {\n  try {\n    const entity = await Model.create(data);\n    res.json({ success: true, [Model.name.toLowerCase()]: entity });\n  } catch (error) {\n    res.status(400).json({ success: false, error: error.message });\n  }\n};\n\napp.post('/api/users', (req, res) => handleCreate(User, req.body, res));\napp.post('/api/products', (req, res) => handleCreate(Product, req.body, res));\napp.post('/api/orders', (req, res) => handleCreate(Order, req.body, res));"
+      },
+      "python": {
+        "description": "Rule of Three in data processing",
+        "code": "# FIRST: CSV processing\ndef process_csv_file(file_path):\n    data = []\n    with open(file_path, 'r') as f:\n        reader = csv.DictReader(f)\n        for row in reader:\n            # Clean and validate data\n            row['price'] = float(row['price'])\n            row['quantity'] = int(row['quantity'])\n            data.append(row)\n    return data\n\n# SECOND: JSON processing\ndef process_json_file(file_path):\n    with open(file_path, 'r') as f:\n        data = json.load(f)\n    # Clean and validate data\n    for item in data:\n        item['price'] = float(item['price'])\n        item['quantity'] = int(item['quantity'])\n    return data\n\n# THIRD: Excel processing - Now extract common logic\ndef clean_item_data(item):\n    \"\"\"Clean and validate item data\"\"\"\n    item['price'] = float(item['price'])\n    item['quantity'] = int(item['quantity'])\n    return item\n\ndef process_csv_file(file_path):\n    data = []\n    with open(file_path, 'r') as f:\n        reader = csv.DictReader(f)\n        for row in reader:\n            data.append(clean_item_data(row))\n    return data\n\ndef process_json_file(file_path):\n    with open(file_path, 'r') as f:\n        data = json.load(f)\n    return [clean_item_data(item) for item in data]"
+      },
+      "java": {
+        "description": "Rule of Three: Database connection handling",
+        "code": "// FIRST: User DAO\npublic class UserDao {\n    public User findById(Long id) {\n        Connection conn = null;\n        try {\n            conn = DriverManager.getConnection(DB_URL);\n            PreparedStatement stmt = conn.prepareStatement(\"SELECT * FROM users WHERE id = ?\");\n            stmt.setLong(1, id);\n            ResultSet rs = stmt.executeQuery();\n            return rs.next() ? mapToUser(rs) : null;\n        } catch (SQLException e) {\n            throw new RuntimeException(e);\n        } finally {\n            if (conn != null) {\n                try { conn.close(); } catch (SQLException e) { /* ignore */ }\n            }\n        }\n    }\n}\n\n// SECOND: Product DAO\npublic class ProductDao {\n    public Product findById(Long id) {\n        Connection conn = null;\n        try {\n            conn = DriverManager.getConnection(DB_URL);\n            PreparedStatement stmt = conn.prepareStatement(\"SELECT * FROM products WHERE id = ?\");\n            stmt.setLong(1, id);\n            ResultSet rs = stmt.executeQuery();\n            return rs.next() ? mapToProduct(rs) : null;\n        } catch (SQLException e) {\n            throw new RuntimeException(e);\n        } finally {\n            if (conn != null) {\n                try { conn.close(); } catch (SQLException e) { /* ignore */ }\n            }\n        }\n    }\n}\n\n// THIRD: Order DAO - Now extract common pattern\npublic abstract class BaseDao<T> {\n    protected T findById(String tableName, Long id, ResultSetMapper<T> mapper) {\n        Connection conn = null;\n        try {\n            conn = DriverManager.getConnection(DB_URL);\n            PreparedStatement stmt = conn.prepareStatement(\"SELECT * FROM \" + tableName + \" WHERE id = ?\");\n            stmt.setLong(1, id);\n            ResultSet rs = stmt.executeQuery();\n            return rs.next() ? mapper.map(rs) : null;\n        } catch (SQLException e) {\n            throw new RuntimeException(e);\n        } finally {\n            if (conn != null) {\n                try { conn.close(); } catch (SQLException e) { /* ignore */ }\n            }\n        }\n    }\n}\n\npublic class UserDao extends BaseDao<User> {\n    public User findById(Long id) {\n        return findById(\"users\", id, this::mapToUser);\n    }\n}"
+      },
+      "csharp": {
+        "description": "Rule of Three: Validation patterns",
+        "code": "// FIRST: Email validation\npublic class EmailValidator\n{\n    public ValidationResult Validate(string email)\n    {\n        if (string.IsNullOrEmpty(email))\n            return ValidationResult.Invalid(\"Email is required\");\n        \n        if (!email.Contains(\"@\"))\n            return ValidationResult.Invalid(\"Invalid email format\");\n        \n        return ValidationResult.Valid();\n    }\n}\n\n// SECOND: Phone validation\npublic class PhoneValidator\n{\n    public ValidationResult Validate(string phone)\n    {\n        if (string.IsNullOrEmpty(phone))\n            return ValidationResult.Invalid(\"Phone is required\");\n        \n        if (!Regex.IsMatch(phone, @\"^\\+?\\d{10,}$\"))\n            return ValidationResult.Invalid(\"Invalid phone format\");\n        \n        return ValidationResult.Valid();\n    }\n}\n\n// THIRD: Password validation - Now extract common pattern\npublic abstract class StringValidator\n{\n    protected abstract string FieldName { get; }\n    protected abstract bool IsValidFormat(string value);\n    \n    public ValidationResult Validate(string value)\n    {\n        if (string.IsNullOrEmpty(value))\n            return ValidationResult.Invalid($\"{FieldName} is required\");\n        \n        if (!IsValidFormat(value))\n            return ValidationResult.Invalid($\"Invalid {FieldName.ToLower()} format\");\n        \n        return ValidationResult.Valid();\n    }\n}\n\npublic class EmailValidator : StringValidator\n{\n    protected override string FieldName => \"Email\";\n    protected override bool IsValidFormat(string value) => value.Contains(\"@\");\n}\n\npublic class PhoneValidator : StringValidator\n{\n    protected override string FieldName => \"Phone\";\n    protected override bool IsValidFormat(string value) => Regex.IsMatch(value, @\"^\\+?\\d{10,}$\");\n}"
+      }
+    }
+  }
+]

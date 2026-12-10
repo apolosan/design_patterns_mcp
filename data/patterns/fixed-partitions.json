@@ -4,11 +4,19 @@
     "name": "Fixed Partitions",
     "category": "Distributed Systems",
     "description": "A pattern for dividing data or workload into fixed, predetermined partitions",
-    "when_to_use": "Data partitioning, load balancing, scalable storage systems",
-    "benefits": "Predictable data location, efficient routing, horizontal scalability",
-    "drawbacks": "Hot spots if partitioning key is skewed, rebalancing complexity",
-    "use_cases": "Database sharding, distributed caches, message queues",
     "complexity": "Medium",
+    "when_to_use": [
+      "Data partitioning, load balancing, scalable storage systems"
+    ],
+    "benefits": [
+      "Predictable data location, efficient routing, horizontal scalability"
+    ],
+    "drawbacks": [
+      "Hot spots if partitioning key is skewed, rebalancing complexity"
+    ],
+    "use_cases": [
+      "Database sharding, distributed caches, message queues"
+    ],
     "tags": [
       "distributed-systems",
       "partitioning",

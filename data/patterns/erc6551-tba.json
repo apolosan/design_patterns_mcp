@@ -4,11 +4,31 @@
     "name": "ERC-6551 Token Bound Accounts",
     "category": "NFT",
     "description": "NFTs as smart contract wallets that own assets",
-    "when_to_use": "Gaming with inventory, composable NFTs, NFT portfolios",
-    "benefits": "NFTs own assets, full wallet functionality, composability",
-    "drawbacks": "Complexity, security considerations, wallet loss",
-    "use_cases": "Game characters, NFT art with royalties, bundled assets",
     "complexity": "High",
+    "when_to_use": [
+      "Gaming with inventory, composable NFTs, NFT portfolios",
+      "Gaming with inventory",
+      "composable NFTs",
+      "NFT portfolios"
+    ],
+    "benefits": [
+      "NFTs own assets, full wallet functionality, composability",
+      "NFTs own assets",
+      "full wallet functionality",
+      "composability"
+    ],
+    "drawbacks": [
+      "Complexity, security considerations, wallet loss",
+      "Complexity",
+      "security considerations",
+      "wallet loss"
+    ],
+    "use_cases": [
+      "Game characters, NFT art with royalties, bundled assets",
+      "Game characters",
+      "NFT art with royalties",
+      "bundled assets"
+    ],
     "tags": [
       "nft",
       "erc6551",

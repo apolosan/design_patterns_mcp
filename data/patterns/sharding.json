@@ -4,11 +4,27 @@
     "name": "Sharding Pattern",
     "category": "Data Management",
     "description": "Horizontally partitions data across multiple databases",
-    "when_to_use": "Large datasets\nHorizontal scaling\nPerformance optimization",
-    "benefits": "Improved performance\nHorizontal scaling\nFault isolation",
-    "drawbacks": "Complexity\nCross-shard queries\nRebalancing challenges",
-    "use_cases": "User data\nTime-series data\nGeographic distribution",
     "complexity": "High",
+    "when_to_use": [
+      "Large datasets",
+      "Horizontal scaling",
+      "Performance optimization"
+    ],
+    "benefits": [
+      "Improved performance",
+      "Horizontal scaling",
+      "Fault isolation"
+    ],
+    "drawbacks": [
+      "Complexity",
+      "Cross-shard queries",
+      "Rebalancing challenges"
+    ],
+    "use_cases": [
+      "User data",
+      "Time-series data",
+      "Geographic distribution"
+    ],
     "tags": [
       "data-management",
       "scaling",

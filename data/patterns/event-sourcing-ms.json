@@ -4,11 +4,28 @@
     "name": "Event Sourcing (Microservices)",
     "category": "Microservices",
     "description": "Stores state changes as sequence of events in distributed systems",
-    "when_to_use": "Audit requirements\nEvent replay\nTemporal queries",
-    "benefits": "Complete audit trail\nEvent replay\nTemporal queries\nScalability",
-    "drawbacks": "Complexity\nStorage overhead\nQuery challenges",
-    "use_cases": "Financial systems\nAudit trails\nEvent-driven architectures",
     "complexity": "High",
+    "when_to_use": [
+      "Audit requirements",
+      "Event replay",
+      "Temporal queries"
+    ],
+    "benefits": [
+      "Complete audit trail",
+      "Event replay",
+      "Temporal queries",
+      "Scalability"
+    ],
+    "drawbacks": [
+      "Complexity",
+      "Storage overhead",
+      "Query challenges"
+    ],
+    "use_cases": [
+      "Financial systems",
+      "Audit trails",
+      "Event-driven architectures"
+    ],
     "tags": [
       "microservices",
       "events",

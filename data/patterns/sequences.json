@@ -4,11 +4,19 @@
     "name": "Sequences Pattern",
     "category": "Functional",
     "description": "Lazy collections for efficient data processing with deferred evaluation",
-    "when_to_use": "Large datasets, chained operations, memory efficiency, infinite streams",
-    "benefits": "Lazy evaluation, memory efficient, composable, supports infinite sequences",
-    "drawbacks": "Single-threaded, no parallel processing, terminal operation required",
-    "use_cases": "Data transformation pipelines, filtering large datasets, infinite series",
     "complexity": "Low",
+    "when_to_use": [
+      "Large datasets, chained operations, memory efficiency, infinite streams"
+    ],
+    "benefits": [
+      "Lazy evaluation, memory efficient, composable, supports infinite sequences"
+    ],
+    "drawbacks": [
+      "Single-threaded, no parallel processing, terminal operation required"
+    ],
+    "use_cases": [
+      "Data transformation pipelines, filtering large datasets, infinite series"
+    ],
     "tags": [
       "functional",
       "kotlin",

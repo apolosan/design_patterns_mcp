@@ -4,6 +4,7 @@
     "name": "Fine-Grained Accessor for Resources",
     "category": "Data Engineering",
     "description": "Provides row- and column-level access control over external resources (S3 objects, blob storage, file paths). Mediates read/write requests through policy evaluation that checks subject identity, resource attributes, and intended action.",
+    "complexity": "High",
     "when_to_use": [
       "Multi-tenant data lakes need tenant-isolated object access",
       "Compliance mandates row-level access policies",
@@ -24,7 +25,6 @@
       "Tenant-scoped reads in data lakehouse",
       "Healthcare records with row-level consent"
     ],
-    "complexity": "High",
     "tags": [
       "data-engineering",
       "access-control",

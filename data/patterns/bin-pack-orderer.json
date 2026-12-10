@@ -4,6 +4,7 @@
     "name": "Bin Pack Orderer",
     "category": "Data Engineering",
     "description": "Orders items into fixed-capacity bins minimizing wasted space using bin-packing heuristics (first-fit, best-fit, worst-fit). Used when downstream consumers require batched, size-bounded chunks.",
+    "complexity": "Medium",
     "when_to_use": [
       "API or storage layer accepts fixed-size batches",
       "Throughput optimization requires minimizing request count",
@@ -24,7 +25,6 @@
       "S3 multipart upload packing",
       "Kafka producer batching"
     ],
-    "complexity": "Medium",
     "tags": [
       "data-engineering",
       "batching",

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "distributed-cache",
+    "name": "Distributed Cache",
+    "category": "Caching",
+    "description": "Spreads cached data across several nodes (sharded and often replicated) so capacity and throughput scale beyond one machine and cache entries survive a node loss.",
+    "complexity": "Medium",
+    "when_to_use": [
+      "Working set exceeds one node memory",
+      "Many service instances need shared cached data",
+      "Offloading a hot database"
+    ],
+    "benefits": [
+      "Horizontal scalability",
+      "Shared cache across instances",
+      "Lower database load and latency"
+    ],
+    "drawbacks": [
+      "Network hop on every access",
+      "Consistency and invalidation complexity",
+      "Cluster operations and rebalancing"
+    ],
+    "use_cases": [
+      "Session storage",
+      "Shared lookup data",
+      "Space-based architecture data grids"
+    ],
+    "tags": [
+      "cache",
+      "distributed",
+      "sharding",
+      "scalability"
+    ],
+    "relationships": [
+      {
+        "targetPatternId": "space-based-architecture",
+        "type": "enables",
+        "strength": 0.7,
+        "description": "Space-based architecture uses distributed caching as a core component"
+      },
+      {
+        "targetPatternId": "cache-aside",
+        "type": "complements",
+        "strength": 0.7,
+        "description": "Cache-aside is commonly applied over a distributed cache"
+      }
+    ]
+  }
+]

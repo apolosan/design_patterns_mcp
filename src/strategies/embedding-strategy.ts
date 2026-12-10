@@ -75,6 +75,24 @@ export class SimpleHashEmbeddingStrategy implements EmbeddingStrategy {
   }
 }
 
+/** Subconjunto de `env` do @xenova/transformers que o servidor configura. */
+export interface TransformersEnv {
+  allowRemoteModels: boolean;
+  allowLocalModels: boolean;
+  localModelPath: string;
+}
+
+/**
+ * Aponta o transformers para um diretório local de modelos e desliga o download.
+ * Usado pelo plugin do Claude Code, que embute o modelo (PATTERNS_MODEL_DIR).
+ */
+export function applyModelEnv(env: TransformersEnv, modelDir: string | undefined): void {
+  if (modelDir === undefined || modelDir === '') return;
+  env.localModelPath = modelDir;
+  env.allowLocalModels = true;
+  env.allowRemoteModels = false;
+}
+
 /**
  * Transformers.js Embedding Strategy (primary)
  */
@@ -190,6 +208,7 @@ export class TransformersEmbeddingStrategy implements EmbeddingStrategy {
       const transformersModule = await import('@xenova/transformers').catch(() => null);
 
       if (transformersModule) {
+        applyModelEnv(transformersModule.env, process.env.PATTERNS_MODEL_DIR);
         this.pipeline = await transformersModule.pipeline(
           'feature-extraction',
           'Xenova/all-MiniLM-L6-v2'

@@ -4,11 +4,27 @@
     "name": "Row Data Gateway",
     "category": "Enterprise",
     "description": "Object that acts as gateway to single record in data source",
-    "when_to_use": "Simple data access\nRecord-based operations\nDirect mapping",
-    "benefits": "Simple implementation\nDirect control\nClear mapping",
-    "drawbacks": "Limited abstraction\nRepetitive code\nTight coupling",
-    "use_cases": "Simple data access\nLegacy systems\nDirect database operations",
     "complexity": "Low",
+    "when_to_use": [
+      "Simple data access",
+      "Record-based operations",
+      "Direct mapping"
+    ],
+    "benefits": [
+      "Simple implementation",
+      "Direct control",
+      "Clear mapping"
+    ],
+    "drawbacks": [
+      "Limited abstraction",
+      "Repetitive code",
+      "Tight coupling"
+    ],
+    "use_cases": [
+      "Simple data access",
+      "Legacy systems",
+      "Direct database operations"
+    ],
     "tags": [
       "enterprise",
       "data-source",

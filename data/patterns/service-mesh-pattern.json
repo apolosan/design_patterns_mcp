@@ -2,13 +2,34 @@
   {
     "id": "service-mesh-pattern",
     "name": "Service Mesh Pattern",
-    "category": "Cloud Native",
+    "category": "Cloud-Native",
     "description": "Dedicated infrastructure layer for managing service-to-service communication with transparency",
-    "when_to_use": "Microservices in production\nHigh security requirements\nGranular observability\nConsistent traffic management",
-    "benefits": "Transparent networking\nSecurity without code changes\nObservability\nTraffic management\nFailure recovery",
-    "drawbacks": "Infrastructure complexity\nResource overhead\nLearning curve\nDebugging complexity",
-    "use_cases": "Microservices communication\nmTLS encryption\nDistributed tracing\nTraffic shifting",
     "complexity": "High",
+    "when_to_use": [
+      "Microservices in production",
+      "High security requirements",
+      "Granular observability",
+      "Consistent traffic management"
+    ],
+    "benefits": [
+      "Transparent networking",
+      "Security without code changes",
+      "Observability",
+      "Traffic management",
+      "Failure recovery"
+    ],
+    "drawbacks": [
+      "Infrastructure complexity",
+      "Resource overhead",
+      "Learning curve",
+      "Debugging complexity"
+    ],
+    "use_cases": [
+      "Microservices communication",
+      "mTLS encryption",
+      "Distributed tracing",
+      "Traffic shifting"
+    ],
     "tags": [
       "cloud-native",
       "service-mesh",

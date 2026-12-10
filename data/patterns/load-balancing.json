@@ -4,21 +4,73 @@
     "name": "Load Balancing Pattern",
     "category": "Performance",
     "description": "Distributes work across multiple resources to optimize performance and reliability",
-    "when_to_use": "High load\nScalability\nResource distribution",
-    "benefits": "Better resource utilization\nImproved scalability\nFault tolerance",
-    "drawbacks": "Complexity\nLoad balancer overhead\nState management",
-    "use_cases": "Web servers\nDatabase clusters\nMicroservices",
     "complexity": "High",
+    "when_to_use": [
+      "High load",
+      "Scalability",
+      "Resource distribution",
+      "Multiple identical service instances",
+      "Need high availability",
+      "Prevent single point of failure",
+      "Optimize resource utilization"
+    ],
+    "benefits": [
+      "Better resource utilization",
+      "Improved scalability",
+      "Fault tolerance",
+      "Improved reliability",
+      "Horizontal scalability",
+      "Reduced latency"
+    ],
+    "drawbacks": [
+      "Complexity",
+      "Load balancer overhead",
+      "State management",
+      "Additional component complexity",
+      "Potential single point of failure",
+      "Session affinity challenges",
+      "Configuration overhead"
+    ],
+    "use_cases": [
+      "Web servers",
+      "Database clusters",
+      "Microservices",
+      "ML inference services",
+      "API gateways",
+      "Web applications",
+      "Microservices architecture",
+      "Content delivery"
+    ],
     "tags": [
       "performance",
       "load-balancing",
-      "scalability"
+      "scalability",
+      "infrastructure",
+      "availability",
+      "nginx"
     ],
     "examples": {
       "typescript": {
         "language": "typescript",
         "code": "// Load Balancing: distribute work across resources\nclass LoadBalancer<T> {\n  private servers: T[];\n  private currentIndex = 0;\n  private requestCounts = new Map<T, number>();\n  \n  constructor(servers: T[]) {\n    this.servers = servers;\n    servers.forEach(s => this.requestCounts.set(s, 0));\n  }\n  \n  roundRobin(): T {\n    const server = this.servers[this.currentIndex];\n    this.currentIndex = (this.currentIndex + 1) % this.servers.length;\n    return server;\n  }\n  \n  leastConnections(): T {\n    let minServer = this.servers[0];\n    let minCount = this.requestCounts.get(minServer)!;\n    \n    for (const server of this.servers) {\n      const count = this.requestCounts.get(server)!;\n      if (count < minCount) {\n        minCount = count;\n        minServer = server;\n      }\n    }\n    \n    this.requestCounts.set(minServer, minCount + 1);\n    return minServer;\n  }\n  \n  releaseConnection(server: T): void {\n    const count = this.requestCounts.get(server)!;\n    this.requestCounts.set(server, Math.max(0, count - 1));\n  }\n}\n\nconst balancer = new LoadBalancer([server1, server2, server3]);\nconst server = balancer.leastConnections();\n// Use server...\nbalancer.releaseConnection(server);"
       }
-    }
+    },
+    "problem": "Uneven request distribution causes some instances to be overloaded while others are underutilized, leading to poor performance and failures",
+    "solution": "Implement a load balancer that routes requests using algorithms (round-robin, least connections, weighted) to distribute workload evenly across available instances",
+    "related_patterns": [
+      "auto-scaling",
+      "circuit-breaker",
+      "health-check"
+    ],
+    "code_examples": [
+      {
+        "language": "nginx",
+        "code": "# Nginx Load Balancer Configuration\nupstream ml_inference_backend {\n    # Load balancing algorithm\n    least_conn;  # Route to server with fewest active connections\n    \n    # Backend servers with weights\n    server inference-1.example.com:8000 weight=3 max_fails=3 fail_timeout=30s;\n    server inference-2.example.com:8000 weight=2;\n    server inference-3.example.com:8000 weight=1;\n    server inference-4.example.com:8000 backup;  # Backup server\n    \n    # Health check\n    keepalive 32;\n}\n\nserver {\n    listen 80;\n    server_name api.example.com;\n    \n    location /predict {\n        proxy_pass http://ml_inference_backend;\n        proxy_next_upstream error timeout http_500 http_502 http_503;\n        proxy_connect_timeout 5s;\n        proxy_send_timeout 10s;\n        proxy_read_timeout 10s;\n        \n        # Headers\n        proxy_set_header Host $host;\n        proxy_set_header X-Real-IP $remote_addr;\n        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;\n        \n        # Load balancing headers\n        add_header X-Upstream-Server $upstream_addr;\n    }\n    \n    # Health check endpoint\n    location /health {\n        access_log off;\n        return 200 \"healthy\";\n        add_header Content-Type text/plain;\n    }\n}"
+      },
+      {
+        "language": "python",
+        "code": "from flask import Flask, request\nimport requests\nimport random\nfrom collections import defaultdict\nimport threading\nimport time\n\nclass LoadBalancer:\n    \"\"\"Simple load balancer implementation\"\"\"\n    \n    def __init__(self, backends, algorithm='round_robin'):\n        self.backends = backends\n        self.algorithm = algorithm\n        self.current_index = 0\n        self.connection_counts = defaultdict(int)\n        self.health_status = {b: True for b in backends}\n        self.lock = threading.Lock()\n        \n        # Start health check thread\n        self.start_health_checks()\n    \n    def get_next_backend(self):\n        \"\"\"Select next backend based on algorithm\"\"\"\n        healthy_backends = [b for b in self.backends if self.health_status[b]]\n        \n        if not healthy_backends:\n            raise Exception(\"No healthy backends available\")\n        \n        if self.algorithm == 'round_robin':\n            with self.lock:\n                backend = healthy_backends[self.current_index % len(healthy_backends)]\n                self.current_index += 1\n            return backend\n        \n        elif self.algorithm == 'least_connections':\n            return min(healthy_backends, \n                      key=lambda b: self.connection_counts[b])\n        \n        elif self.algorithm == 'random':\n            return random.choice(healthy_backends)\n        \n        else:\n            return healthy_backends[0]\n    \n    def forward_request(self, path, method='GET', **kwargs):\n        \"\"\"Forward request to backend\"\"\"\n        backend = self.get_next_backend()\n        \n        with self.lock:\n            self.connection_counts[backend] += 1\n        \n        try:\n            url = f\"{backend}{path}\"\n            response = requests.request(method, url, **kwargs)\n            return response\n        finally:\n            with self.lock:\n                self.connection_counts[backend] -= 1\n    \n    def check_health(self, backend):\n        \"\"\"Check if backend is healthy\"\"\"\n        try:\n            response = requests.get(f\"{backend}/health\", timeout=2)\n            return response.status_code == 200\n        except:\n            return False\n    \n    def start_health_checks(self, interval=10):\n        \"\"\"Periodically check backend health\"\"\"\n        def health_check_loop():\n            while True:\n                for backend in self.backends:\n                    self.health_status[backend] = self.check_health(backend)\n                    print(f\"Backend {backend}: {'healthy' if self.health_status[backend] else 'unhealthy'}\")\n                time.sleep(interval)\n        \n        thread = threading.Thread(target=health_check_loop, daemon=True)\n        thread.start()\n\n# Flask app as load balancer\napp = Flask(__name__)\n\nbackends = [\n    'http://localhost:8001',\n    'http://localhost:8002',\n    'http://localhost:8003'\n]\n\nlb = LoadBalancer(backends, algorithm='least_connections')\n\n@app.route('/predict', methods=['POST'])\ndef predict():\n    try:\n        response = lb.forward_request(\n            '/predict',\n            method='POST',\n            json=request.json,\n            timeout=30\n        )\n        return response.json(), response.status_code\n    except Exception as e:\n        return {'error': str(e)}, 503\n\nif __name__ == '__main__':\n    app.run(host='0.0.0.0', port=8000)"
+      }
+    ]
   }
 ]

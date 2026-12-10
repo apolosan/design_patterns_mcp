@@ -4,6 +4,7 @@
     "name": "Aligned Fan-In",
     "category": "Data Engineering",
     "description": "Joins multiple input streams whose records share a common event-time alignment (e.g., watermark boundaries or time windows). The join emits a combined record only when aligned tuples from all upstream sources arrive within the same logical window.",
+    "complexity": "Medium",
     "when_to_use": [
       "Multiple ordered event streams must be combined by time",
       "Watermarks or windowing semantics guarantee alignment",
@@ -24,7 +25,6 @@
       "Order + payment reconciliation per timestamp",
       "Sensor + actuator fusion at sampled boundaries"
     ],
-    "complexity": "Medium",
     "tags": [
       "data-engineering",
       "streaming",

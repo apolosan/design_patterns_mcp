@@ -4,6 +4,7 @@
     "name": "Schema Migrator",
     "category": "Data Engineering",
     "description": "Applies incremental schema changes to existing data and metadata stores. Maintains versioned migration scripts with up/down semantics so that schema evolution is reproducible and reversible.",
+    "complexity": "Medium",
     "when_to_use": [
       "Warehouse table layout changes over time",
       "Adding/removing/renaming columns safely",
@@ -24,7 +25,6 @@
       "Avro schema version upgrade",
       "Data lake partition spec evolution"
     ],
-    "complexity": "Medium",
     "tags": [
       "data-engineering",
       "schema",

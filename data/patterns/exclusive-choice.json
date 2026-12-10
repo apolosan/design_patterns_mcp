@@ -4,6 +4,7 @@
     "name": "Exclusive Choice",
     "category": "Data Engineering",
     "description": "Routes each record to exactly one of several mutually exclusive downstream paths based on a discriminating predicate. Guarantees that a single input maps to a single output channel — never duplicated.",
+    "complexity": "Low",
     "when_to_use": [
       "Records must be processed by exactly one downstream handler",
       "Mutually exclusive business categories partition the dataset",
@@ -24,7 +25,6 @@
       "Event classifier routing to topic-specific pipelines",
       "Customer segment routing in CRM"
     ],
-    "complexity": "Low",
     "tags": [
       "data-engineering",
       "routing",

@@ -4,11 +4,29 @@
     "name": "Value Object",
     "category": "Enterprise",
     "description": "Small simple object like money or date range whose equality isn't based on identity",
-    "when_to_use": "Small immutable objects\nEquality by value\nDomain concepts",
-    "benefits": "Immutability\nValue equality\nType safety\nDomain clarity",
-    "drawbacks": "Proliferation\nMemory overhead\nComplex equality",
-    "use_cases": "Money\nDates\nCoordinates\nMeasurements",
     "complexity": "Low",
+    "when_to_use": [
+      "Small immutable objects",
+      "Equality by value",
+      "Domain concepts"
+    ],
+    "benefits": [
+      "Immutability",
+      "Value equality",
+      "Type safety",
+      "Domain clarity"
+    ],
+    "drawbacks": [
+      "Proliferation",
+      "Memory overhead",
+      "Complex equality"
+    ],
+    "use_cases": [
+      "Money",
+      "Dates",
+      "Coordinates",
+      "Measurements"
+    ],
     "tags": [
       "enterprise",
       "value",

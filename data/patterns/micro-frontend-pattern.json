@@ -4,11 +4,19 @@
     "name": "Micro Frontend Pattern",
     "category": "UI Architecture",
     "description": "An architectural style where independently deliverable frontend applications are composed into a greater whole",
-    "when_to_use": "Large applications, multiple teams, independent deployments, technology diversity",
-    "benefits": "Independent deployment, technology flexibility, team autonomy, scalability",
-    "drawbacks": "Complexity in integration, potential duplication, consistency challenges",
-    "use_cases": "Large enterprise applications, e-commerce platforms, banking applications",
     "complexity": "High",
+    "when_to_use": [
+      "Large applications, multiple teams, independent deployments, technology diversity"
+    ],
+    "benefits": [
+      "Independent deployment, technology flexibility, team autonomy, scalability"
+    ],
+    "drawbacks": [
+      "Complexity in integration, potential duplication, consistency challenges"
+    ],
+    "use_cases": [
+      "Large enterprise applications, e-commerce platforms, banking applications"
+    ],
     "tags": [
       "architecture",
       "microservices",

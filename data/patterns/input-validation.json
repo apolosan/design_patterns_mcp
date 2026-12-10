@@ -4,11 +4,27 @@
     "name": "Input Validation Pattern",
     "category": "Security",
     "description": "Validates all input data to prevent injection attacks and data corruption",
-    "when_to_use": "User input\nExternal data\nAPI parameters",
-    "benefits": "Injection prevention\nData integrity\nSystem protection",
-    "drawbacks": "Performance overhead\nUser experience impact\nValidation complexity",
-    "use_cases": "Form validation\nAPI inputs\nFile uploads",
     "complexity": "Medium",
+    "when_to_use": [
+      "User input",
+      "External data",
+      "API parameters"
+    ],
+    "benefits": [
+      "Injection prevention",
+      "Data integrity",
+      "System protection"
+    ],
+    "drawbacks": [
+      "Performance overhead",
+      "User experience impact",
+      "Validation complexity"
+    ],
+    "use_cases": [
+      "Form validation",
+      "API inputs",
+      "File uploads"
+    ],
     "tags": [
       "security",
       "validation",

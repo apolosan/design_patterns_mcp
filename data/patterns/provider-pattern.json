@@ -1,14 +1,22 @@
 [
   {
     "id": "provider-pattern",
-    "category": "UI Architecture",
     "name": "Provider Pattern",
+    "category": "UI Architecture",
     "description": "A pattern for providing context to component trees without prop drilling",
-    "when_to_use": "Global state, theme configuration, user authentication, internationalization",
-    "benefits": "Avoids prop drilling, clean component interfaces, centralized state management",
-    "drawbacks": "Can make component dependencies less explicit, potential performance issues with deep trees",
-    "use_cases": "React Context, Redux Provider, Theme providers, Authentication providers",
     "complexity": "Low",
+    "when_to_use": [
+      "Global state, theme configuration, user authentication, internationalization"
+    ],
+    "benefits": [
+      "Avoids prop drilling, clean component interfaces, centralized state management"
+    ],
+    "drawbacks": [
+      "Can make component dependencies less explicit, potential performance issues with deep trees"
+    ],
+    "use_cases": [
+      "React Context, Redux Provider, Theme providers, Authentication providers"
+    ],
     "tags": [
       "react",
       "context",

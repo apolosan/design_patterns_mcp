@@ -4,11 +4,31 @@
     "name": "Meta-Transactions (ERC-2771)",
     "category": "Security",
     "description": "Gasless transactions via trusted forwarder. Users sign, relayer pays gas.",
-    "when_to_use": "Gasless onboarding, UX improvement, sponsored transactions",
-    "benefits": "Users don't need ETH for gas, better UX, lower friction",
-    "drawbacks": "Relayer dependency, contracts must support ERC-2771",
-    "use_cases": "OpenGSN, Biconomy, gasless dApps, onboarding",
     "complexity": "Medium",
+    "when_to_use": [
+      "Gasless onboarding, UX improvement, sponsored transactions",
+      "Gasless onboarding",
+      "UX improvement",
+      "sponsored transactions"
+    ],
+    "benefits": [
+      "Users don't need ETH for gas, better UX, lower friction",
+      "Users don't need ETH for gas",
+      "better UX",
+      "lower friction"
+    ],
+    "drawbacks": [
+      "Relayer dependency, contracts must support ERC-2771",
+      "Relayer dependency",
+      "contracts must support ERC-2771"
+    ],
+    "use_cases": [
+      "OpenGSN, Biconomy, gasless dApps, onboarding",
+      "OpenGSN",
+      "Biconomy",
+      "gasless dApps",
+      "onboarding"
+    ],
     "tags": [
       "gasless",
       "meta-transaction",

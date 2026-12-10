@@ -4,11 +4,28 @@
     "name": "Saga (Choreography)",
     "category": "Microservices",
     "description": "Distributed transaction managed by events without central coordinator",
-    "when_to_use": "Distributed transactions\nEvent-driven architecture\nLoose coupling",
-    "benefits": "Loose coupling\nScalability\nEvent-driven\nNo central coordinator",
-    "drawbacks": "Complex debugging\nLack of overview\nError handling complexity",
-    "use_cases": "Order processing\nAccount transfers\nMulti-step workflows",
     "complexity": "High",
+    "when_to_use": [
+      "Distributed transactions",
+      "Event-driven architecture",
+      "Loose coupling"
+    ],
+    "benefits": [
+      "Loose coupling",
+      "Scalability",
+      "Event-driven",
+      "No central coordinator"
+    ],
+    "drawbacks": [
+      "Complex debugging",
+      "Lack of overview",
+      "Error handling complexity"
+    ],
+    "use_cases": [
+      "Order processing",
+      "Account transfers",
+      "Multi-step workflows"
+    ],
     "tags": [
       "microservices",
       "transaction",

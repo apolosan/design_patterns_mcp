@@ -4,11 +4,27 @@
     "name": "Gesture-Based Interaction",
     "category": "Mobile",
     "description": "User interface patterns based on touch gestures for mobile interaction",
-    "when_to_use": "Touch interfaces\nIntuitive interactions\nMobile-first design",
-    "benefits": "Intuitive interaction\nSpace efficiency\nModern user experience",
-    "drawbacks": "Discoverability issues\nAccessibility concerns\nLearning curve",
-    "use_cases": "Swipe actions\nPinch to zoom\nPull to refresh",
     "complexity": "Medium",
+    "when_to_use": [
+      "Touch interfaces",
+      "Intuitive interactions",
+      "Mobile-first design"
+    ],
+    "benefits": [
+      "Intuitive interaction",
+      "Space efficiency",
+      "Modern user experience"
+    ],
+    "drawbacks": [
+      "Discoverability issues",
+      "Accessibility concerns",
+      "Learning curve"
+    ],
+    "use_cases": [
+      "Swipe actions",
+      "Pinch to zoom",
+      "Pull to refresh"
+    ],
     "tags": [
       "mobile",
       "gestures",

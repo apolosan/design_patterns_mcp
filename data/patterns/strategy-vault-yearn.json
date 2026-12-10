@@ -4,11 +4,32 @@
     "name": "Strategy Vault (Yearn)",
     "category": "DeFi Vault",
     "description": "Automated yield optimization with pluggable strategies. Vault manages capital, strategies execute.",
-    "when_to_use": "Yield optimization, automated strategy execution, capital pooling",
-    "benefits": "Automated, gas-efficient for users, expert strategies, composable",
-    "drawbacks": "Smart contract risk, strategy risk, complexity",
-    "use_cases": "Yearn vaults, automated yield farming, strategy aggregation",
     "complexity": "High",
+    "when_to_use": [
+      "Yield optimization, automated strategy execution, capital pooling",
+      "Yield optimization",
+      "automated strategy execution",
+      "capital pooling"
+    ],
+    "benefits": [
+      "Automated, gas-efficient for users, expert strategies, composable",
+      "Automated",
+      "gas-efficient for users",
+      "expert strategies",
+      "composable"
+    ],
+    "drawbacks": [
+      "Smart contract risk, strategy risk, complexity",
+      "Smart contract risk",
+      "strategy risk",
+      "complexity"
+    ],
+    "use_cases": [
+      "Yearn vaults, automated yield farming, strategy aggregation",
+      "Yearn vaults",
+      "automated yield farming",
+      "strategy aggregation"
+    ],
     "tags": [
       "defi",
       "vault",

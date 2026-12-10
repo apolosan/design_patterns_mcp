@@ -4,11 +4,27 @@
     "name": "Request-Reply",
     "category": "Integration",
     "description": "Two-way messaging pattern where requestor sends message and waits for reply",
-    "when_to_use": "Synchronous communication\nQuery operations\nRemote procedure calls",
-    "benefits": "Synchronous semantics\nClear communication\nRequest correlation",
-    "drawbacks": "Blocking behavior\nTimeout handling\nCoupling",
-    "use_cases": "RPC systems\nAPI calls\nDatabase queries",
     "complexity": "Low",
+    "when_to_use": [
+      "Synchronous communication",
+      "Query operations",
+      "Remote procedure calls"
+    ],
+    "benefits": [
+      "Synchronous semantics",
+      "Clear communication",
+      "Request correlation"
+    ],
+    "drawbacks": [
+      "Blocking behavior",
+      "Timeout handling",
+      "Coupling"
+    ],
+    "use_cases": [
+      "RPC systems",
+      "API calls",
+      "Database queries"
+    ],
     "tags": [
       "integration",
       "messaging",
